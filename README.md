@@ -4,7 +4,7 @@ Projeto de Engenharia de Dados desenvolvido para uma plataforma de dados bancár
 
 ## Objetivo
 
-Construir um pipeline de Engenharia de Dados utilizando dados bancários reais de um conjunto de dados disponibilizado para o projeto.
+Construir um pipeline de Engenharia de Dados utilizando dados bancários reais do conjunto de dados Banvic.
 
 ## Tecnologias
 
@@ -30,6 +30,17 @@ O projeto seguirá a arquitetura Medallion:
 
 Conjunto de dados bancários Banvic, composto por arquivos CSV.
 
+## Infraestrutura
+
+A infraestrutura inicial utiliza Docker Compose para execução dos serviços.
+
+- PostgreSQL 16 em container Docker.
+- Configuração de variáveis de ambiente.
+- Persistência de dados utilizando volumes Docker.
+- Estrutura preparada para integração com os próximos componentes do pipeline.
+
 ## Desenvolvimento
 
 Projeto desenvolvido com foco em aprendizado prático (Hands-on), documentação técnica, versionamento e boas práticas de Engenharia de Dados.
+
+Cada etapa é implementada, executada e validada antes do avanço para a próxima fase.
