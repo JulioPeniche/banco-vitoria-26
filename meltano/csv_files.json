@@ -1,0 +1,59 @@
+[
+    {
+        "entity":  "agencias",
+        "path":  "../data/raw/agencias.csv",
+        "keys":  [
+                     "cod_agencia"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "clientes",
+        "path":  "../data/raw/clientes.csv",
+        "keys":  [
+                     "cod_cliente"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "colaboradores",
+        "path":  "../data/raw/colaboradores.csv",
+        "keys":  [
+                     "cod_colaborador"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "colaborador_agencia",
+        "path":  "../data/raw/colaborador_agencia.csv",
+        "keys":  [
+                     "cod_colaborador",
+                     "cod_agencia"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "contas",
+        "path":  "../data/raw/contas.csv",
+        "keys":  [
+                     "num_conta"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "propostas_credito",
+        "path":  "../data/raw/propostas_credito.csv",
+        "keys":  [
+                     "cod_proposta"
+                 ],
+        "encoding":  "utf-8"
+    },
+    {
+        "entity":  "transacoes",
+        "path":  "../data/raw/transacoes.csv",
+        "keys":  [
+                     "cod_transacao"
+                 ],
+        "encoding":  "utf-8"
+    }
+]

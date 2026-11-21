@@ -1,0 +1,23 @@
+default_environment: dev
+project_id: 01a1e5a1-adac-7d63-adfb-dde8d0b55aa8
+environments:
+- name: dev
+- name: staging
+- name: prod
+plugins:
+  extractors:
+  - name: tap-csv
+    variant: meltanolabs
+    pip_url: git+https://github.com/MeltanoLabs/tap-csv.git
+    config:
+      csv_files_definition: csv_files.json
+  loaders:
+  - name: target-postgres
+    variant: meltanolabs
+    pip_url: meltanolabs-target-postgres
+    config:
+      host: localhost
+      port: 5432
+      user: banco_vitoria
+      database: banco_vitoria
+      default_target_schema: raw

@@ -1,0 +1,999 @@
+cod_cliente,primeiro_nome,ultimo_nome,email,tipo_cliente,data_inclusao,cpfcnpj,data_nascimento,endereco,cep,source_file
+28,Sabrina,Dias,moreiraemanuelly@example.org,PF,2017-04-03 16:11:00+00:00,35708149639,2006-08-11 00:00:00+00:00,Praia de Duarte Vila Piratininga 81327-166 Fernandes das Pedras / SP,95140704,clientes.csv
+674,Luiz Felipe,Dias,pedroferreira@example.org,PF,2021-02-10 13:27:00+00:00,08519637493,1995-10-11 00:00:00+00:00,"Avenida da Rosa, 654 João Paulo Ii 20295449 Nunes / AP",76516765,clientes.csv
+693,Renan,Dias,ogomes@example.net,PF,2020-01-21 13:12:00+00:00,78341605910,1948-11-19 00:00:00+00:00,Jardim de Rodrigues Ipiranga 14161-477 Duarte da Praia / RN,51779625,clientes.csv
+743,Clara,Dias,rafaelcorreia@example.org,PF,2019-05-06 11:39:00+00:00,58923761095,1978-01-27 00:00:00+00:00,"Colônia Thomas Silva, 9 Tupi B 15771-946 Fernandes / SP",19615792,clientes.csv
+769,André,Dias,danilo33@example.org,PF,2017-01-07 14:53:00+00:00,45960872102,1990-08-25 00:00:00+00:00,"Rua Correia, 889 Diamante 59123250 Aragão / RS",01672838,clientes.csv
+824,Heloísa,Dias,alanadias@example.org,PF,2016-01-07 12:26:00+00:00,53698124033,1967-05-12 00:00:00+00:00,"Favela de da Mata, 3 Conjunto Novo Dom Bosco 77145256 Vieira / MS",07814131,clientes.csv
+884,Maria Julia,Dias,alvesmariana@example.net,PF,2017-08-06 11:01:00+00:00,15043892633,1950-12-10 00:00:00+00:00,"Esplanada Maria Luiza Ribeiro, 4 Conjunto Califórnia Ii 13748392 Moraes / ES",90221380,clientes.csv
+899,Arthur,Dias,castropedro-lucas@example.net,PF,2021-10-17 13:00:00+00:00,50948176202,1953-02-26 00:00:00+00:00,"Ladeira Elisa da Rocha, 69 João Pinheiro 13964-513 Araújo da Prata / PB",44875244,clientes.csv
+908,Vitor Gabriel,Dias,acardoso@example.com,PF,2021-04-02 10:22:00+00:00,15840637939,1948-03-25 00:00:00+00:00,"Passarela Lucca Castro, 73 Vila Paris 99268696 Farias / BA",42603833,clientes.csv
+945,Caio,Dias,moraesmarina@example.org,PF,2016-05-10 13:56:00+00:00,97586043175,1955-06-11 00:00:00+00:00,"Fazenda Emanuel Gomes, 6 Cruzeiro 29428-910 Novaes / SP",23176352,clientes.csv
+5,Daniela,Lima,yago42@example.net,PF,2015-01-14 11:53:00+00:00,07125964370,1994-03-04 00:00:00+00:00,"Lago de Moraes, 592 Mirtes 10935-233 Nascimento de Peixoto / AL",96027142,clientes.csv
+262,João Lucas,Lima,brunaduarte@example.org,PF,2019-10-19 11:14:00+00:00,35870296447,1950-10-17 00:00:00+00:00,"Rua João Lucas Freitas, 46 Vila Nova Cachoeirinha 2ª Seção 97602-589 Castro de Goiás / AC",29942354,clientes.csv
+281,Enrico,Lima,fernandesbryan@example.net,PF,2016-06-27 15:06:00+00:00,18074639231,1978-01-15 00:00:00+00:00,"Praia Isabelly Martins, 7 Morro Dos Macacos 27993489 da Mota do Amparo / MS",97628818,clientes.csv
+352,Carolina,Lima,maria-sophiacardoso@example.com,PF,2022-06-05 14:12:00+00:00,65807931475,1948-07-19 00:00:00+00:00,"Trecho de Campos, 54 Cônego Pinheiro 1ª Seção 77765-955 Novaes / AP",57113154,clientes.csv
+387,Isaac,Lima,nicolecardoso@example.com,PF,2014-02-08 13:28:00+00:00,86910372530,1945-07-22 00:00:00+00:00,"Chácara Pietra Nascimento, 7 Apolonia 81600-416 Novaes das Pedras / AL",26119706,clientes.csv
+522,João Lucas,Lima,barbosamariana@example.org,PF,2016-11-05 13:26:00+00:00,74096325180,1990-05-05 00:00:00+00:00,"Avenida Mariana Rezende, 42 Fernão Dias 25175-265 Ramos / DF",80317732,clientes.csv
+729,Benjamin,Lima,kaiquepeixoto@example.net,PF,2020-08-21 10:13:00+00:00,09542187602,1956-08-05 00:00:00+00:00,"Avenida Luna Correia, 67 Outro 07065604 Correia / SP",77226042,clientes.csv
+887,Kevin,Lima,kamilly26@example.net,PF,2021-02-27 11:43:00+00:00,53816904793,1950-07-09 00:00:00+00:00,"Passarela Silva, 4 Vila Nova Cachoeirinha 2ª Seção 92334096 Alves do Oeste / ES",12716003,clientes.csv
+70,Enrico,Melo,pedro-henriqueviana@example.org,PF,2021-02-18 15:23:00+00:00,41896203515,1988-11-08 00:00:00+00:00,"Esplanada Rezende, 82 Vila Minaslandia 86011416 Fernandes / SC",37988526,clientes.csv
+226,Isabella,Melo,vramos@example.com,PF,2017-01-14 11:27:00+00:00,71645280985,1952-10-01 00:00:00+00:00,"Viela Theo Ramos, 14 Paquetá 59350-231 Pereira da Serra / SC",16954952,clientes.csv
+239,Bernardo,Melo,maria-alice61@example.net,PF,2017-02-25 16:31:00+00:00,32745986155,1979-04-26 00:00:00+00:00,"Fazenda Gomes, 81 Cidade Jardim Taquaril 81318-214 da Rocha do Galho / PE",51092202,clientes.csv
+265,Heitor,Melo,vitor-gabrielmonteiro@example.com,PF,2019-06-05 11:17:00+00:00,59806732103,1989-10-25 00:00:00+00:00,"Vila Gonçalves, 11 Pousada Santo Antonio 46466-651 Ferreira / GO",96975888,clientes.csv
+366,Pedro,Melo,arthurvieira@example.com,PF,2014-06-06 15:19:00+00:00,80946152730,1978-03-21 00:00:00+00:00,"Lago de Barros, 8 Sport Club 21887406 Monteiro das Flores / GO",73739486,clientes.csv
+467,Gustavo Henrique,Melo,da-cunhabrenda@example.com,PF,2018-02-26 12:52:00+00:00,53270984197,1999-10-12 00:00:00+00:00,"Colônia de Ribeiro, 720 Ademar Maldonado 84104-262 Pereira / ES",50832820,clientes.csv
+602,Thomas,Melo,mda-rocha@example.net,PF,2018-10-24 13:07:00+00:00,54967108202,1991-08-25 00:00:00+00:00,"Vila de Pereira, 48 Mantiqueira 16617426 Cardoso / BA",77360182,clientes.csv
+691,Raquel,Melo,thiago84@example.net,PF,2020-07-15 16:46:00+00:00,87435160253,1978-08-21 00:00:00+00:00,Sítio Enzo Fernandes Madre Gertrudes 07858527 da Cruz Verde / AP,51214338,clientes.csv
+783,Nicole,Melo,ericknogueira@example.com,PF,2015-09-21 11:35:00+00:00,60214398722,1968-07-13 00:00:00+00:00,"Sítio Teixeira, 99 Conjunto Jatoba 48852-845 Correia de Goiás / PI",49990438,clientes.csv
+786,Luna,Melo,oliveiradavi@example.net,PF,2019-01-21 14:29:00+00:00,12538697409,1959-05-16 00:00:00+00:00,"Morro Kaique Fogaça, 5 Barão Homem De Melo 2ª Seção 99410668 Fernandes / RN",84504002,clientes.csv
+792,Levi,Melo,da-cunhajoao-guilherme@example.net,PF,2018-12-08 12:54:00+00:00,06194728558,1977-01-11 00:00:00+00:00,"Vereda Vieira, 835 Baleia 98810617 Oliveira da Prata / BA",63158375,clientes.csv
+811,Yuri,Melo,mouralivia@example.com,PF,2018-08-06 11:04:00+00:00,94316270869,1972-11-13 00:00:00+00:00,"Estrada Nicole Moraes, 36 Vila Petropolis 83982453 Alves / TO",69025958,clientes.csv
+834,Luna,Melo,caldeiranicolas@example.com,PF,2015-03-25 14:02:00+00:00,41628739509,1967-09-20 00:00:00+00:00,"Vila Fernandes, 242 Vila Satélite 62724113 Fernandes da Mata / RJ",05254597,clientes.csv
+911,Daniel,Melo,nicole57@example.com,PF,2011-09-22 12:17:00+00:00,57618490201,1984-03-23 00:00:00+00:00,"Vale Antônio Lima, 4 São João 47295-375 Nunes / PA",04065275,clientes.csv
+924,Melissa,Melo,samuelmonteiro@example.com,PF,2021-10-20 15:55:00+00:00,41230769552,1988-07-08 00:00:00+00:00,Trecho Daniel Freitas Vila Dos Anjos 03780697 Nascimento / PB,47546871,clientes.csv
+993,Beatriz,Melo,brendacaldeira@example.org,PF,2017-10-07 11:40:00+00:00,78691432004,1998-03-16 00:00:00+00:00,"Parque Rodrigues, 104 Nova America 72291173 Peixoto / TO",88422547,clientes.csv
+56,Maria Luiza,Alves,souzasophie@example.org,PF,2022-09-21 14:40:00+00:00,42869105398,1992-09-08 00:00:00+00:00,"Loteamento Campos, 6 Dona Clara 75778-811 Pires das Flores / SP",87868132,clientes.csv
+71,Luiza,Alves,sdias@example.com,PF,2013-12-14 13:59:00+00:00,57896241030,1954-12-31 00:00:00+00:00,"Via Augusto Moura, 59 Vila Independencia 2ª Seção 01782369 Vieira Grande / AL",67750393,clientes.csv
+92,Daniel,Alves,carvalhofernando@example.com,PF,2017-02-03 15:31:00+00:00,92354067143,1969-11-22 00:00:00+00:00,"Alameda Maria Clara Lopes, 48 Alto Barroca 93067-803 Ramos da Serra / RJ",30314554,clientes.csv
+116,Isaac,Alves,fmoraes@example.com,PF,2014-10-17 13:19:00+00:00,78329051668,1953-08-01 00:00:00+00:00,"Setor Silveira, 9 Esperança 54390-541 Cavalcanti / PB",75462082,clientes.csv
+289,Maria Alice,Alves,renanmoura@example.net,PF,2022-12-11 14:34:00+00:00,82670359159,1983-02-14 00:00:00+00:00,Lago da Cunha São Francisco Das Chagas 39623597 da Cunha / MS,11965789,clientes.csv
+364,Miguel,Alves,bcarvalho@example.net,PF,2013-09-07 14:06:00+00:00,80675143993,1967-07-30 00:00:00+00:00,"Favela Mendes, 15 Cônego Pinheiro 1ª Seção 48858415 Ramos / PI",14157016,clientes.csv
+381,Melissa,Alves,oliveiracecilia@example.net,PF,2016-10-21 15:50:00+00:00,75348102997,1972-11-01 00:00:00+00:00,"Parque Lucca Farias, 16 Vila Madre Gertrudes 3ª Seção 09192-662 da Rosa de da Cruz / RO",26941177,clientes.csv
+421,Mirella,Alves,luna28@example.com,PF,2020-04-24 10:07:00+00:00,90364852747,1970-11-09 00:00:00+00:00,"Loteamento Rodrigues, 869 Palmares 97692-838 da Cunha / AM",88078064,clientes.csv
+664,Clara,Alves,oliviasantos@example.org,PF,2017-11-12 15:21:00+00:00,42160379506,1975-06-12 00:00:00+00:00,"Distrito Ferreira, 19 São Luiz 77702611 Nascimento do Norte / RS",02434042,clientes.csv
+788,Lavínia,Alves,diogoramos@example.org,PF,2021-06-11 11:11:00+00:00,74205986300,1954-01-02 00:00:00+00:00,"Condomínio de Duarte, 4 Alta Tensão 2ª Seção 90644-133 Pereira / PA",25512578,clientes.csv
+829,Sarah,Alves,rauldas-neves@example.com,PF,2020-04-16 10:33:00+00:00,27480351607,1946-09-06 00:00:00+00:00,"Distrito de da Mota, 41 Aeroporto 74948002 da Cunha / PI",98200059,clientes.csv
+847,Thiago,Alves,bda-rocha@example.com,PF,2017-10-23 12:25:00+00:00,53918670457,1976-09-25 00:00:00+00:00,"Viaduto Laura Pinto, 5 Vila Santa Monica 1ª Seção 93180-322 da Rosa / SP",31500163,clientes.csv
+852,Isabelly,Alves,joao-lucas08@example.com,PF,2015-07-01 16:05:00+00:00,41673908500,1983-10-20 00:00:00+00:00,"Trecho de Barbosa, 9 Lagoinha Leblon 56609-518 Ferreira / ES",18876575,clientes.csv
+991,Luiz Miguel,Alves,luana66@example.com,PF,2019-02-14 13:36:00+00:00,58760912430,1964-10-26 00:00:00+00:00,"Chácara de Moreira, 60 Olaria 22714-326 Ribeiro da Mata / AM",86294895,clientes.csv
+90,João,Costa,nina62@example.com,PF,2014-05-15 13:06:00+00:00,92605713830,1947-08-21 00:00:00+00:00,"Feira de Teixeira, 4 Laranjeiras 89122-999 Pires / SP",38071009,clientes.csv
+233,Catarina,Costa,joao-felipecorreia@example.org,PF,2014-12-02 14:14:00+00:00,60375182977,1961-12-03 00:00:00+00:00,"Passarela de da Conceição, 2 Centro 93490-179 Moraes de Oliveira / AL",38180255,clientes.csv
+356,Cecília,Costa,emilly14@example.org,PF,2014-01-13 11:30:00+00:00,09281356759,1950-11-13 00:00:00+00:00,Lago de Jesus Esperança 91251916 da Cruz / SP,89813224,clientes.csv
+493,Laís,Costa,silveiralavinia@example.com,PF,2017-12-19 16:53:00+00:00,86740215901,1992-05-08 00:00:00+00:00,Parque Moura Parque São José 91515-389 Nascimento / MG,98259386,clientes.csv
+676,Maria Vitória,Costa,rochanina@example.org,PF,2016-04-25 15:44:00+00:00,18295403788,1955-11-10 00:00:00+00:00,"Jardim da Rocha, 65 Minaslandia 48773387 Araújo / BA",67484257,clientes.csv
+890,Maysa,Costa,ida-rosa@example.org,PF,2013-12-11 14:23:00+00:00,28690317503,2001-06-17 00:00:00+00:00,"Colônia Ferreira, 1 Suzana 76789911 Gomes da Praia / MT",07873123,clientes.csv
+957,Beatriz,Costa,nascimentobruno@example.org,PF,2020-08-10 15:07:00+00:00,62798340500,1974-10-21 00:00:00+00:00,"Travessa de Sales, 37 Jardim América 26138-341 da Luz / PA",56424819,clientes.csv
+38,Augusto,Cunha,cda-cunha@example.net,PF,2021-08-23 12:15:00+00:00,61928430589,1984-07-01 00:00:00+00:00,"Residencial de Vieira, 57 Conjunto Serra Verde 85249271 Rocha / MG",81473142,clientes.csv
+55,Sophie,Cunha,oliveiravitor@example.com,PF,2016-11-10 14:25:00+00:00,52193470804,1970-05-16 00:00:00+00:00,Passarela de Costela Senhor Dos Passos 66807-828 da Rocha / RJ,19744436,clientes.csv
+150,Pedro Lucas,Cunha,jesusjulia@example.com,PF,2021-11-04 11:27:00+00:00,38541762955,2002-04-14 00:00:00+00:00,"Distrito de Cardoso, 66 Vila Inestan 46530-625 Costela / ES",74907782,clientes.csv
+211,João Miguel,Cunha,davi-lucas04@example.net,PF,2021-03-10 12:41:00+00:00,35167890420,1942-10-30 00:00:00+00:00,"Praça de Campos, 98 São Salvador 91131699 Nunes / MT",07845704,clientes.csv
+331,Vitória,Cunha,lopesemanuel@example.com,PF,2012-09-22 16:29:00+00:00,18702469502,1967-01-15 00:00:00+00:00,Distrito de Gonçalves Inconfidência 55785823 da Mota de Moura / SP,11168371,clientes.csv
+452,Kevin,Cunha,dmonteiro@example.com,PF,2020-07-18 11:22:00+00:00,12849570397,1954-12-27 00:00:00+00:00,Travessa de Cardoso Nossa Senhora Da Conceição 41836-383 Dias Alegre / SC,43803139,clientes.csv
+587,Mariana,Cunha,maria-eduarda57@example.org,PF,2019-09-06 15:59:00+00:00,90325176868,1992-08-13 00:00:00+00:00,Campo Stella Ferreira Novo Ouro Preto 12789-557 Pires / PI,50946020,clientes.csv
+649,Clarice,Cunha,brenda34@example.net,PF,2016-04-11 13:35:00+00:00,63152804989,1958-10-02 00:00:00+00:00,"Viela Thales Santos, 133 Vila Santa Monica 2ª Seção 08043-756 Almeida Paulista / MT",37183556,clientes.csv
+663,João Pedro,Cunha,carlos-eduardoda-luz@example.org,PF,2020-07-21 14:21:00+00:00,06823519703,1977-06-17 00:00:00+00:00,Via Ferreira Vila Dos Anjos 28261187 Castro / RN,03481410,clientes.csv
+720,Lara,Cunha,thomasbarbosa@example.com,PF,2021-03-23 10:56:00+00:00,78062913422,1955-12-14 00:00:00+00:00,"Setor de Rodrigues, 46 Santa Margarida 46508-985 Campos de Goiás / ES",70396535,clientes.csv
+741,Gustavo,Cunha,correiaemanuelly@example.org,PF,2012-03-03 14:17:00+00:00,23760459838,1955-11-13 00:00:00+00:00,Favela Luiz Otávio Santos Tupi B 43588859 Rezende da Mata / SC,77732400,clientes.csv
+780,Thiago,Cunha,carvalhonicolas@example.com,PF,2018-02-05 11:35:00+00:00,35274869173,1981-04-11 00:00:00+00:00,"Avenida Gonçalves, 38 Ademar Maldonado 06852555 Ribeiro Alegre / PE",99956563,clientes.csv
+866,Brenda,Cunha,qcaldeira@example.net,PF,2019-06-22 13:36:00+00:00,93647582182,1942-07-26 00:00:00+00:00,"Esplanada Levi Barbosa, 216 Vila São João Batista 50276-230 Silva / GO",43609121,clientes.csv
+933,Leonardo,Cunha,aragaolorena@example.net,PF,2015-08-12 13:49:00+00:00,73941652800,2003-11-20 00:00:00+00:00,"Avenida Cunha, 13 Flavio Marques Lisboa 36827006 Caldeira de Martins / ES",25715953,clientes.csv
+941,Otávio,Cunha,carvalhonicole@example.org,PF,2022-05-22 12:02:00+00:00,31084269589,1963-02-07 00:00:00+00:00,"Viela Farias, 926 Heliopolis 61000-447 Barros Grande / SE",20775963,clientes.csv
+68,Lorena,Gomes,nrezende@example.net,PF,2019-08-11 11:02:00+00:00,83260751408,1955-10-09 00:00:00+00:00,"Rodovia Alexia Costela, 374 Vila Madre Gertrudes 4ª Seção 35410645 Melo / PA",13577256,clientes.csv
+79,Milena,Gomes,bsilva@example.com,PF,2022-12-03 10:51:00+00:00,89372604178,1980-02-11 00:00:00+00:00,"Alameda Benício Sales, 68 São Sebastião 87879-290 da Rocha da Mata / PA",31297275,clientes.csv
+157,Emanuella,Gomes,antoniosilva@example.com,PF,2017-08-20 12:13:00+00:00,65928430124,2006-05-29 00:00:00+00:00,Vale Santos Vila Mantiqueira 16535-555 Lopes / MT,45442696,clientes.csv
+195,Luiz Fernando,Gomes,vcastro@example.net,PF,2011-03-08 13:26:00+00:00,04685312970,1967-11-28 00:00:00+00:00,"Largo de Sales, 95 Lindéia 03767449 Aragão / GO",13895327,clientes.csv
+369,João Lucas,Gomes,lribeiro@example.net,PF,2022-10-09 11:31:00+00:00,25638904115,1965-04-29 00:00:00+00:00,"Chácara Cunha, 551 Serra 26207-436 Silveira / CE",27315383,clientes.csv
+499,Helena,Gomes,fda-mota@example.org,PF,2022-11-07 11:37:00+00:00,50374218960,2002-01-24 00:00:00+00:00,"Loteamento de Vieira, 36 Vila Nossa Senhora Do Rosário 99556-419 da Conceição do Oeste / SP",58899466,clientes.csv
+567,Bryan,Gomes,hrezende@example.com,PF,2011-05-16 10:17:00+00:00,61952048702,1997-04-06 00:00:00+00:00,"Núcleo de Freitas, 378 Miramar 12606621 Correia / ES",34609558,clientes.csv
+609,Larissa,Gomes,ana-laura55@example.org,PF,2017-05-14 15:03:00+00:00,45920867167,2006-01-18 00:00:00+00:00,"Lago de Gonçalves, 6 Piratininga 53005555 Moreira Grande / SP",92215516,clientes.csv
+731,Felipe,Gomes,gcostela@example.net,PF,2017-07-21 11:57:00+00:00,97154830204,1995-12-03 00:00:00+00:00,"Esplanada Nascimento, 27 Beira Linha 18256-269 Souza do Oeste / MS",85811670,clientes.csv
+964,Bianca,Gomes,da-rosamariana@example.com,PF,2021-06-24 14:15:00+00:00,46589137048,1970-08-10 00:00:00+00:00,"Núcleo Lima, 184 Garças 64685-353 Gonçalves das Pedras / SP",71253234,clientes.csv
+972,Daniel,Gomes,joao-felipe48@example.net,PF,2010-08-10 15:41:00+00:00,97528614319,1991-10-24 00:00:00+00:00,"Lago de Sales, 131 Itatiaia 06318-414 Silveira / AC",42328349,clientes.csv
+73,Milena,Jesus,xvieira@example.com,PF,2012-06-21 14:25:00+00:00,92503741606,1988-09-12 00:00:00+00:00,"Parque Araújo, 352 Estoril 11290-320 Pinto da Serra / MA",74802721,clientes.csv
+114,Rodrigo,Jesus,danielapinto@example.com,PF,2022-11-11 11:04:00+00:00,65891027402,1949-03-21 00:00:00+00:00,"Esplanada de Lopes, 86 Santa Monica 48561977 da Cunha / RS",84406630,clientes.csv
+298,Nicolas,Jesus,ryansantos@example.org,PF,2012-04-21 15:53:00+00:00,50948721332,2001-01-19 00:00:00+00:00,"Rodovia Ferreira, 21 Pindura Saia 42451-455 Barros da Serra / CE",04065364,clientes.csv
+327,Maria Alice,Jesus,da-motaluiz-henrique@example.org,PF,2021-10-08 11:35:00+00:00,54368071271,1951-02-26 00:00:00+00:00,Pátio Maria Clara Cavalcanti Beira Linha 75846700 Duarte / MS,32770840,clientes.csv
+328,Benjamin,Jesus,davi-luccapinto@example.net,PF,2017-03-04 13:03:00+00:00,65917204802,1971-10-11 00:00:00+00:00,"Estação da Cunha, 64 Vila Santo Antônio Barroquinha 42157-327 Teixeira de Farias / RS",10559302,clientes.csv
+523,Gabrielly,Jesus,laurada-mata@example.net,PF,2013-03-18 10:44:00+00:00,49028157611,1951-01-05 00:00:00+00:00,"Sítio de Moraes, 68 Nova Granada 53754-205 da Mata de Alves / RO",87182675,clientes.csv
+675,Camila,Jesus,barbosamaite@example.com,PF,2019-04-24 13:55:00+00:00,62548170985,1963-08-25 00:00:00+00:00,"Esplanada Fernando da Costa, 7 Vila Santo Antônio 24496828 Freitas / PA",96168071,clientes.csv
+696,Luiza,Jesus,costarenan@example.com,PF,2021-12-24 13:02:00+00:00,47168590375,1996-06-16 00:00:00+00:00,"Favela Ribeiro, 78 Delta 25034-385 Oliveira / AP",23037823,clientes.csv
+822,Bárbara,Jesus,milenada-rocha@example.com,PF,2022-12-16 15:58:00+00:00,60214893570,1952-07-29 00:00:00+00:00,Recanto Enzo Gabriel da Luz Vila São Francisco 39509-701 Melo / AM,76706799,clientes.csv
+982,Beatriz,Jesus,fariasluiza@example.com,PF,2019-11-25 11:04:00+00:00,35046798166,1949-09-08 00:00:00+00:00,"Vereda de Alves, 96 Palmeiras 95190-216 Freitas / PR",26839985,clientes.csv
+62,Ana Vitória,Lopes,pdias@example.net,PF,2010-12-02 12:14:00+00:00,43128695709,1957-02-18 00:00:00+00:00,"Campo João Felipe Nascimento, 2 São Bernardo 72648321 Pires Alegre / MG",56682892,clientes.csv
+152,Davi,Lopes,gcosta@example.com,PF,2017-07-01 14:56:00+00:00,10425897397,2007-02-26 00:00:00+00:00,"Quadra Pereira, 23 Cardoso 27987-882 Castro / AC",23590188,clientes.csv
+291,Carlos Eduardo,Lopes,otavio24@example.org,PF,2012-02-26 12:34:00+00:00,85219306405,1991-07-06 00:00:00+00:00,"Alameda Isabel Silva, 31 Vila Havaí 11364-247 Nunes / DF",68301753,clientes.csv
+350,Isis,Lopes,diogoaraujo@example.com,PF,2018-11-15 15:42:00+00:00,24096837547,1961-01-08 00:00:00+00:00,"Lagoa Benjamin Correia, 736 Suzana 65158388 da Costa das Flores / PR",07473442,clientes.csv
+427,Gabriel,Lopes,pazevedo@example.com,PF,2019-02-18 14:37:00+00:00,26314078903,1955-12-09 00:00:00+00:00,Lago Maria Julia Rodrigues Taquaril 53270892 Lopes Verde / CE,44978329,clientes.csv
+439,Isabella,Lopes,igorcampos@example.org,PF,2019-05-18 11:42:00+00:00,57046238162,1966-10-23 00:00:00+00:00,"Rodovia de Novaes, 89 Boa Esperança 76062-783 Costa / AM",30513678,clientes.csv
+450,Thales,Lopes,uda-mata@example.com,PF,2019-04-01 12:40:00+00:00,50368192415,1964-02-24 00:00:00+00:00,"Esplanada Sales, 2 Califórnia 01064869 Melo / SE",88390892,clientes.csv
+573,Cecília,Lopes,joao19@example.com,PF,2021-05-11 15:05:00+00:00,14903578232,1991-11-18 00:00:00+00:00,"Campo Lucas Costa, 309 Universitário 27503-697 Cardoso de da Rosa / AM",55776517,clientes.csv
+604,Gabriela,Lopes,aliciasilva@example.com,PF,2022-03-20 16:32:00+00:00,76104532934,1986-09-01 00:00:00+00:00,"Vereda Oliveira, 56 Santa Rita De Cássia 72625-217 Pinto / SC",44743727,clientes.csv
+605,Sophia,Lopes,gabrielcampos@example.net,PF,2022-05-02 16:57:00+00:00,51840293705,1986-12-09 00:00:00+00:00,"Alameda Almeida, 8 Santa Isabel 62289-773 Freitas dos Dourados / RO",80918276,clientes.csv
+670,Marina,Lopes,goncalvesclara@example.com,PF,2022-10-25 14:11:00+00:00,92615387464,1979-03-17 00:00:00+00:00,"Aeroporto Fogaça, 6 Outro 84244907 das Neves / PR",21092961,clientes.csv
+825,Gustavo Henrique,Lopes,beatriz24@example.net,PF,2022-04-28 14:01:00+00:00,95367214819,1990-03-11 00:00:00+00:00,"Rua de Alves, 21 Gameleira 20078768 Viana Paulista / CE",84143888,clientes.csv
+864,Benício,Lopes,leandrodias@example.org,PF,2017-04-28 15:30:00+00:00,84597123628,1998-07-03 00:00:00+00:00,"Feira de Monteiro, 67 Vila Mangueiras 92992-146 Santos da Praia / SP",29563668,clientes.csv
+99,Heloísa,Moura,manuela79@example.net,PF,2017-10-14 12:58:00+00:00,03251698702,1945-02-18 00:00:00+00:00,"Vale de Pinto, 77 Alpes 83294-846 Ramos / RJ",64841594,clientes.csv
+388,Heloísa,Moura,novaesluiz-fernando@example.org,PF,2017-02-14 12:43:00+00:00,34087561984,1944-05-14 00:00:00+00:00,"Praça Yuri Martins, 52 Itapoa 48374113 Azevedo / AM",06447430,clientes.csv
+431,João,Moura,da-matabreno@example.org,PF,2013-11-20 11:12:00+00:00,41570283680,1994-07-06 00:00:00+00:00,Viela Giovanna Cardoso Castanheira 31235258 Ferreira / TO,20931894,clientes.csv
+501,Evelyn,Moura,heitorgoncalves@example.org,PF,2018-06-20 14:51:00+00:00,50198674384,2005-05-04 00:00:00+00:00,"Campo Maria Eduarda Peixoto, 536 Europa 43797481 da Mata do Galho / SP",29074901,clientes.csv
+556,Melissa,Moura,da-luzlorena@example.org,PF,2020-06-08 14:51:00+00:00,95086372429,1947-03-27 00:00:00+00:00,"Distrito Gabriel Cavalcanti, 48 Ouro Preto 68992416 Monteiro do Norte / BA",42839110,clientes.csv
+575,Bruno,Moura,theo66@example.com,PF,2015-07-27 11:15:00+00:00,61947820303,2001-10-26 00:00:00+00:00,"Travessa Ferreira, 96 Jatobá 98474439 Ferreira / TO",39617502,clientes.csv
+653,Maria Clara,Moura,ryan75@example.com,PF,2016-06-16 14:20:00+00:00,79236148069,1985-04-03 00:00:00+00:00,Praia de Barbosa Bela Vitoria 48748186 Pereira do Oeste / SC,43287847,clientes.csv
+706,Juan,Moura,maria-fernanda15@example.org,PF,2019-01-10 15:36:00+00:00,75439182004,2000-04-24 00:00:00+00:00,"Jardim Caroline Teixeira, 46 Goiania 56851205 da Mata / MA",91580802,clientes.csv
+796,Benício,Moura,emillyfogaca@example.org,PF,2019-11-08 15:59:00+00:00,74820619322,1947-04-26 00:00:00+00:00,"Passarela Mendes, 34 Lajedo 43858130 Porto / RS",39582953,clientes.csv
+946,Brenda,Moura,levi65@example.org,PF,2016-03-05 10:07:00+00:00,28417905332,1977-02-19 00:00:00+00:00,"Feira de da Cruz, 282 Esplanada 65178537 Alves do Norte / TO",48090423,clientes.csv
+990,Igor,Moura,duartesabrina@example.net,PF,2020-01-23 16:28:00+00:00,37295460829,1993-10-22 00:00:00+00:00,"Lago Novaes, 24 Boa União 1ª Seção 74015-731 Cardoso de Moura / MS",92666276,clientes.csv
+57,Luna,Nunes,gustavo12@example.org,PF,2017-05-04 16:51:00+00:00,61842957309,1969-09-02 00:00:00+00:00,"Vale de Rezende, 953 Ápia 55803-917 Moura / PA",80881095,clientes.csv
+254,Ana Carolina,Nunes,mcostela@example.net,PF,2012-10-24 13:48:00+00:00,61283540924,1952-12-22 00:00:00+00:00,"Recanto de da Luz, 9 Santa Sofia 78694-248 Nogueira do Sul / MA",98430781,clientes.csv
+303,Emilly,Nunes,antoniocavalcanti@example.org,PF,2017-04-11 13:13:00+00:00,31092487514,1982-11-03 00:00:00+00:00,"Trevo Gabriela Porto, 67 Colégio Batista 35807-329 Castro da Prata / AL",14585816,clientes.csv
+457,Camila,Nunes,pietra44@example.com,PF,2017-04-14 11:13:00+00:00,39154086205,1979-04-30 00:00:00+00:00,"Estação Azevedo, 75 Vila Da Luz 40014970 Cardoso / CE",47534613,clientes.csv
+515,Ana Laura,Nunes,martinsdiego@example.com,PF,2014-04-17 15:32:00+00:00,45720689176,2000-07-10 00:00:00+00:00,"Residencial Kamilly Lima, 49 São José 32763-452 Costela / AL",81853963,clientes.csv
+616,Lucca,Nunes,fernandateixeira@example.org,PF,2017-08-04 10:47:00+00:00,21869573021,1969-07-18 00:00:00+00:00,"Lagoa de Pereira, 76 Xangri-Lá 73656217 Martins dos Dourados / AP",06759880,clientes.csv
+638,Ana Carolina,Nunes,maria-sophia30@example.org,PF,2018-07-05 11:41:00+00:00,37259810432,1979-01-21 00:00:00+00:00,"Via Santos, 76 Mantiqueira 45911-781 Campos do Galho / RS",93769315,clientes.csv
+717,Renan,Nunes,gpeixoto@example.net,PF,2015-02-21 12:48:00+00:00,34928156773,1973-09-19 00:00:00+00:00,Jardim de da Rocha Conjunto Capitão Eduardo 14991503 Castro / RR,06635669,clientes.csv
+836,Emanuelly,Nunes,vitor-gabriel68@example.com,PF,2022-08-23 11:20:00+00:00,75298604102,1949-12-01 00:00:00+00:00,"Trecho de Barros, 13 Frei Leopoldo 70568448 da Costa / TO",30163306,clientes.csv
+871,Lucca,Nunes,alice24@example.org,PF,2022-08-22 14:00:00+00:00,15903426824,1984-08-19 00:00:00+00:00,"Núcleo Guilherme Porto, 2 Varzea Da Palma 25918-822 Rodrigues / AP",05487000,clientes.csv
+879,Anthony,Nunes,barbarajesus@example.org,PF,2013-07-12 10:44:00+00:00,29146385070,1962-08-03 00:00:00+00:00,Praça de Alves Santo André 10331-058 Costa / DF,15103868,clientes.csv
+917,Theo,Nunes,diogofernandes@example.net,PF,2016-05-18 11:07:00+00:00,70241896576,1947-12-13 00:00:00+00:00,"Distrito de da Luz, 88 Cabana Do Pai Tomás 27391181 da Rosa / MS",15799330,clientes.csv
+42,Alexandre,Pinto,vitor-hugobarbosa@example.net,PF,2013-04-12 12:10:00+00:00,05862317902,1959-06-09 00:00:00+00:00,"Ladeira Araújo, 39 Minaslandia 95368818 Ribeiro / AM",72785264,clientes.csv
+117,Igor,Pinto,noahteixeira@example.net,PF,2022-06-22 10:15:00+00:00,03945261805,1961-04-18 00:00:00+00:00,"Campo Pires, 311 Conjunto Jatoba 63845-548 Silveira / SE",61967117,clientes.csv
+261,Maria Luiza,Pinto,maria-luiza75@example.net,PF,2015-09-20 12:35:00+00:00,58046917320,1953-12-30 00:00:00+00:00,"Avenida Nunes, 47 Vila Ipiranga 66706366 Rodrigues / ES",11151018,clientes.csv
+266,Nicolas,Pinto,danielribeiro@example.net,PF,2016-09-15 11:01:00+00:00,47218593682,1994-10-06 00:00:00+00:00,"Passarela de da Costa, 11 Betânia 12740926 Cardoso / TO",49973191,clientes.csv
+292,Agatha,Pinto,carvalhovinicius@example.net,PF,2015-10-10 12:03:00+00:00,83591604739,1985-04-23 00:00:00+00:00,"Feira Elisa da Costa, 716  Jonas Veiga 78834-553 Moraes / RN",14310685,clientes.csv
+383,Calebe,Pinto,danielada-paz@example.org,PF,2017-01-24 13:00:00+00:00,93085462783,1956-01-09 00:00:00+00:00,"Condomínio de Moura, 56 São Gonçalo 00106888 Gonçalves / RS",93285302,clientes.csv
+396,Maria,Pinto,luiz-felipeduarte@example.com,PF,2021-09-24 11:11:00+00:00,17286304950,1972-09-03 00:00:00+00:00,"Rodovia Sales, 1 Solimoes 57858-848 Lopes / PI",39842347,clientes.csv
+580,Cecília,Pinto,rafaelnunes@example.net,PF,2014-05-04 13:13:00+00:00,50283714662,1946-05-11 00:00:00+00:00,Travessa de Dias Guarani 97610874 Rocha / ES,35366296,clientes.csv
+719,Daniel,Pinto,gabrielcunha@example.com,PF,2016-08-16 13:16:00+00:00,83716205940,2001-05-23 00:00:00+00:00,"Chácara de Ribeiro, 38 Funcionários 23426864 da Cruz de Melo / RJ",65540758,clientes.csv
+805,Lara,Pinto,brunanunes@example.net,PF,2011-05-08 14:35:00+00:00,23160874508,1953-06-30 00:00:00+00:00,Loteamento Augusto Cardoso Bom Jesus 80633-996 Rezende do Campo / SE,37512880,clientes.csv
+966,Carlos Eduardo,Pinto,baraujo@example.net,PF,2013-11-05 15:33:00+00:00,81306475244,1943-12-23 00:00:00+00:00,"Quadra Gabrielly Moreira, 2 Vila Maria 33753217 Gomes de Minas / SE",78125333,clientes.csv
+52,Otávio,Pires,brunagoncalves@example.net,PF,2022-08-14 15:20:00+00:00,56843729029,1955-02-26 00:00:00+00:00,"Rodovia Isaac Silva, 99 Vila Santa Monica 1ª Seção 54647-803 Ramos de Minas / AC",91403292,clientes.csv
+82,Kamilly,Pires,joao-felipe15@example.org,PF,2019-07-03 13:17:00+00:00,51832947041,1955-03-09 00:00:00+00:00,"Esplanada da Cruz, 23 Vila Nova Cachoeirinha 3ª Seção 10616-772 Caldeira / AM",16914199,clientes.csv
+201,Olivia,Pires,samuelcardoso@example.org,PF,2021-11-12 16:43:00+00:00,53024761934,1948-01-29 00:00:00+00:00,"Ladeira Nicolas Cardoso, 319 Túnel De Ibirité 18390285 Cardoso / SE",92524874,clientes.csv
+250,Sophia,Pires,araujopietra@example.com,PF,2018-12-08 13:43:00+00:00,31846207517,1964-07-03 00:00:00+00:00,"Loteamento Bernardo Pinto, 7 Vila Pilar 00343041 Pereira / RN",48576950,clientes.csv
+269,Pedro Miguel,Pires,vitoria03@example.net,PF,2013-01-05 13:51:00+00:00,54867319228,2002-06-18 00:00:00+00:00,"Parque de Melo, 41 Piratininga 03368361 Peixoto / MG",29962922,clientes.csv
+334,Marina,Pires,marina08@example.com,PF,2016-10-08 11:12:00+00:00,70826954111,1998-06-28 00:00:00+00:00,"Largo Yasmin Nascimento, 62 Fazendinha 98403464 Melo / ES",17185932,clientes.csv
+433,Cecília,Pires,enzo-gabrielsouza@example.org,PF,2021-12-16 11:19:00+00:00,38956174075,1980-02-07 00:00:00+00:00,"Alameda Barros, 6 Vila Paquetá 49935-894 da Paz da Mata / AC",22473392,clientes.csv
+504,Isabelly,Pires,andre77@example.org,PF,2015-04-22 14:18:00+00:00,97234860592,1953-12-23 00:00:00+00:00,"Chácara de Caldeira, 6 Lajedo 03973-995 Pires Verde / MG",75910470,clientes.csv
+614,André,Pires,sophiaduarte@example.net,PF,2014-04-16 13:23:00+00:00,41329605870,1989-06-05 00:00:00+00:00,"Estação Pietra Costa, 19 São João 69750-619 Gomes / MG",94642477,clientes.csv
+645,Clara,Pires,estherdias@example.org,PF,2022-05-24 13:33:00+00:00,43607251916,1963-04-10 00:00:00+00:00,"Avenida Luiz Miguel Barros, 372 Miramar 49934530 Souza / RO",55592946,clientes.csv
+672,Luiz Fernando,Pires,pedro-miguel33@example.org,PF,2019-07-14 12:16:00+00:00,67940812378,2005-02-14 00:00:00+00:00,"Estrada Gabrielly Ribeiro, 5 Alto Dos Pinheiros 82111-121 Cavalcanti das Pedras / MG",72526425,clientes.csv
+973,Carlos Eduardo,Pires,emanuella37@example.net,PF,2020-12-25 15:51:00+00:00,74598306238,1944-11-25 00:00:00+00:00,"Praia Emilly Fernandes, 1 Vila Nova Gameleira 3ª Seção 43249646 Pinto dos Dourados / CE",99049657,clientes.csv
+67,Gustavo Henrique,Porto,monteiroraul@example.com,PF,2018-05-14 13:27:00+00:00,69025147801,1959-03-05 00:00:00+00:00,"Aeroporto Sarah Fernandes, 99 São Salvador 59863417 Duarte Paulista / SP",15270670,clientes.csv
+422,Nina,Porto,eloahjesus@example.com,PF,2022-11-27 13:46:00+00:00,26590438765,1961-02-28 00:00:00+00:00,"Praça Gonçalves, 53 São Gabriel 77010127 Alves Verde / DF",10730212,clientes.csv
+426,Ana Lívia,Porto,da-costaluiz-henrique@example.net,PF,2022-06-27 11:26:00+00:00,39248076122,1975-04-27 00:00:00+00:00,Lagoa Calebe Fogaça Taquaril 68451073 Pires da Prata / MS,76188259,clientes.csv
+510,Bruno,Porto,calebe47@example.com,PF,2012-03-16 13:03:00+00:00,80132457644,1978-06-14 00:00:00+00:00,"Vereda Kamilly Duarte, 27 Flavio Marques Lisboa 06545-234 da Cruz do Sul / GO",68650457,clientes.csv
+627,Yasmin,Porto,theocavalcanti@example.com,PF,2020-12-14 13:51:00+00:00,42386795047,1952-12-24 00:00:00+00:00,"Esplanada de Lima, 77 Conjunto Califórnia Ii 30064-357 da Costa dos Dourados / PI",97109620,clientes.csv
+771,Ana Vitória,Porto,evelynmoura@example.org,PF,2020-01-16 12:55:00+00:00,20684153998,1991-03-28 00:00:00+00:00,"Trevo Correia, 78 Vila Santa Rosa 07185785 Carvalho de Rocha / GO",15071262,clientes.csv
+987,Clara,Porto,moraesryan@example.org,PF,2014-08-02 14:57:00+00:00,14038965260,1955-06-20 00:00:00+00:00,"Viaduto Duarte, 76 Manacas 99172-961 Gomes da Serra / MA",23460398,clientes.csv
+32,Heloísa,Ramos,bda-mata@example.com,PF,2017-12-14 14:59:00+00:00,36120547916,1954-05-11 00:00:00+00:00,"Via de Alves, 97 Vila Piratininga Venda Nova 71086-408 Cardoso / MT",17028400,clientes.csv
+191,Nicole,Ramos,csantos@example.org,PF,2013-03-23 14:14:00+00:00,37160549848,1987-06-17 00:00:00+00:00,"Favela Ribeiro, 419 Vila Suzana Segunda Seção 40372-350 Porto / MT",00802813,clientes.csv
+232,Lorena,Ramos,livia43@example.net,PF,2013-11-27 16:57:00+00:00,85167320968,1973-03-12 00:00:00+00:00,"Recanto da Conceição, 7 Itatiaia 08586-084 Alves Verde / BA",24779740,clientes.csv
+379,Enrico,Ramos,nda-rocha@example.com,PF,2021-02-21 13:18:00+00:00,50267849338,1974-03-12 00:00:00+00:00,"Lago de Barros, 894 Marieta 1ª Seção 77018201 Santos / DF",50913156,clientes.csv
+418,Stephany,Ramos,felipegomes@example.org,PF,2016-05-12 12:48:00+00:00,67104358900,1981-08-01 00:00:00+00:00,"Viela Nogueira, 14 Caetano Furquim 18440-482 Mendes da Serra / AC",25306594,clientes.csv
+446,João Gabriel,Ramos,leandro65@example.com,PF,2015-10-08 13:35:00+00:00,43852790638,1997-04-09 00:00:00+00:00,"Núcleo Davi Lucca Fernandes, 142 Vila São Gabriel 85521997 Rezende / SP",69463503,clientes.csv
+484,Lorena,Ramos,ana-sophiaaraujo@example.com,PF,2021-07-01 12:51:00+00:00,29154706343,2005-12-31 00:00:00+00:00,"Setor de Correia, 76 Novo Glória 35723978 Pinto / PI",35663647,clientes.csv
+490,Agatha,Ramos,sarahgoncalves@example.org,PF,2021-06-07 10:30:00+00:00,58243719032,1944-10-15 00:00:00+00:00,"Esplanada Valentina Costela, 6 Antonio Ribeiro De Abreu 1ª Seção 06588-008 Caldeira do Sul / GO",18237366,clientes.csv
+496,Ian,Ramos,benicio20@example.com,PF,2020-02-27 12:50:00+00:00,07495312823,1988-11-10 00:00:00+00:00,"Recanto de Cavalcanti, 9 Nossa Senhora Da Conceição 28708-559 da Mata / AC",05583827,clientes.csv
+507,Carlos Eduardo,Ramos,yago88@example.org,PF,2015-04-20 11:35:00+00:00,95328064151,1975-11-17 00:00:00+00:00,"Passarela Alana Nogueira, 631 Monte São José 81353488 Cavalcanti dos Dourados / MA",50196064,clientes.csv
+521,Bernardo,Ramos,joao-miguel16@example.net,PF,2022-09-13 13:05:00+00:00,87236095168,1987-09-16 00:00:00+00:00,"Via Mariane Nogueira, 33 Vila Ecológica 71729-790 Silveira do Norte / MS",29201854,clientes.csv
+611,Ana Julia,Ramos,pedro-miguelmartins@example.net,PF,2019-08-06 14:42:00+00:00,16459830215,1967-04-02 00:00:00+00:00,"Área de Pereira, 4 Caiçaras 68043-152 Barbosa da Mata / SP",62394839,clientes.csv
+623,Nina,Ramos,luiz-fernando54@example.net,PF,2018-06-12 11:47:00+00:00,12643598024,1966-07-18 00:00:00+00:00,"Alameda João Vitor Gomes, 93 São Benedito 55600759 Peixoto / MG",97022268,clientes.csv
+705,Marcos Vinicius,Ramos,isabel99@example.org,PF,2015-07-24 13:19:00+00:00,24596307865,1975-08-21 00:00:00+00:00,"Estação Olivia Moreira, 2 Vila Real 1ª Seção 59820159 Sales Grande / MA",44030253,clientes.csv
+804,Bruno,Ramos,natalia23@example.org,PF,2011-12-06 13:00:00+00:00,73928540629,1975-11-06 00:00:00+00:00,Passarela da Rocha Cruzeiro 90361423 Barros / MS,23047749,clientes.csv
+815,Marcos Vinicius,Ramos,samuel86@example.com,PF,2021-06-21 14:04:00+00:00,98532061451,1982-04-21 00:00:00+00:00,"Trecho de Dias, 6 Marçola 40811068 Caldeira / RJ",59134843,clientes.csv
+859,Sophie,Ramos,dda-cruz@example.org,PF,2020-11-03 11:41:00+00:00,62943857092,2001-04-02 00:00:00+00:00,"Campo Mendes, 3 Juliana 18036-669 Dias dos Dourados / MS",03168134,clientes.csv
+989,Carlos Eduardo,Ramos,thiago39@example.net,PF,2021-11-25 14:47:00+00:00,36519748048,1948-09-02 00:00:00+00:00,"Colônia Cardoso, 4 Ribeiro De Abreu 03645860 da Cunha da Praia / MA",59192733,clientes.csv
+8,Enzo,Rocha,caiolima@example.org,PF,2021-08-13 11:07:00+00:00,14672530817,1980-06-21 00:00:00+00:00,"Loteamento Felipe Rocha, 8 Novo Glória 45229611 da Paz / SC",06016884,clientes.csv
+27,Anthony,Rocha,rafaela93@example.org,PF,2022-05-10 12:29:00+00:00,64281057994,2006-05-21 00:00:00+00:00,"Ladeira Pedro Henrique Gomes, 7 Vila São Paulo 48885-536 Almeida / SP",96570869,clientes.csv
+30,Gabriel,Rocha,silveirabryan@example.net,PF,2018-01-26 14:53:00+00:00,62594078310,1997-08-26 00:00:00+00:00,"Largo Mariana Fernandes, 88 Castelo 78209280 Cardoso do Oeste / RS",93782527,clientes.csv
+113,Lucas Gabriel,Rocha,alana30@example.net,PF,2020-01-07 14:29:00+00:00,71389504204,2001-10-07 00:00:00+00:00,"Viela Caroline Peixoto, 49 São Sebastião 86279204 Rocha dos Dourados / RN",58314883,clientes.csv
+316,Carolina,Rocha,eloah92@example.net,PF,2018-01-23 15:29:00+00:00,37056429874,1999-08-25 00:00:00+00:00,"Alameda Olivia Sales, 986 São Bernardo 01819-608 Araújo do Sul / ES",50479649,clientes.csv
+377,Clara,Rocha,moraesrebeca@example.com,PF,2016-12-15 15:58:00+00:00,20957618395,1983-02-15 00:00:00+00:00,Travessa João Felipe Mendes Paulo Vi 56830645 Correia de Souza / MA,78584453,clientes.csv
+397,Bárbara,Rocha,martinsfernanda@example.org,PF,2018-10-13 10:51:00+00:00,03169428713,2006-11-20 00:00:00+00:00,"Vale da Costa, 39 Vista Alegre 59154-504 Nunes de Fernandes / PA",49504138,clientes.csv
+441,Bryan,Rocha,salesluiz-felipe@example.net,PF,2019-06-05 16:33:00+00:00,94582670300,1970-10-04 00:00:00+00:00,"Sítio Mariane da Mota, 85 Gutierrez 24729-115 Freitas de Aragão / MT",36846137,clientes.csv
+480,Gustavo Henrique,Rocha,liviabarbosa@example.com,PF,2012-12-09 11:58:00+00:00,08597162449,1968-11-10 00:00:00+00:00,"Alameda Oliveira, 42 Horto 57639-337 da Rosa / AM",51705023,clientes.csv
+483,Luiz Otávio,Rocha,caldeiramaria-fernanda@example.net,PF,2022-10-23 11:12:00+00:00,61942870558,1946-12-09 00:00:00+00:00,"Feira Monteiro, 47 Vila Nova 65931475 Castro / MA",29387861,clientes.csv
+505,Vitor Gabriel,Rocha,brunodas-neves@example.com,PF,2013-07-27 13:47:00+00:00,43986210598,1986-05-26 00:00:00+00:00,"Condomínio de Ferreira, 4 Ermelinda 72207453 da Paz do Oeste / RO",15590730,clientes.csv
+802,Esther,Rocha,steixeira@example.org,PF,2015-11-05 11:08:00+00:00,67025139840,2006-03-30 00:00:00+00:00,"Jardim de Pinto, 52 Bonsucesso 60509-385 da Luz de Correia / BA",64912312,clientes.csv
+818,Yago,Rocha,bruna38@example.com,PF,2021-05-08 12:31:00+00:00,65478930148,1993-03-01 00:00:00+00:00,"Praça de Castro, 10 Gameleira 57583291 Martins / CE",22445315,clientes.csv
+66,Eduardo,Sales,eloahbarbosa@example.org,PF,2021-05-19 13:18:00+00:00,91762453819,1953-05-13 00:00:00+00:00,"Viela Silveira, 47 Alípio De Melo 29229921 Freitas / AM",97949601,clientes.csv
+140,Cecília,Sales,moreiraana-carolina@example.net,PF,2015-02-10 13:47:00+00:00,06245138906,2001-04-18 00:00:00+00:00,"Vale Sales, 7 Varzea Da Palma 08535-205 Cardoso de Nunes / TO",98230713,clientes.csv
+190,Juliana,Sales,jmoreira@example.org,PF,2014-10-17 14:48:00+00:00,06389147287,1973-12-14 00:00:00+00:00,"Avenida Elisa da Conceição, 69 Horto 93717-436 Barbosa das Pedras / AL",17350278,clientes.csv
+193,Ana Sophia,Sales,freitasheloisa@example.net,PF,2014-06-24 14:39:00+00:00,32487051671,1978-04-10 00:00:00+00:00,"Via Lavínia Ferreira, 86 Parque São Pedro 66412-888 Aragão Alegre / CE",84050003,clientes.csv
+345,Renan,Sales,joao-miguel93@example.net,PF,2017-12-08 13:24:00+00:00,68409753120,1970-12-08 00:00:00+00:00,Estação Isis Costela Jardim América 48676310 Martins do Sul / TO,69493799,clientes.csv
+544,Raquel,Sales,lorenzoazevedo@example.org,PF,2018-09-08 12:35:00+00:00,96251873086,1971-10-29 00:00:00+00:00,Largo Yuri Melo Nova Cintra 53237-146 Araújo / MT,95017932,clientes.csv
+593,Maria Eduarda,Sales,paulomoraes@example.org,PF,2019-01-12 10:56:00+00:00,43027896547,1943-04-04 00:00:00+00:00,"Morro Rezende, 72 Conjunto Capitão Eduardo 10739-282 das Neves / MT",26064419,clientes.csv
+615,Vitória,Sales,dda-costa@example.com,PF,2021-06-11 16:02:00+00:00,56709421830,1990-09-23 00:00:00+00:00,"Distrito Davi Lucca Novaes, 72 Horto Florestal 73320-109 Alves de Sales / AM",13709647,clientes.csv
+680,Enzo,Sales,nathanrezende@example.org,PF,2016-08-07 12:18:00+00:00,93562740107,1953-03-11 00:00:00+00:00,"Lagoa de Silveira, 52 Conjunto Jardim Filadélfia 51841-485 da Costa / GO",52737030,clientes.csv
+758,João Miguel,Sales,brenda09@example.org,PF,2014-12-25 13:17:00+00:00,60948327103,1956-11-15 00:00:00+00:00,"Viaduto Castro, 25 Grota 32361186 Almeida / ES",68408718,clientes.csv
+830,Paulo,Sales,emanuella07@example.net,PF,2018-01-11 14:07:00+00:00,47293508638,2004-05-28 00:00:00+00:00,Alameda Stella Dias Pongelupe 02733-045 Cunha Alegre / MG,21494484,clientes.csv
+843,Maria Fernanda,Sales,piresdaniela@example.net,PF,2019-08-09 10:35:00+00:00,93064872583,1969-10-13 00:00:00+00:00,Chácara Azevedo Vila Satélite 19973200 Costela de Pires / RJ,03740382,clientes.csv
+873,Isabelly,Sales,duartelais@example.org,PF,2021-05-25 15:15:00+00:00,10589267302,1976-08-17 00:00:00+00:00,"Rua Kevin Santos, 39 Custodinha 73653949 Cavalcanti / BA",19148089,clientes.csv
+931,Stephany,Sales,xmelo@example.org,PF,2020-09-14 14:09:00+00:00,65903781420,2000-11-04 00:00:00+00:00,Lagoa Cavalcanti Ouro Preto 47590033 Pinto / MG,62871467,clientes.csv
+952,Stephany,Sales,renan82@example.com,PF,2019-12-04 12:14:00+00:00,92613457007,1950-02-06 00:00:00+00:00,"Avenida Ferreira, 83 Braúnas 60747604 Rocha / MA",50636754,clientes.csv
+89,Ana Beatriz,Silva,pteixeira@example.org,PF,2021-08-26 13:23:00+00:00,52941063889,1956-01-26 00:00:00+00:00,"Estrada de Araújo, 55 Maria Helena 78047-637 Silveira / TO",53954224,clientes.csv
+97,Emanuel,Silva,lara31@example.net,PF,2021-09-28 14:36:00+00:00,81746329050,1956-07-07 00:00:00+00:00,"Jardim Eduarda Mendes, 69 Guaratã 72017454 Aragão de Mendes / SC",35556306,clientes.csv
+100,Maria,Silva,ana-sophia71@example.net,PF,2017-03-10 15:18:00+00:00,51672049849,1998-12-22 00:00:00+00:00,"Travessa Almeida, 1 João Paulo Ii 18073-484 da Paz das Flores / RN",74509994,clientes.csv
+171,Arthur,Silva,pedro-lucassilveira@example.net,PF,2022-03-04 16:24:00+00:00,94513276819,1987-07-02 00:00:00+00:00,"Fazenda Lívia Teixeira, 5 Bandeirantes 57287814 da Cruz / AM",58058025,clientes.csv
+224,Daniel,Silva,nmoura@example.org,PF,2019-09-20 12:30:00+00:00,24378156008,1984-10-28 00:00:00+00:00,"Praça Luiz Fernando Viana, 834 Vila Bandeirantes 73051762 Azevedo de Azevedo / PB",39836037,clientes.csv
+225,Leandro,Silva,hmoraes@example.com,PF,2020-08-18 14:58:00+00:00,07369185400,1987-08-08 00:00:00+00:00,"Viaduto de Viana, 105 Jaqueline 91856879 Cardoso do Campo / PR",30186893,clientes.csv
+258,Kamilly,Silva,nunesana-clara@example.org,PF,2011-08-21 14:49:00+00:00,25176394855,1961-08-12 00:00:00+00:00,"Alameda Antônio Carvalho, 54 Olaria 53364659 Caldeira dos Dourados / PB",53456544,clientes.csv
+279,Heloísa,Silva,nuneslarissa@example.com,PF,2018-04-09 11:15:00+00:00,40956783210,1972-11-24 00:00:00+00:00,"Estrada Vinicius Rezende, 35 Santa Branca 42094682 Silveira / MG",80355665,clientes.csv
+330,Ana Clara,Silva,da-luzalice@example.com,PF,2022-06-11 15:44:00+00:00,95068127485,1953-02-14 00:00:00+00:00,"Rodovia Benjamin Araújo, 16 Vila Bandeirantes 53588419 da Conceição / MT",59204955,clientes.csv
+358,Natália,Silva,lavinianascimento@example.com,PF,2019-03-15 15:56:00+00:00,41928365728,1974-03-28 00:00:00+00:00,"Praça Gonçalves, 8 Lindéia 81429425 Porto / PB",14500907,clientes.csv
+382,Luiza,Silva,araujomariane@example.com,PF,2010-02-02 14:28:00+00:00,23685410717,1962-02-16 00:00:00+00:00,"Quadra Duarte, 428 Bela Vitoria 06743246 Ferreira / MG",11019585,clientes.csv
+456,Gustavo Henrique,Silva,isaacpeixoto@example.com,PF,2014-02-12 15:54:00+00:00,14823609506,1994-03-01 00:00:00+00:00,"Alameda Farias, 16 Novo Glória 82970783 Rocha do Campo / RN",73671994,clientes.csv
+465,Cauê,Silva,caldeirabernardo@example.net,PF,2017-10-07 14:54:00+00:00,32581607408,1987-11-29 00:00:00+00:00,"Pátio de Peixoto, 26 Santa Rita 29374-160 Santos / SC",77592484,clientes.csv
+606,Catarina,Silva,monteiropedro@example.com,PF,2021-06-18 14:14:00+00:00,62509874101,2007-02-19 00:00:00+00:00,"Travessa Juan Cavalcanti, 35 São João 04630205 Nascimento / PB",68273210,clientes.csv
+610,Raquel,Silva,ana-lauralima@example.net,PF,2020-11-01 14:28:00+00:00,25863970456,1999-02-15 00:00:00+00:00,"Conjunto Ana Laura Farias, 7 Jaqueline 05466-526 Aragão de da Mata / MG",78697337,clientes.csv
+756,Letícia,Silva,alanasales@example.com,PF,2021-01-16 12:06:00+00:00,18543069793,1990-03-02 00:00:00+00:00,"Trecho Moreira, 617 Ribeiro De Abreu 80132149 Sales / MS",97477173,clientes.csv
+849,Pietra,Silva,da-motaisabelly@example.com,PF,2021-06-05 11:43:00+00:00,27631954828,1980-12-16 00:00:00+00:00,"Campo de Barbosa, 50 Ernesto Nascimento 85362-692 Silveira / AM",20568868,clientes.csv
+882,Isadora,Silva,stephanylopes@example.org,PF,2020-09-20 12:10:00+00:00,10863954251,1999-03-02 00:00:00+00:00,"Largo Ramos, 414 Vila Cemig 42969-918 Farias / MT",14677152,clientes.csv
+886,Lucca,Silva,barbaradias@example.org,PF,2014-04-26 15:43:00+00:00,24970361525,1952-02-02 00:00:00+00:00,"Viaduto Maria Vitória Gonçalves, 4 Urca 49189394 da Mata Paulista / MS",25788873,clientes.csv
+901,Bruno,Silva,acarvalho@example.org,PF,2020-01-18 13:48:00+00:00,02781593460,1987-09-30 00:00:00+00:00,"Ladeira Fogaça, 63 Minas Brasil 63151181 Teixeira / BA",96961992,clientes.csv
+940,Mariana,Silva,marina51@example.org,PF,2016-10-25 11:53:00+00:00,18739456048,1953-05-30 00:00:00+00:00,"Vila Gomes, 2 Dom Joaquim 23336341 Alves de Goiás / PB",04974394,clientes.csv
+985,Giovanna,Silva,nogueiragabriel@example.com,PF,2018-01-18 15:15:00+00:00,39867421582,1942-08-03 00:00:00+00:00,"Setor Diego Sales, 54 João Alfredo 66264185 Duarte / PI",94645786,clientes.csv
+6,Ana Lívia,Souza,calmeida@example.com,PF,2010-03-09 12:09:00+00:00,47063182544,1943-04-24 00:00:00+00:00,"Largo Alexandre da Rosa, 1 Novo Ouro Preto 31934421 Novaes de Cardoso / AC",71428512,clientes.csv
+17,Erick,Souza,sarahda-cruz@example.org,PF,2020-03-12 12:51:00+00:00,49286105711,1992-10-05 00:00:00+00:00,"Núcleo Isabel Cunha, 21 Mineirão 97284-576 Rocha / PR",70742709,clientes.csv
+259,Brenda,Souza,amendes@example.org,PF,2019-10-12 12:17:00+00:00,09461578202,1975-05-26 00:00:00+00:00,"Núcleo de Moraes, 87 Jardinópolis 06008-538 Oliveira / MG",64223293,clientes.csv
+354,Isadora,Souza,caldeiraemanuelly@example.net,PF,2020-02-24 15:41:00+00:00,71583429050,2003-03-17 00:00:00+00:00,"Vale Leandro Pires, 69 Jardim Do Vale 00139-816 Melo / AM",45708495,clientes.csv
+374,Lorenzo,Souza,qsilveira@example.net,PF,2013-07-28 11:52:00+00:00,95187302612,1956-07-10 00:00:00+00:00,"Travessa Caldeira, 6 Boa União 1ª Seção 15639600 Monteiro / AC",80623031,clientes.csv
+380,Francisco,Souza,ana-julia74@example.com,PF,2015-10-25 15:27:00+00:00,09875416258,1996-08-15 00:00:00+00:00,"Setor Ribeiro, 36 Dom Silverio 11812-186 Monteiro do Norte / PE",38887523,clientes.csv
+429,Evelyn,Souza,da-cunhathiago@example.net,PF,2015-05-28 15:38:00+00:00,73205964829,1972-08-13 00:00:00+00:00,"Praça de Ferreira, 33 Padre Eustáquio 47737-733 Gomes de Goiás / MA",14782172,clientes.csv
+497,Ana Lívia,Souza,larissa08@example.com,PF,2021-10-25 16:18:00+00:00,46703852910,1946-11-14 00:00:00+00:00,"Campo Melissa da Costa, 49 Outro 82415-948 Santos da Mata / RR",98411088,clientes.csv
+571,Emilly,Souza,da-conceicaogiovanna@example.com,PF,2018-01-18 14:36:00+00:00,93280615470,1992-09-27 00:00:00+00:00,"Morro Ana Julia Lopes, 79 Conjunto Jatoba 81875740 Farias / CE",66019018,clientes.csv
+601,Laís,Souza,ana-julia25@example.com,PF,2019-06-24 10:12:00+00:00,59280461702,1998-11-08 00:00:00+00:00,"Vereda de Ferreira, 17 Diamante 90493973 Cavalcanti Paulista / MG",26538781,clientes.csv
+692,Maria Vitória,Souza,xazevedo@example.com,PF,2014-07-11 12:48:00+00:00,89721653012,1990-11-28 00:00:00+00:00,"Morro de Alves, 55 Sport Club 69961-611 Nogueira / TO",74975416,clientes.csv
+767,Yuri,Souza,nicole73@example.com,PF,2019-12-06 15:52:00+00:00,65321780471,1975-01-20 00:00:00+00:00,"Loteamento Moraes, 74 Vila São Geraldo 98347-948 Castro do Campo / AC",46688811,clientes.csv
+868,Davi Lucas,Souza,limabarbara@example.net,PF,2022-12-02 13:06:00+00:00,47386205929,1973-12-21 00:00:00+00:00,"Travessa de Pinto, 90 Estrela Do Oriente 16648-767 Rodrigues / PR",21603931,clientes.csv
+898,Enzo Gabriel,Souza,heloisa15@example.net,PF,2013-02-25 15:54:00+00:00,32516807490,1957-11-29 00:00:00+00:00,"Aeroporto Rocha, 61 Vila Cloris 99323678 Moraes Alegre / PR",00147561,clientes.csv
+965,Lorena,Souza,francisco43@example.net,PF,2016-08-28 14:28:00+00:00,21057438626,1947-09-24 00:00:00+00:00,"Pátio Ana Luiza Moraes, 39 Confisco 00785025 Teixeira / BA",49204295,clientes.csv
+142,Luiz Otávio,Viana,noahda-costa@example.net,PF,2021-10-04 15:56:00+00:00,64309812740,2005-06-17 00:00:00+00:00,"Vale Melo, 96 Vila Maloca 87344059 Fernandes de Goiás / RR",58446711,clientes.csv
+371,Júlia,Viana,maria-alice34@example.org,PF,2012-12-04 12:48:00+00:00,20316754862,1949-01-07 00:00:00+00:00,"Trecho de Barbosa, 78 Jardim Leblon 96711910 Porto / ES",73121676,clientes.csv
+425,Valentina,Viana,vitornovaes@example.com,PF,2021-01-22 13:13:00+00:00,01592634761,1969-06-16 00:00:00+00:00,"Parque Gomes, 546 Nova Cachoeirinha 28585-458 Moraes de Goiás / SP",01609847,clientes.csv
+445,Mariane,Viana,vinicius22@example.net,PF,2019-10-18 14:44:00+00:00,57621894067,1996-12-16 00:00:00+00:00,"Distrito de Correia, 56 Mantiqueira 10907-694 Fogaça / MS",73044289,clientes.csv
+530,Lorena,Viana,catarina63@example.net,PF,2018-02-14 12:30:00+00:00,16320879440,1949-02-25 00:00:00+00:00,"Rua Raul Rezende, 47 Conjunto Taquaril 87644113 Ferreira da Praia / PI",40085637,clientes.csv
+612,Clarice,Viana,bcorreia@example.net,PF,2017-02-05 12:35:00+00:00,81234059797,1963-01-08 00:00:00+00:00,"Avenida de Gomes, 5 Coração De Jesus 66123471 da Conceição / PR",79919593,clientes.csv
+654,Elisa,Viana,gramos@example.org,PF,2019-05-24 12:34:00+00:00,86495271328,1973-01-31 00:00:00+00:00,"Lago Daniel Azevedo, 400 Vila Independencia 3ª Seção 79178213 da Mota / BA",80530791,clientes.csv
+698,Heitor,Viana,lpires@example.com,PF,2018-08-14 15:16:00+00:00,76824539074,1943-06-10 00:00:00+00:00,"Viaduto Jesus, 80 Itaipu 72138-616 da Conceição das Flores / MS",86122560,clientes.csv
+733,Gabrielly,Viana,da-motaeloah@example.com,PF,2020-09-26 10:37:00+00:00,54016328942,1978-05-29 00:00:00+00:00,Avenida Júlia Martins Beira Linha 70330239 Jesus do Galho / ES,97449955,clientes.csv
+833,Rebeca,Viana,piresmarcela@example.com,PF,2014-07-17 12:29:00+00:00,83205479629,1973-09-22 00:00:00+00:00,"Chácara de Caldeira, 93 Vila Jardim Alvorada 53433330 Moura / AL",81548188,clientes.csv
+857,João Gabriel,Viana,rezendemaria-cecilia@example.org,PF,2017-05-14 14:29:00+00:00,92503681786,1982-10-21 00:00:00+00:00,"Largo Gustavo Campos, 54 Novo São Lucas 89590255 Barros de Vieira / RJ",93994345,clientes.csv
+896,Marina,Viana,aragaoagatha@example.org,PF,2018-06-19 14:13:00+00:00,24638590160,1999-08-06 00:00:00+00:00,Chácara Cunha Madre Gertrudes 93492613 Porto / CE,31235095,clientes.csv
+906,Emanuella,Viana,alicialopes@example.net,PF,2012-11-25 14:07:00+00:00,43085176217,1990-08-04 00:00:00+00:00,"Conjunto de Moura, 608 Vila Antena 19804554 Azevedo / RR",48641854,clientes.csv
+922,Anthony,Viana,maria-ceciliacorreia@example.com,PF,2022-08-17 11:05:00+00:00,57604983200,1965-09-27 00:00:00+00:00,"Núcleo Evelyn Porto, 68 Minas Brasil 40353-580 Santos Alegre / RR",22237337,clientes.csv
+928,Ana Lívia,Viana,vitor58@example.com,PF,2022-12-16 10:46:00+00:00,78543162955,1975-01-08 00:00:00+00:00,"Chácara de Sales, 6 Novo Tupi 64262-820 Lopes de Costa / GO",42445519,clientes.csv
+936,Luiz Fernando,Viana,onovaes@example.net,PF,2017-03-27 16:43:00+00:00,31065782977,1954-09-12 00:00:00+00:00,"Rua Nascimento, 454 Barro Preto 07006068 Pereira do Sul / AP",63790069,clientes.csv
+19,Juan,Barros,oazevedo@example.net,PF,2019-10-05 13:24:00+00:00,25086149398,1983-12-27 00:00:00+00:00,"Lago de Moraes, 17 Vila Calafate 97747-354 Barbosa / AL",50402163,clientes.csv
+286,Arthur,Barros,aragaodiogo@example.org,PF,2021-07-12 12:27:00+00:00,04298153606,1996-10-30 00:00:00+00:00,"Quadra Luiz Felipe Silva, 66 Providencia 39170341 Monteiro do Galho / MG",95198890,clientes.csv
+359,Renan,Barros,calves@example.org,PF,2019-01-15 11:27:00+00:00,14502867985,1958-08-10 00:00:00+00:00,"Rua Gabrielly Teixeira, 5 Vila Mantiqueira 57819735 Peixoto / SC",41597578,clientes.csv
+363,Maria Luiza,Barros,mariana09@example.com,PF,2022-05-03 11:19:00+00:00,97352684000,1991-10-12 00:00:00+00:00,Loteamento da Rocha Barão Homem De Melo 1ª Seção 67010422 Cardoso do Campo / MT,11833620,clientes.csv
+410,Mirella,Barros,andre65@example.net,PF,2019-04-22 13:24:00+00:00,31205479643,1979-05-08 00:00:00+00:00,"Chácara Sales, 37 Olaria 01703-287 Duarte de Nunes / SE",86348520,clientes.csv
+576,Arthur,Barros,ana-carolina66@example.net,PF,2015-12-26 13:07:00+00:00,37160498593,1978-07-24 00:00:00+00:00,Núcleo de Gonçalves Vila Suzana Segunda Seção 99295-632 Correia Paulista / MS,53833679,clientes.csv
+584,Nina,Barros,ana-julia39@example.net,PF,2014-11-07 11:59:00+00:00,92864715309,1946-08-04 00:00:00+00:00,"Passarela Nina Nunes, 578 Jardim Atlântico 09085-697 Costa / GO",53337997,clientes.csv
+595,Ana Sophia,Barros,da-matamarcela@example.com,PF,2016-10-11 15:15:00+00:00,79652140830,1949-10-05 00:00:00+00:00,"Vale Barbosa, 4 Madre Gertrudes 10531-758 Cunha / RR",72402214,clientes.csv
+624,Maria Vitória,Barros,pedro41@example.org,PF,2015-08-03 16:55:00+00:00,14086357208,1962-08-07 00:00:00+00:00,"Núcleo Pires, 93 Nossa Senhora Do Rosário 62644406 Caldeira / MG",66313047,clientes.csv
+657,Guilherme,Barros,costelacaua@example.org,PF,2020-03-06 13:40:00+00:00,34017826903,1998-07-19 00:00:00+00:00,"Quadra da Paz, 49 Novo Das Industrias 20437973 Almeida / SP",54404420,clientes.csv
+678,Caio,Barros,caua25@example.net,PF,2016-06-06 12:17:00+00:00,58916724309,1984-06-24 00:00:00+00:00,"Área de da Rosa, 7 Floramar 45453-267 Moreira / AP",46910487,clientes.csv
+704,Davi,Barros,maria-juliacarvalho@example.com,PF,2021-10-11 14:10:00+00:00,92406853160,1954-02-27 00:00:00+00:00,"Loteamento da Costa, 10 Jonas Veiga 66521-003 Ribeiro de Ramos / CE",01888571,clientes.csv
+779,Ana Clara,Barros,ssilva@example.org,PF,2014-04-15 11:46:00+00:00,59184620315,1968-03-21 00:00:00+00:00,"Trecho de Pereira, 3 Novo Tupi 95361484 Melo Grande / AP",95294945,clientes.csv
+794,Isis,Barros,brunonunes@example.com,PF,2019-11-14 11:15:00+00:00,51768934282,1962-05-06 00:00:00+00:00,"Viela da Luz, 664 Vila São Rafael 24907824 Nogueira / PE",26042844,clientes.csv
+45,Bianca,Campos,leonardocorreia@example.org,PF,2015-10-19 14:51:00+00:00,78325041960,1948-04-07 00:00:00+00:00,"Pátio de Viana, 30 São Gonçalo 46881-197 da Rocha / PA",41039098,clientes.csv
+75,Davi Lucas,Campos,da-pazeduardo@example.com,PF,2011-06-12 13:50:00+00:00,19753482060,1951-09-17 00:00:00+00:00,"Rodovia Francisco Cardoso, 408 Cabana Do Pai Tomás 58589-864 Carvalho / BA",54585000,clientes.csv
+135,Calebe,Campos,yda-mata@example.com,PF,2016-07-03 12:30:00+00:00,48219067594,1973-08-16 00:00:00+00:00,Morro de Melo Novo Glória 31679-981 Jesus de Araújo / MT,18419509,clientes.csv
+230,Kamilly,Campos,renanferreira@example.org,PF,2020-12-22 16:37:00+00:00,76824130931,1985-08-26 00:00:00+00:00,"Morro Martins, 71 Renascença 86342232 Dias / MA",08164995,clientes.csv
+274,Júlia,Campos,sophia62@example.org,PF,2018-08-16 12:55:00+00:00,56307298456,2005-06-12 00:00:00+00:00,"Alameda Moraes, 49 Leticia 42294034 Gomes / TO",19166875,clientes.csv
+524,Pietra,Campos,camposmelissa@example.net,PF,2019-11-02 11:32:00+00:00,84710259305,1983-10-12 00:00:00+00:00,Condomínio Rafael Carvalho Vila Independencia 2ª Seção 59366911 Caldeira / CE,64726243,clientes.csv
+588,Maria Vitória,Campos,alicevieira@example.com,PF,2019-09-07 15:19:00+00:00,10389467510,1962-10-29 00:00:00+00:00,"Núcleo de Campos, 46 Vila São Dimas 87547446 da Mota do Amparo / AP",77606835,clientes.csv
+635,Vitor,Campos,ccostela@example.net,PF,2022-09-12 15:38:00+00:00,29310647507,1980-09-26 00:00:00+00:00,Jardim Marcela Costa Silveira 07501623 Rocha de Lopes / PA,66905558,clientes.csv
+641,Thiago,Campos,calebegoncalves@example.org,PF,2019-12-07 13:32:00+00:00,12850673986,2001-12-25 00:00:00+00:00,Favela Lorenzo Rodrigues Bom Jesus 99335361 da Costa de Jesus / TO,51064127,clientes.csv
+880,Benjamin,Campos,kbarbosa@example.net,PF,2017-06-06 14:49:00+00:00,56824970158,1979-06-21 00:00:00+00:00,"Avenida Carolina Costa, 740 Vila Puc 00510-876 Rezende dos Dourados / MG",06819237,clientes.csv
+902,João Miguel,Campos,luna56@example.com,PF,2018-03-17 15:41:00+00:00,53401896270,1946-05-20 00:00:00+00:00,"Largo de Silva, 1 Vila Da Amizade 11206-205 Pires / AM",64098823,clientes.csv
+37,Alice,Castro,gustavoalmeida@example.net,PF,2022-07-03 16:07:00+00:00,81345609701,1967-11-19 00:00:00+00:00,"Aeroporto Correia, 67 Campo Alegre 59473-288 Silva / CE",28693764,clientes.csv
+39,Thiago,Castro,marcelacaldeira@example.net,PF,2022-04-25 15:35:00+00:00,98306742583,2005-09-05 00:00:00+00:00,"Loteamento Diogo Almeida, 83 Aparecida 43075-851 Lima / RJ",35623437,clientes.csv
+105,Letícia,Castro,theofernandes@example.com,PF,2018-11-27 15:02:00+00:00,72638054135,2000-07-14 00:00:00+00:00,"Chácara Vinicius Moura, 35 Nova Cintra 32979693 Moreira / BA",76910649,clientes.csv
+185,João Guilherme,Castro,theosilveira@example.org,PF,2011-03-23 14:06:00+00:00,58341206790,1946-01-11 00:00:00+00:00,"Parque Letícia Nunes, 65 Vila Calafate 27185265 Pires / PA",57735990,clientes.csv
+219,Anthony,Castro,natalia39@example.net,PF,2022-02-17 10:52:00+00:00,36957018466,1961-07-24 00:00:00+00:00,"Travessa Ramos, 76 Funcionários 81165476 Monteiro das Flores / PR",30145805,clientes.csv
+290,Pietro,Castro,luna07@example.com,PF,2016-02-19 12:30:00+00:00,82450369783,1981-08-12 00:00:00+00:00,Vila de da Paz Conjunto Serra Verde 96440703 Rezende de Araújo / AP,85964298,clientes.csv
+621,Júlia,Castro,gomeslucas@example.com,PF,2015-03-11 11:29:00+00:00,78526943065,1970-04-07 00:00:00+00:00,"Aeroporto Gabriela Araújo, 521 Horto Florestal 94393029 Peixoto / AM",75465498,clientes.csv
+763,Luiz Henrique,Castro,dlopes@example.com,PF,2016-10-19 14:58:00+00:00,09481672549,1946-05-12 00:00:00+00:00,"Lagoa de Gonçalves, 4 Bairro Das Indústrias Ii 48251962 Duarte / PA",55834279,clientes.csv
+148,Fernando,Duarte,samuelmendes@example.net,PF,2016-02-22 11:31:00+00:00,39064185700,1969-03-01 00:00:00+00:00,"Praia Viana, 44 Capitão Eduardo 69451-123 Teixeira de da Mata / AL",28720323,clientes.csv
+205,Ana Carolina,Duarte,dteixeira@example.net,PF,2016-01-15 11:42:00+00:00,16478039501,1948-03-13 00:00:00+00:00,Praça Costa Manacas 12548-182 Oliveira da Serra / RR,05433470,clientes.csv
+288,Emanuel,Duarte,lorena85@example.com,PF,2018-10-08 10:40:00+00:00,96574802130,1951-08-25 00:00:00+00:00,"Residencial Cunha, 31 Ipiranga 14800-710 Viana do Norte / SE",88407318,clientes.csv
+294,Lorenzo,Duarte,mariada-mota@example.net,PF,2021-05-13 11:44:00+00:00,80695432133,1958-05-04 00:00:00+00:00,"Morro de Lopes, 49 São Sebastião 11028-858 Pinto de Rezende / RR",14947282,clientes.csv
+360,Juliana,Duarte,pintoluiz-miguel@example.com,PF,2021-08-15 11:39:00+00:00,64370285992,1986-05-07 00:00:00+00:00,"Pátio de Lopes, 81 Santa Isabel 70488-300 da Cruz da Mata / SC",82878539,clientes.csv
+395,Marcela,Duarte,eda-conceicao@example.com,PF,2022-12-01 15:27:00+00:00,91230864750,1983-04-18 00:00:00+00:00,"Campo Monteiro, 57 Floresta 48388-235 da Rosa / TO",18074779,clientes.csv
+475,Mariana,Duarte,fogacaleandro@example.org,PF,2020-05-04 13:45:00+00:00,72354986092,1957-10-02 00:00:00+00:00,"Quadra Ana Carolina da Cunha, 95 Santana Do Cafezal 19991-246 Ferreira / PB",51519852,clientes.csv
+487,Catarina,Duarte,xcastro@example.com,PF,2019-07-08 15:16:00+00:00,16037285462,1948-02-26 00:00:00+00:00,"Estrada de Azevedo, 127 Pedreira Padro Lopes 71412295 Silveira de Ribeiro / RN",77823250,clientes.csv
+495,Emanuelly,Duarte,fbarbosa@example.org,PF,2015-07-02 11:07:00+00:00,03692854170,1962-03-02 00:00:00+00:00,"Jardim de Alves, 64 Parque São José 56848686 Fernandes da Mata / BA",05554873,clientes.csv
+537,Valentina,Duarte,laurada-rosa@example.net,PF,2020-02-02 16:09:00+00:00,49578603193,1957-10-26 00:00:00+00:00,"Aeroporto de das Neves, 29 Piraja 37700621 Castro de Cunha / BA",97397921,clientes.csv
+548,Lavínia,Duarte,pcastro@example.net,PF,2021-05-24 12:19:00+00:00,71360249516,1982-05-20 00:00:00+00:00,Parque de Jesus São Luiz 10227-287 Freitas das Flores / ES,37638910,clientes.csv
+564,Miguel,Duarte,ifreitas@example.com,PF,2015-05-20 11:34:00+00:00,94761305800,1996-08-16 00:00:00+00:00,"Esplanada de da Paz, 6 Monte São José 27113-651 Freitas / RS",36964637,clientes.csv
+586,Vinicius,Duarte,kamilly03@example.org,PF,2021-04-18 11:35:00+00:00,53982064198,1967-04-30 00:00:00+00:00,"Vereda Maria Vitória Cardoso, 68 São João 17109354 Almeida / PB",98536400,clientes.csv
+619,Julia,Duarte,vitor19@example.org,PF,2020-04-02 14:43:00+00:00,96237840583,1964-06-06 00:00:00+00:00,"Chácara Brenda Caldeira, 98 Tirol 94227264 Novaes / AM",47471169,clientes.csv
+732,Melissa,Duarte,davi77@example.net,PF,2018-07-26 14:07:00+00:00,86051924370,1980-05-29 00:00:00+00:00,"Favela de da Paz, 52 Vila Aeroporto Jaraguá 40100034 Vieira / MA",38555902,clientes.csv
+842,Maria Julia,Duarte,marianenascimento@example.com,PF,2020-10-02 10:21:00+00:00,67012583444,1990-10-29 00:00:00+00:00,"Rua Bianca da Conceição, 59 Conjunto Paulo Vi 14021619 Silveira do Galho / PE",13536663,clientes.csv
+893,Lucca,Duarte,nicolelopes@example.net,PF,2022-07-19 13:30:00+00:00,17604325980,1947-11-20 00:00:00+00:00,"Lagoa Beatriz Correia, 93 Madre Gertrudes 06474810 Costa / ES",04783273,clientes.csv
+916,Lívia,Duarte,psilveira@example.org,PF,2020-01-17 11:30:00+00:00,03928567195,1987-07-08 00:00:00+00:00,"Distrito Nicole Alves, 28 Satelite 94123-751 da Mota / CE",46057007,clientes.csv
+935,Ana Sophia,Duarte,rodrigonunes@example.net,PF,2018-03-22 15:23:00+00:00,45936028151,1961-11-13 00:00:00+00:00,"Loteamento de Silva, 66 Marmiteiros 19982817 Freitas / PE",25315391,clientes.csv
+974,Maria Julia,Duarte,vianamarina@example.org,PF,2014-07-18 15:15:00+00:00,90835246124,1999-04-01 00:00:00+00:00,"Parque Gomes, 90 Mirtes 13551-776 da Rocha / RJ",23947364,clientes.csv
+992,Larissa,Duarte,pietroda-rocha@example.com,PF,2020-02-13 12:01:00+00:00,45370291616,1981-08-11 00:00:00+00:00,Estação Monteiro Nossa Senhora Da Aparecida 84445381 da Paz do Sul / MG,53041258,clientes.csv
+550,Ana Clara,Farias,isilva@example.com,PF,2017-06-25 15:12:00+00:00,15970463299,1981-05-08 00:00:00+00:00,"Travessa de Moreira, 579 Monte Azul 04729432 da Luz da Serra / AM",35253970,clientes.csv
+553,Lavínia,Farias,marcos-vinicius92@example.org,PF,2017-10-25 12:12:00+00:00,01953827659,1977-08-16 00:00:00+00:00,"Jardim Melo, 90 Conjunto Taquaril 87215453 Alves de Porto / AM",73186842,clientes.csv
+640,Davi Lucas,Farias,tmendes@example.org,PF,2020-06-11 14:58:00+00:00,97318462040,1953-09-28 00:00:00+00:00,"Lagoa Duarte, 3 Granja De Freitas 99584-579 Lopes das Pedras / AM",54416006,clientes.csv
+819,Valentina,Farias,samuel91@example.com,PF,2022-08-02 11:24:00+00:00,26381097469,1970-09-14 00:00:00+00:00,"Jardim Kevin Nogueira, 529 Capitão Eduardo 02187736 da Luz / RS",36872995,clientes.csv
+870,Arthur,Farias,dteixeira@example.net,PF,2017-12-20 11:12:00+00:00,67159023803,1998-11-04 00:00:00+00:00,"Praia de Pires, 90 Vale Do Jatoba 32283688 Azevedo / GO",43431930,clientes.csv
+978,Breno,Farias,lopesvitor-hugo@example.com,PF,2022-03-07 14:38:00+00:00,26935704170,1949-01-05 00:00:00+00:00,"Setor Gustavo Henrique Dias, 89 Jardim Montanhês 59366-662 Aragão / SP",72750274,clientes.csv
+33,Vitor Gabriel,Mendes,gabrielada-conceicao@example.org,PF,2016-11-10 13:52:00+00:00,23508764974,1985-07-25 00:00:00+00:00,"Feira Moraes, 72 Piraja 92690-290 da Luz Grande / AC",58000199,clientes.csv
+101,Enrico,Mendes,da-costavitor@example.com,PF,2018-11-05 14:17:00+00:00,54391876264,1974-09-06 00:00:00+00:00,Estação de Vieira Barão Homem De Melo 1ª Seção 55506-524 Barbosa de Viana / PE,54951507,clientes.csv
+103,Isis,Mendes,raul30@example.net,PF,2018-05-25 13:51:00+00:00,37059284656,1990-12-31 00:00:00+00:00,"Alameda Teixeira, 42 Sport Club 87627-420 Gonçalves Alegre / RS",36001295,clientes.csv
+213,Gabriela,Mendes,vcardoso@example.net,PF,2019-08-18 11:33:00+00:00,71296035859,1991-08-01 00:00:00+00:00,"Rodovia Otávio Caldeira, 348 Primeiro De Maio 60349419 da Cruz de Freitas / AP",02265501,clientes.csv
+295,Kamilly,Mendes,gabrielly68@example.com,PF,2017-07-13 13:27:00+00:00,78961342096,1970-01-10 00:00:00+00:00,"Vereda de Aragão, 33 Goiania 85239-665 Silva / PA",35498603,clientes.csv
+323,Rafael,Mendes,marcos-viniciusmonteiro@example.org,PF,2015-06-14 16:51:00+00:00,68734105948,1987-03-19 00:00:00+00:00,"Feira de Pereira, 956 Itapoa 15282013 Viana / RR",78151537,clientes.csv
+335,Daniel,Mendes,freitasjoana@example.org,PF,2022-01-02 11:09:00+00:00,10398652759,2002-11-19 00:00:00+00:00,Colônia de Peixoto Carlos Prates 71637-087 Jesus dos Dourados / PE,95977393,clientes.csv
+476,Thiago,Mendes,enogueira@example.org,PF,2018-05-26 15:11:00+00:00,38704519639,1944-09-24 00:00:00+00:00,Fazenda Yuri Ramos Nova Suíça 18318-047 Almeida da Mata / MA,43688770,clientes.csv
+633,Caio,Mendes,diegocavalcanti@example.net,PF,2011-05-08 13:51:00+00:00,03247916580,1960-09-27 00:00:00+00:00,"Passarela Benício da Rocha, 7 Santa Inês 34620470 da Mata dos Dourados / PA",08093154,clientes.csv
+650,Brenda,Mendes,bmonteiro@example.org,PF,2022-07-12 13:16:00+00:00,96435720800,2000-11-20 00:00:00+00:00,"Feira Carvalho, 9 Sport Club 55050-039 Araújo Verde / MA",81446657,clientes.csv
+36,Enzo Gabriel,Moraes,beniciopinto@example.net,PF,2012-02-17 15:58:00+00:00,71863490213,1956-06-04 00:00:00+00:00,"Rua Cunha, 55 Vila Nova Dos Milionarios 16425-858 Nascimento / SC",36567846,clientes.csv
+40,Marcela,Moraes,vitor92@example.org,PF,2015-04-14 14:50:00+00:00,58719246382,1966-10-02 00:00:00+00:00,"Lago de Cavalcanti, 24 Parque São José 53257316 Rezende do Galho / PB",68473580,clientes.csv
+228,Juan,Moraes,tcostela@example.net,PF,2022-03-04 13:41:00+00:00,45693278000,1970-02-05 00:00:00+00:00,"Quadra de Peixoto, 22 Vila Puc 62498734 da Rocha de Goiás / PE",30944978,clientes.csv
+322,Enrico,Moraes,esthercaldeira@example.com,PF,2014-06-27 15:40:00+00:00,52390478638,2006-08-20 00:00:00+00:00,"Travessa de Fogaça, 90 Pousada Santo Antonio 09628-610 Cardoso / RO",29854724,clientes.csv
+412,Enzo,Moraes,marcelasales@example.net,PF,2020-12-01 14:13:00+00:00,19352087488,1973-06-10 00:00:00+00:00,Área de da Rosa Santa Cruz 83177213 Gonçalves de Mendes / RR,19613119,clientes.csv
+414,Sarah,Moraes,bianca37@example.org,PF,2017-04-10 14:29:00+00:00,85417629049,2007-02-09 00:00:00+00:00,"Campo Alícia Moura, 41 Barão Homem De Melo 3ª Seção 90575391 Pereira do Sul / PB",79765622,clientes.csv
+554,Emanuel,Moraes,santosenzo-gabriel@example.org,PF,2022-06-02 15:03:00+00:00,57861324044,1943-10-02 00:00:00+00:00,"Via da Paz, 9 Vila Da Ária 01280-233 Moura Alegre / AL",59958346,clientes.csv
+683,Luiz Otávio,Moraes,araujoana@example.com,PF,2022-03-06 13:25:00+00:00,49725031652,1962-08-07 00:00:00+00:00,Alameda de Pinto Paraíso 02797266 Sales Grande / AP,24508434,clientes.csv
+708,Eduardo,Moraes,haraujo@example.net,PF,2020-07-19 11:21:00+00:00,65387904101,1990-01-06 00:00:00+00:00,"Favela Daniela Pereira, 320 Providencia 84467054 Sales do Norte / AM",16577479,clientes.csv
+738,João Vitor,Moraes,laisdas-neves@example.net,PF,2018-12-19 16:10:00+00:00,81092765476,1961-08-17 00:00:00+00:00,Jardim Pietro Gonçalves Vila Real 1ª Seção 87016-537 Cunha de Rocha / PB,10322871,clientes.csv
+778,Igor,Moraes,pietrosouza@example.net,PF,2018-12-21 14:46:00+00:00,47120659820,1982-06-06 00:00:00+00:00,"Vereda Vieira, 72 Carmo 07354490 Nascimento Paulista / RR",86050358,clientes.csv
+800,Fernanda,Moraes,pietro80@example.com,PF,2015-02-25 15:05:00+00:00,73069528465,1992-04-10 00:00:00+00:00,"Conjunto Maria Sophia Porto, 92 Conjunto Santa Maria 76612-828 Ribeiro / RO",79107382,clientes.csv
+846,Júlia,Moraes,correiabryan@example.net,PF,2013-10-12 10:33:00+00:00,58396472173,1989-12-30 00:00:00+00:00,"Esplanada de Araújo, 89 Beira Linha 68431861 Campos / AL",08907828,clientes.csv
+877,Emanuella,Moraes,laura76@example.org,PF,2013-02-11 11:31:00+00:00,14957203652,1944-05-28 00:00:00+00:00,"Distrito Duarte, 27 Vila Betânia 12196-782 Barbosa de Nunes / AM",48120724,clientes.csv
+912,Bruna,Moraes,carolinepeixoto@example.net,PF,2020-07-16 12:22:00+00:00,04358617948,1991-10-17 00:00:00+00:00,"Praia Heitor Martins, 550 Vila Atila De Paiva 54339-769 da Mata / PA",02217338,clientes.csv
+918,Julia,Moraes,laisnogueira@example.com,PF,2020-05-16 11:58:00+00:00,51830264915,2003-07-15 00:00:00+00:00,Setor Fogaça Mirante 97926-776 da Paz do Galho / MS,27479650,clientes.csv
+938,Isabel,Moraes,ana-luizacampos@example.com,PF,2016-12-12 12:27:00+00:00,54278361955,1998-01-05 00:00:00+00:00,Fazenda João Lucas Lima Nossa Senhora Aparecida 67019105 das Neves do Oeste / SC,26391863,clientes.csv
+983,Manuela,Moraes,ogomes@example.net,PF,2019-04-15 12:52:00+00:00,41536982709,1974-02-14 00:00:00+00:00,"Estrada Emanuella Rodrigues, 71 Vila Antena Montanhês 80401-864 Duarte / PR",18035963,clientes.csv
+20,Lara,Novaes,ana-vitoriada-mota@example.com,PF,2021-05-20 15:06:00+00:00,19524368005,1977-10-30 00:00:00+00:00,"Chácara Kaique Souza, 43 Granja De Freitas 48647-530 Vieira de Minas / AC",77067771,clientes.csv
+29,João,Novaes,xpinto@example.net,PF,2015-07-27 11:08:00+00:00,60724195858,1969-05-25 00:00:00+00:00,"Área Cardoso, 155 Betânia 18705056 Freitas / PA",92648022,clientes.csv
+51,Pietra,Novaes,afreitas@example.com,PF,2022-01-18 14:52:00+00:00,64197852002,2000-09-10 00:00:00+00:00,"Rodovia Campos, 83 Vila Nova Cachoeirinha 1ª Seção 98409255 Jesus do Galho / RS",20739657,clientes.csv
+120,Lucas Gabriel,Novaes,opereira@example.org,PF,2021-11-18 10:05:00+00:00,94850713297,1968-04-26 00:00:00+00:00,"Vila de Monteiro, 8 Marieta 2ª Seção 99015734 Castro do Sul / AP",37378687,clientes.csv
+168,Bárbara,Novaes,lucas-gabrielnovaes@example.org,PF,2012-12-20 16:11:00+00:00,70918643520,1948-07-15 00:00:00+00:00,"Passarela de Novaes, 10 Boa União 2ª Seção 79113654 Santos / RJ",88515404,clientes.csv
+520,André,Novaes,da-motahenrique@example.net,PF,2019-11-03 16:26:00+00:00,95426107343,2000-04-03 00:00:00+00:00,"Colônia de Dias, 249 Coqueiros 75446-716 da Luz de Correia / RJ",04127343,clientes.csv
+543,Ana Júlia,Novaes,antonio35@example.net,PF,2017-07-05 15:58:00+00:00,02471965849,2003-11-08 00:00:00+00:00,"Viaduto Barbosa, 58 Etelvina Carneiro 15413-609 Fernandes / TO",95011680,clientes.csv
+598,Davi Luiz,Novaes,andregomes@example.com,PF,2015-02-09 13:15:00+00:00,01247369552,1999-07-01 00:00:00+00:00,"Colônia Ana Novaes, 97 Prado 92364159 Lima / MS",84829001,clientes.csv
+648,Renan,Novaes,fariasjuan@example.org,PF,2021-07-28 15:32:00+00:00,04826193505,1989-03-05 00:00:00+00:00,"Loteamento Cunha, 14 Serrano 79284-464 Teixeira da Prata / MA",81822316,clientes.csv
+744,Clarice,Novaes,gustavo55@example.org,PF,2012-03-21 11:46:00+00:00,32780591404,1942-07-28 00:00:00+00:00,"Pátio de da Costa, 78 Túnel De Ibirité 91951-698 Barbosa / PE",65986747,clientes.csv
+762,Sabrina,Novaes,ferreirarenan@example.org,PF,2022-09-15 14:36:00+00:00,86217405326,1967-05-06 00:00:00+00:00,"Parque Pires, 66 Solar Do Barreiro 16251606 Martins da Mata / DF",73222953,clientes.csv
+844,Ana Laura,Novaes,maite19@example.org,PF,2022-09-19 12:48:00+00:00,93251678400,1955-05-20 00:00:00+00:00,"Setor de Costa, 810 Colégio Batista 39328445 Oliveira de Minas / ES",44399366,clientes.csv
+981,Kamilly,Novaes,elisa65@example.net,PF,2021-09-13 14:38:00+00:00,78452613008,1959-08-14 00:00:00+00:00,"Travessa Porto, 1 Ouro Preto 93007811 Viana do Campo / RO",02101190,clientes.csv
+13,Sophie,Santos,tsantos@example.org,PF,2022-12-16 11:20:00+00:00,69103847500,1992-04-10 00:00:00+00:00,"Praça Maria Luiza Peixoto, 8 Sion 41511-505 da Luz do Sul / TO",51923031,clientes.csv
+60,Luiz Fernando,Santos,maria-sophia76@example.com,PF,2017-11-28 14:52:00+00:00,60182753417,1963-04-30 00:00:00+00:00,"Núcleo Leonardo Carvalho, 2 Santa Sofia 98591930 Castro / TO",19629983,clientes.csv
+151,Maitê,Santos,mcardoso@example.net,PF,2018-03-09 15:53:00+00:00,76541089230,1989-05-20 00:00:00+00:00,"Via Peixoto, 382 Vila Formosa 31903911 da Mota / ES",35686159,clientes.csv
+188,Bárbara,Santos,benjaminmoreira@example.org,PF,2022-11-12 14:02:00+00:00,49632510860,1951-07-06 00:00:00+00:00,"Sítio de Sales, 90 Pongelupe 09139183 Pereira / RJ",23499744,clientes.csv
+204,Murilo,Santos,augustopeixoto@example.org,PF,2021-02-23 16:46:00+00:00,83125096740,2002-03-06 00:00:00+00:00,"Aeroporto Fogaça, 85 Flavio Marques Lisboa 45322737 da Costa / MT",02417883,clientes.csv
+237,Diogo,Santos,cecilia66@example.com,PF,2021-07-28 11:45:00+00:00,63081924570,1978-02-21 00:00:00+00:00,"Vale de Cunha, 28 Coração Eucarístico 57431782 da Cruz / SE",50773129,clientes.csv
+276,Ryan,Santos,julianafarias@example.com,PF,2021-02-03 11:25:00+00:00,86139754291,1990-02-15 00:00:00+00:00,Estação de Oliveira Gutierrez 96932657 da Cunha / PR,15309406,clientes.csv
+341,Maria Vitória,Santos,rezendejoao-gabriel@example.com,PF,2016-04-12 12:25:00+00:00,38270945692,1988-02-17 00:00:00+00:00,"Esplanada da Cunha, 93 Vila Atila De Paiva 68152259 Peixoto da Praia / AC",73042220,clientes.csv
+406,Emanuella,Santos,felipe23@example.com,PF,2017-08-25 13:16:00+00:00,96180742340,1957-02-18 00:00:00+00:00,"Sítio de Rezende, 8 Anchieta 43074-122 Cardoso / PR",44099630,clientes.csv
+436,Amanda,Santos,ana-juliamendes@example.com,PF,2019-12-10 12:32:00+00:00,07168429396,1972-04-01 00:00:00+00:00,"Conjunto Pedro Miguel das Neves, 44 Boa Esperança 05815884 Pereira / RJ",17775526,clientes.csv
+462,Paulo,Santos,emanuellaalves@example.com,PF,2016-11-19 13:53:00+00:00,45298613098,1986-08-30 00:00:00+00:00,"Colônia Vitória Jesus, 77 Castelo 11731280 Cardoso Verde / AM",72543224,clientes.csv
+502,Bruna,Santos,oalves@example.org,PF,2021-12-19 15:05:00+00:00,50679843175,2001-07-13 00:00:00+00:00,"Trecho Pereira, 2 São Cristóvão 02107640 Barros / SP",81864640,clientes.csv
+651,Maria,Santos,fernandesclarice@example.org,PF,2016-07-14 12:22:00+00:00,78195263437,1990-02-08 00:00:00+00:00,"Condomínio Maria Julia Santos, 808 Jardinópolis 75099253 Peixoto de Minas / CE",55688182,clientes.csv
+750,Vitória,Santos,pintojoao@example.net,PF,2012-05-05 11:32:00+00:00,86501497310,1958-08-10 00:00:00+00:00,"Vila de da Cunha, 34 Anchieta 28167329 Silva da Praia / PA",37929375,clientes.csv
+754,João Vitor,Santos,calebecampos@example.net,PF,2022-12-15 14:27:00+00:00,45871632017,1969-01-03 00:00:00+00:00,"Loteamento Nunes, 1 Madre Gertrudes 69306319 Aragão Alegre / GO",33631389,clientes.csv
+810,Erick,Santos,costelajoao-guilherme@example.org,PF,2017-07-07 15:17:00+00:00,62015493824,1990-05-05 00:00:00+00:00,Residencial Barros Pousada Santo Antonio 00818-311 Mendes de Barros / RO,55910812,clientes.csv
+920,Clara,Santos,ian88@example.net,PF,2021-01-22 13:48:00+00:00,60894371584,1963-02-19 00:00:00+00:00,"Sítio Ana Júlia Novaes, 7 Jardim São José 85362-106 Moreira Paulista / SC",76057165,clientes.csv
+943,Lucas Gabriel,Santos,ana-clara77@example.org,PF,2017-09-07 15:09:00+00:00,37569810295,1942-08-09 00:00:00+00:00,"Rodovia de Cavalcanti, 2 Santa Maria 85253-940 da Mota / ES",37436528,clientes.csv
+970,Davi Luiz,Santos,pedro-miguel99@example.org,PF,2021-01-07 15:42:00+00:00,12968034731,1965-02-05 00:00:00+00:00,"Quadra de Barbosa, 38 Castanheira 15014-395 Fernandes das Flores / AL",02065237,clientes.csv
+84,Lucas,Vieira,maria-alice75@example.net,PF,2021-05-18 13:34:00+00:00,78462013950,1976-05-13 00:00:00+00:00,"Estação Enzo Gabriel Barros, 98 Serra Do Curral 65953-572 Rocha / SE",01802105,clientes.csv
+192,Carolina,Vieira,cauadas-neves@example.com,PF,2015-09-27 11:21:00+00:00,20931687586,1988-06-30 00:00:00+00:00,"Praia de Duarte, 51 Vila Paquetá 76244-940 das Neves / ES",01651705,clientes.csv
+229,Nicolas,Vieira,wpeixoto@example.org,PF,2013-01-20 11:26:00+00:00,25180793432,1982-10-20 00:00:00+00:00,Pátio de Alves Vila Ouro Minas 17435-767 Fernandes / MS,75949393,clientes.csv
+236,Vitória,Vieira,ucavalcanti@example.com,PF,2020-02-25 11:42:00+00:00,43861027950,1994-10-30 00:00:00+00:00,Lagoa Novaes Vila Nova Cachoeirinha 3ª Seção 63702849 Fernandes / ES,85701095,clientes.csv
+343,Luiz Gustavo,Vieira,danielada-cruz@example.org,PF,2021-09-20 12:12:00+00:00,39871265077,1981-09-25 00:00:00+00:00,"Campo de Silva, 14 Confisco 47012-193 Azevedo / AL",03071741,clientes.csv
+407,Eduardo,Vieira,vitor-gabrielduarte@example.org,PF,2019-05-18 13:18:00+00:00,19820346703,1953-04-25 00:00:00+00:00,"Passarela Marcelo Silva, 1 Esperança 85057312 Ribeiro / DF",11102836,clientes.csv
+461,Luiz Felipe,Vieira,evelyn92@example.com,PF,2021-03-12 15:04:00+00:00,41563907801,2006-09-21 00:00:00+00:00,"Passarela de Barbosa, 552 Novo Santa Cecilia 24845-782 Fernandes do Campo / DF",26853378,clientes.csv
+516,Maria Alice,Vieira,qoliveira@example.org,PF,2019-09-19 15:25:00+00:00,53471602925,1976-10-26 00:00:00+00:00,"Estrada Silveira, 31 Conjunto Santa Maria 19867-202 Pereira / ES",14501313,clientes.csv
+545,Pedro Henrique,Vieira,nascimentothales@example.com,PF,2019-12-16 10:22:00+00:00,34701689203,1961-06-19 00:00:00+00:00,"Travessa de Martins, 768 Vila Aeroporto Jaraguá 29315-900 Sales do Campo / PB",68469740,clientes.csv
+600,Luigi,Vieira,henrique46@example.com,PF,2021-01-10 15:35:00+00:00,42189365791,1958-04-05 00:00:00+00:00,"Área Duarte, 64 Jardim Felicidade 36546-645 Pires da Mata / MA",47917222,clientes.csv
+639,João Lucas,Vieira,barbosamariana@example.net,PF,2020-04-16 13:45:00+00:00,91502864398,1949-04-17 00:00:00+00:00,"Pátio Barbosa, 69 Alto Caiçaras 70280755 Almeida Alegre / PB",52803114,clientes.csv
+712,Thomas,Vieira,leticiada-rocha@example.org,PF,2019-06-16 12:47:00+00:00,89056217321,2005-11-19 00:00:00+00:00,"Conjunto de Silveira, 71 Santa Branca 12944-489 da Mata de Pereira / TO",15984247,clientes.csv
+773,Vitor Hugo,Vieira,dbarros@example.net,PF,2018-02-27 16:20:00+00:00,13678452035,1959-04-23 00:00:00+00:00,"Ladeira Sales, 37 Sagrada Família 39491-441 Castro das Flores / RN",14038881,clientes.csv
+814,Diogo,Vieira,xribeiro@example.com,PF,2014-09-09 14:55:00+00:00,80546913270,1960-08-24 00:00:00+00:00,"Núcleo Lopes, 101 Vila São Gabriel Jacui 50247-386 da Paz Alegre / CE",20079824,clientes.csv
+875,Juan,Vieira,helenada-cunha@example.org,PF,2015-01-18 15:07:00+00:00,52978463155,1980-12-10 00:00:00+00:00,"Jardim de da Mata, 814 Jatobá 47807379 Sales da Praia / BA",50034079,clientes.csv
+948,Maria Vitória,Vieira,portoana-carolina@example.com,PF,2016-09-25 15:39:00+00:00,47386091222,1971-06-18 00:00:00+00:00,Feira Lima Tiradentes 92887274 Azevedo das Flores / PR,03625157,clientes.csv
+953,Miguel,Vieira,lucas-gabriel49@example.com,PF,2015-06-11 15:05:00+00:00,04957136270,1950-12-13 00:00:00+00:00,"Sítio Emanuella Araújo, 14 Vila Jardim Alvorada 97368-532 Farias / TO",08810805,clientes.csv
+971,Lucas,Vieira,cfogaca@example.org,PF,2021-02-12 12:24:00+00:00,20345976800,1968-08-02 00:00:00+00:00,"Rodovia da Paz, 427 Canadá 00574-813 Cardoso / PE",01900664,clientes.csv
+994,Davi,Vieira,ana-sophia40@example.net,PF,2015-12-02 12:23:00+00:00,20571493661,1954-03-19 00:00:00+00:00,"Colônia João Guilherme Nascimento, 57 Vila Copacabana 91067-853 Mendes / RJ",10730371,clientes.csv
+102,Laís,da Luz,laura44@example.com,PF,2015-02-28 16:28:00+00:00,72381045635,1996-03-16 00:00:00+00:00,"Área de Martins, 1 Pindorama 32716-804 Cunha / AL",46894157,clientes.csv
+244,Agatha,da Luz,souzalucas-gabriel@example.net,PF,2012-04-20 13:36:00+00:00,16297548030,1961-12-02 00:00:00+00:00,"Travessa de Pereira, 4 Conjunto Santa Maria 85409634 Ribeiro da Serra / RN",80189860,clientes.csv
+417,Cauã,da Luz,da-luzvicente@example.com,PF,2022-10-17 13:56:00+00:00,17094536801,2000-06-05 00:00:00+00:00,"Pátio Theo Nunes, 92 Bandeirantes 45313130 Viana / GO",17116057,clientes.csv
+473,Maria Sophia,da Luz,isabellarodrigues@example.org,PF,2016-01-02 10:15:00+00:00,67489015375,2007-04-04 00:00:00+00:00,"Quadra Sales, 6 João Pinheiro 06829-829 Farias / PA",94233086,clientes.csv
+498,Noah,da Luz,emilly25@example.com,PF,2015-08-25 14:46:00+00:00,27184650344,1968-07-18 00:00:00+00:00,"Viela Guilherme Peixoto, 460 Vila Atila De Paiva 54579081 Oliveira / PE",56495606,clientes.csv
+534,Ana Luiza,da Luz,joao-gabrielrocha@example.net,PF,2015-01-25 16:56:00+00:00,74320589629,1993-09-10 00:00:00+00:00,"Vale Alves, 14 Jardim Atlântico 62872934 da Cruz do Norte / BA",68532892,clientes.csv
+592,Evelyn,da Luz,cgomes@example.com,PF,2014-10-28 14:46:00+00:00,06532974838,1979-11-24 00:00:00+00:00,Conjunto Erick da Cunha Xangri-Lá 91522-348 Costa / AP,76243469,clientes.csv
+636,Alícia,da Luz,otavio09@example.com,PF,2016-12-26 15:16:00+00:00,45270183617,1969-12-18 00:00:00+00:00,Alameda Ana Vitória Barros Chácara Leonina 32866-577 Fogaça / AL,36233255,clientes.csv
+655,Vitória,da Luz,ferreiraluiz-gustavo@example.com,PF,2016-02-11 14:22:00+00:00,53429107652,1992-12-08 00:00:00+00:00,"Residencial de Barbosa, 33 Carlos Prates 54142-616 Lima do Oeste / AP",01682762,clientes.csv
+714,Calebe,da Luz,cardosoyuri@example.com,PF,2015-06-18 11:20:00+00:00,41629837040,1955-07-05 00:00:00+00:00,"Campo Moreira, 3 Miramar 27396-756 Correia / BA",25099614,clientes.csv
+716,Emanuel,da Luz,antonioferreira@example.net,PF,2019-05-02 16:21:00+00:00,21490765867,1960-10-06 00:00:00+00:00,Viela Maria Eduarda da Rocha Marilandia 84196-935 Jesus das Pedras / MA,67467482,clientes.csv
+722,Mariane,da Luz,emanuelsales@example.net,PF,2018-05-16 13:22:00+00:00,13470629552,1955-05-15 00:00:00+00:00,"Distrito Cunha, 99 Belmonte 71696-472 Novaes / RN",28587599,clientes.csv
+749,Maria Eduarda,da Luz,costelalavinia@example.net,PF,2018-08-23 12:31:00+00:00,84372091532,1974-02-17 00:00:00+00:00,"Residencial Sarah Cardoso, 48 Vila Piratininga 72216-079 Rezende de Costa / MA",64341769,clientes.csv
+753,Maria Luiza,da Luz,gabrielly88@example.net,PF,2017-07-04 15:05:00+00:00,12359807404,1979-03-21 00:00:00+00:00,"Sítio da Rocha, 782 Anchieta 78582065 Carvalho de Silveira / PR",50261096,clientes.csv
+785,Daniela,da Luz,sarahda-conceicao@example.net,PF,2021-03-15 15:01:00+00:00,25691843060,1976-01-28 00:00:00+00:00,"Trevo Ryan das Neves, 83 Jaraguá 30994887 Cavalcanti Verde / RN",73982067,clientes.csv
+821,Clara,da Luz,marianaduarte@example.com,PF,2012-03-12 12:31:00+00:00,84623107507,2005-02-05 00:00:00+00:00,"Setor Mirella Carvalho, 660 Atila De Paiva 25278-215 Carvalho da Mata / GO",98938535,clientes.csv
+838,Luiz Miguel,da Luz,alicia60@example.com,PF,2013-11-15 16:17:00+00:00,86920457300,1991-05-10 00:00:00+00:00,"Chácara Cunha, 98 Conjunto Floramar 62501204 Nascimento do Amparo / PA",94247539,clientes.csv
+10,Cecília,da Paz,anthonymendes@example.net,PF,2020-11-03 14:04:00+00:00,59041283633,1991-03-06 00:00:00+00:00,Rua Barbosa Belmonte 20407522 Moura de Santos / MG,91891634,clientes.csv
+50,Theo,da Paz,heitordas-neves@example.com,PF,2021-11-17 16:16:00+00:00,28470169378,2005-04-09 00:00:00+00:00,"Conjunto de da Cunha, 58 Vila Vista Alegre 73062686 Nogueira / PI",12180103,clientes.csv
+95,Luiz Gustavo,da Paz,nina11@example.net,PF,2021-09-22 15:00:00+00:00,85210749649,2003-07-09 00:00:00+00:00,"Trecho de Duarte, 8 Virgínia 56451275 Campos / SP",67594724,clientes.csv
+106,Maria Sophia,da Paz,talmeida@example.net,PF,2010-08-14 15:55:00+00:00,67843590110,1954-04-15 00:00:00+00:00,"Condomínio Clarice Porto, 79 Eymard 40757583 Araújo do Amparo / RR",43504963,clientes.csv
+110,Ana Júlia,da Paz,anthonysilveira@example.com,PF,2020-06-19 16:06:00+00:00,38164257044,1976-04-01 00:00:00+00:00,"Travessa Cavalcanti, 26 Vila Satélite 15519413 Campos do Campo / MG",25323209,clientes.csv
+143,Amanda,da Paz,maria-luizada-rocha@example.com,PF,2020-04-19 13:29:00+00:00,87954312682,2000-02-07 00:00:00+00:00,Favela de Rocha João Paulo Ii 00138658 Carvalho / PR,77048875,clientes.csv
+194,Thomas,da Paz,da-rochabruno@example.org,PF,2016-12-18 14:20:00+00:00,92546830198,2001-11-15 00:00:00+00:00,"Aeroporto de Moraes, 89 Lorena 04389826 Rodrigues de da Paz / ES",79586846,clientes.csv
+253,Alexia,da Paz,da-motapedro-miguel@example.org,PF,2022-05-27 11:17:00+00:00,69843517237,1960-05-21 00:00:00+00:00,"Sítio de Dias, 71 Conjunto Serra Verde 23462-202 Correia / AP",57281793,clientes.csv
+347,Diego,da Paz,beatrizdias@example.org,PF,2011-02-03 16:40:00+00:00,86179304548,1984-12-28 00:00:00+00:00,"Alameda de Cunha, 3 Boa Esperança 35767424 Pires de Sales / RN",48898293,clientes.csv
+353,Joaquim,da Paz,pcardoso@example.net,PF,2021-10-19 12:13:00+00:00,80321946570,1985-09-22 00:00:00+00:00,"Trecho da Cruz, 5 Ventosa 08912-034 Martins / CE",30966116,clientes.csv
+403,Ana Luiza,da Paz,thomasbarbosa@example.com,PF,2020-03-17 13:11:00+00:00,84231790604,1961-11-13 00:00:00+00:00,"Loteamento de Almeida, 8 Barão Homem De Melo 1ª Seção 04842-530 Peixoto de Minas / DF",84319828,clientes.csv
+500,Caroline,da Paz,correiadaniela@example.net,PF,2016-11-20 13:28:00+00:00,56734820947,1991-01-23 00:00:00+00:00,"Distrito Azevedo, 89 Vila Aeroporto 30548410 Barros da Prata / ES",84381061,clientes.csv
+506,Eloah,da Paz,vitor-hugoda-cruz@example.org,PF,2017-11-25 16:17:00+00:00,83457029610,1993-12-08 00:00:00+00:00,"Favela de Santos, 53 Pindura Saia 49020-791 Nogueira da Serra / ES",61725909,clientes.csv
+776,Manuela,da Paz,kamilly98@example.org,PF,2021-03-14 15:58:00+00:00,74853029656,1954-12-09 00:00:00+00:00,"Vereda de Aragão, 69 Vila Santa Rosa 91326-243 Jesus / AL",94563369,clientes.csv
+867,Anthony,da Paz,nathanribeiro@example.com,PF,2016-10-14 12:02:00+00:00,72690345161,1965-04-27 00:00:00+00:00,"Fazenda de Dias, 20 Nova Cintra 22533-166 Lopes Paulista / RO",40562934,clientes.csv
+888,Fernanda,da Paz,agatha02@example.org,PF,2016-04-13 11:01:00+00:00,49352781023,2001-06-12 00:00:00+00:00,"Núcleo Pietro da Paz, 4 Luxemburgo 49823490 Carvalho / MS",81164915,clientes.csv
+894,Miguel,da Paz,luna20@example.org,PF,2019-06-04 12:01:00+00:00,53169724819,1954-06-02 00:00:00+00:00,"Avenida Novaes, 29 Baleia 65172-294 Cardoso / AC",20478520,clientes.csv
+14,Rafaela,Almeida,vicente09@example.org,PF,2014-08-26 14:14:00+00:00,27139580405,1966-12-16 00:00:00+00:00,"Lago Gabrielly Martins, 29 Calafate 26223-583 da Mata / MA",60290611,clientes.csv
+16,Nicolas,Almeida,arezende@example.org,PF,2018-04-20 12:01:00+00:00,14235607952,1994-01-12 00:00:00+00:00,"Ladeira Lorena Aragão, 5 São Bento 04689671 Moraes da Mata / SP",91014485,clientes.csv
+48,Marcos Vinicius,Almeida,martinspaulo@example.net,PF,2019-03-09 16:19:00+00:00,50148293760,1956-01-06 00:00:00+00:00,"Chácara Amanda Santos, 261 União 52436-400 Fogaça / AP",58403824,clientes.csv
+119,Nicolas,Almeida,pereiraana-julia@example.net,PF,2020-01-14 10:20:00+00:00,02183764562,1980-10-13 00:00:00+00:00,"Largo da Rosa, 7 Buritis 45383-999 Rodrigues / SE",34227301,clientes.csv
+128,Carolina,Almeida,emanuellacaldeira@example.net,PF,2018-05-22 12:30:00+00:00,61983425737,1942-09-08 00:00:00+00:00,"Esplanada da Luz, 82 Custodinha 80877647 Viana do Campo / SP",90777463,clientes.csv
+212,Vitória,Almeida,miguel32@example.net,PF,2021-04-09 15:40:00+00:00,38157694000,2003-04-02 00:00:00+00:00,"Esplanada Castro, 96 Padre Eustáquio 77331429 Pereira / GO",88489764,clientes.csv
+227,Vitor,Almeida,valentinacastro@example.org,PF,2022-12-27 13:30:00+00:00,03857241608,1964-07-12 00:00:00+00:00,Lagoa Rebeca Costela Acaba Mundo 54722189 da Costa / MG,60794612,clientes.csv
+297,Valentina,Almeida,gomesraul@example.com,PF,2018-08-11 13:45:00+00:00,51326980424,1952-03-03 00:00:00+00:00,"Residencial de Oliveira, 12 Vila Nossa Senhora Do Rosário 05139-024 Farias / PE",10207922,clientes.csv
+312,Ana Laura,Almeida,fernandesana-livia@example.com,PF,2022-07-12 16:34:00+00:00,65409821351,1954-10-26 00:00:00+00:00,Conjunto Fernandes Novo Glória 18748994 Costa / RO,29021919,clientes.csv
+391,Anthony,Almeida,fda-conceicao@example.org,PF,2020-06-21 11:39:00+00:00,08341527626,1999-10-03 00:00:00+00:00,"Loteamento Marcelo Melo, 4 Brasil Industrial 66720124 Araújo Grande / DF",04554217,clientes.csv
+532,Heloísa,Almeida,lorena15@example.net,PF,2021-07-13 14:56:00+00:00,05489712694,2005-07-01 00:00:00+00:00,"Lago Cardoso, 25 Venda Nova 91678327 Gonçalves / SC",67892719,clientes.csv
+647,Augusto,Almeida,henriqueda-rocha@example.com,PF,2018-12-19 13:08:00+00:00,59263187428,1964-01-12 00:00:00+00:00,"Recanto de da Conceição, 7 Senhor Dos Passos 18905997 da Costa de Nogueira / PB",01814432,clientes.csv
+832,Luigi,Almeida,bryanviana@example.com,PF,2012-12-25 15:27:00+00:00,25736918455,1983-02-09 00:00:00+00:00,"Colônia Ribeiro, 85 Santo André 30119-374 da Paz Verde / PA",93983938,clientes.csv
+856,Nicole,Almeida,guilhermesales@example.com,PF,2015-06-24 15:02:00+00:00,25940631851,1961-10-24 00:00:00+00:00,"Setor Ana Laura Moura, 65 Mangabeiras 00902-688 Aragão Alegre / PR",39587897,clientes.csv
+883,Sabrina,Almeida,maria-cecilia82@example.org,PF,2015-09-05 16:18:00+00:00,38904716250,1998-07-07 00:00:00+00:00,Conjunto Aragão Serrano 88509069 Gomes / PB,26119727,clientes.csv
+915,Yago,Almeida,ana-sophia34@example.org,PF,2018-12-25 12:03:00+00:00,45201869785,1971-12-30 00:00:00+00:00,"Pátio Ana Julia Martins, 57 Comiteco 50652-848 da Cruz do Norte / MA",03756332,clientes.csv
+4,Lara,Aragão,joao-lucascosta@example.com,PF,2017-04-06 12:28:00+00:00,09648253765,1986-05-01 00:00:00+00:00,"Estação Cauã Santos, 20 Vila Mantiqueira 34579-230 da Cruz / MT",19720769,clientes.csv
+7,Matheus,Aragão,barbosajuan@example.net,PF,2018-09-12 13:08:00+00:00,85940632106,1985-11-13 00:00:00+00:00,"Estação de da Rocha, 59 Aeroporto 24555159 Barbosa / GO",29456824,clientes.csv
+177,Diogo,Aragão,bfreitas@example.org,PF,2022-10-15 16:31:00+00:00,47069352107,1986-11-20 00:00:00+00:00,"Ladeira de Azevedo, 2 Eymard 34582863 Silva / AP",50246702,clientes.csv
+208,João Gabriel,Aragão,cunhamarcos-vinicius@example.com,PF,2013-05-12 13:48:00+00:00,96308524700,1987-10-01 00:00:00+00:00,"Campo de Teixeira, 93 Biquinhas 77899-799 Duarte de Cavalcanti / PI",90069673,clientes.csv
+264,Gustavo Henrique,Aragão,joao-vitorfernandes@example.net,PF,2020-03-19 14:13:00+00:00,37521094832,1958-03-04 00:00:00+00:00,Passarela de Carvalho Teixeira Dias 85975-530 da Rocha / MT,38755229,clientes.csv
+320,Erick,Aragão,da-costaemanuel@example.net,PF,2017-08-26 13:14:00+00:00,31807652912,2001-09-24 00:00:00+00:00,"Vale Fogaça, 13 Vila Mantiqueira 93751-775 Souza / DF",37217800,clientes.csv
+413,Emanuelly,Aragão,ana-beatriz92@example.org,PF,2014-05-20 11:41:00+00:00,07532961877,1974-05-24 00:00:00+00:00,"Residencial de Silva, 73 Santa Lúcia 41532-788 Fogaça / DF",50743388,clientes.csv
+591,Luiz Gustavo,Aragão,costaemanuella@example.org,PF,2022-05-19 11:46:00+00:00,72485691002,1996-06-21 00:00:00+00:00,"Travessa da Cunha, 63 Engenho Nogueira 20452244 Gonçalves / AC",23882749,clientes.csv
+709,Isabelly,Aragão,xpereira@example.net,PF,2018-09-07 11:13:00+00:00,67043958148,1949-05-19 00:00:00+00:00,"Esplanada Renan Araújo, 17 Vila Tirol 83507-776 Vieira / DF",37884316,clientes.csv
+710,Laís,Aragão,das-nevesluiza@example.com,PF,2019-06-26 12:44:00+00:00,85439610766,1972-12-11 00:00:00+00:00,Jardim Valentina Gomes João Paulo Ii 90979-552 Campos de Melo / MS,03166379,clientes.csv
+765,Beatriz,Aragão,valentinacunha@example.com,PF,2019-05-27 12:48:00+00:00,30765918439,1966-03-14 00:00:00+00:00,"Residencial Ian Almeida, 975 Jardim América 75948-364 Moura / GO",59717836,clientes.csv
+787,Rafael,Aragão,hpinto@example.net,PF,2017-10-10 12:04:00+00:00,82456371909,1986-07-24 00:00:00+00:00,"Esplanada Araújo, 37 Vila Califórnia 85418025 da Costa de Fogaça / SP",22250134,clientes.csv
+855,Letícia,Aragão,da-rochalivia@example.org,PF,2017-02-25 13:28:00+00:00,46731089575,1992-10-02 00:00:00+00:00,"Rua de Silveira, 314 Vera Cruz 23815755 Gonçalves Alegre / AL",54516237,clientes.csv
+932,João,Aragão,carvalhojoao-lucas@example.net,PF,2015-06-21 12:06:00+00:00,80967415357,1994-07-31 00:00:00+00:00,"Rua Nicolas Peixoto, 73 Ernesto Nascimento 17498446 Nogueira / MA",26474200,clientes.csv
+986,Emanuelly,Aragão,lpinto@example.com,PF,2016-01-23 12:45:00+00:00,93146250799,2006-11-06 00:00:00+00:00,"Pátio Pedro Henrique Rodrigues, 9 Vila Fumec 49827910 Gomes / AM",36694446,clientes.csv
+18,Leandro,Araújo,brenda60@example.net,PF,2021-07-18 15:07:00+00:00,16027549858,1991-10-15 00:00:00+00:00,"Lago de da Mota, 7 Pindorama 62566-272 Costela do Oeste / CE",56676337,clientes.csv
+112,Pedro Lucas,Araújo,bernardo60@example.net,PF,2021-07-11 12:15:00+00:00,80973421541,1986-02-11 00:00:00+00:00,"Colônia Ana Beatriz Freitas, 6 Atila De Paiva 51908198 da Rosa / RJ",41121283,clientes.csv
+234,João Pedro,Araújo,marceloda-conceicao@example.org,PF,2021-03-08 13:43:00+00:00,51067498249,1971-12-25 00:00:00+00:00,"Núcleo Cavalcanti, 483 São Vicente 29422490 da Rosa / RR",64483022,clientes.csv
+246,Lorena,Araújo,ribeironatalia@example.org,PF,2019-05-23 15:55:00+00:00,97012354879,1966-04-08 00:00:00+00:00,"Chácara Silveira, 7 Vila Cloris 88301-767 Jesus da Serra / SP",02240596,clientes.csv
+251,Pietra,Araújo,fogacaisadora@example.com,PF,2013-07-11 14:28:00+00:00,82736940113,1996-10-13 00:00:00+00:00,"Loteamento Melo, 85 São Sebastião 27542-399 da Luz de Peixoto / AC",72383779,clientes.csv
+361,Clarice,Araújo,barbaraalmeida@example.net,PF,2018-01-08 14:30:00+00:00,30654829160,1946-09-29 00:00:00+00:00,"Via Azevedo, 79 Santo Agostinho 02873409 Moraes da Mata / PE",57218048,clientes.csv
+378,Pedro Lucas,Araújo,srezende@example.com,PF,2018-03-18 12:36:00+00:00,32549671007,1943-10-17 00:00:00+00:00,"Parque Luna Nunes, 2 Novo Ouro Preto 54121906 Vieira do Oeste / AM",58010319,clientes.csv
+489,Marcela,Araújo,bernardocampos@example.org,PF,2019-08-04 13:50:00+00:00,52930847638,1958-11-23 00:00:00+00:00,"Rua de da Rosa, 8 Mantiqueira 45168-327 Cardoso / PR",46872672,clientes.csv
+491,Mariana,Araújo,nsantos@example.org,PF,2020-09-03 14:33:00+00:00,64518927346,1979-09-27 00:00:00+00:00,"Núcleo de Jesus, 28 Serrano 65469765 Moreira / PR",59657825,clientes.csv
+658,Nicolas,Araújo,marcela88@example.com,PF,2017-02-07 12:10:00+00:00,16329804796,1967-08-22 00:00:00+00:00,"Setor Lima, 93 Vila Nova Gameleira 2ª Seção 30697086 Moura / RN",32199475,clientes.csv
+737,Pedro Miguel,Araújo,melissagomes@example.org,PF,2021-01-28 14:26:00+00:00,87426139573,1980-04-02 00:00:00+00:00,"Condomínio Bruna da Mota, 628 Das Industrias I 27208-640 Nascimento Alegre / TO",95890981,clientes.csv
+809,Ana Carolina,Araújo,pauloaraujo@example.org,PF,2021-05-18 16:15:00+00:00,84765921085,1963-11-30 00:00:00+00:00,"Praça de Moura, 3 Monte São José 73520387 Rezende do Amparo / MG",80456424,clientes.csv
+860,Igor,Araújo,wgomes@example.net,PF,2021-04-15 14:16:00+00:00,64725803162,1988-06-06 00:00:00+00:00,"Estação de da Rocha, 65 Distrito Industrial Do Jatoba 05154-328 Novaes do Amparo / MA",58065269,clientes.csv
+921,Anthony,Araújo,martinsian@example.net,PF,2021-09-03 15:52:00+00:00,82431965791,1949-06-04 00:00:00+00:00,"Rua João Felipe da Mata, 7 Piratininga 85495859 Moreira de Rodrigues / AC",12376047,clientes.csv
+63,Manuela,Azevedo,laura78@example.net,PF,2019-04-10 12:23:00+00:00,37980564120,1993-04-21 00:00:00+00:00,Fazenda Duarte Cabana Do Pai Tomás 61838-337 da Mota / AM,93898969,clientes.csv
+149,Júlia,Azevedo,samuel74@example.com,PF,2020-06-25 12:32:00+00:00,59128306759,2004-10-18 00:00:00+00:00,"Praça Diogo Costa, 3 São João 30181-466 Martins do Amparo / AL",45650110,clientes.csv
+155,Anthony,Azevedo,leandro14@example.com,PF,2013-08-22 13:27:00+00:00,73459681209,1972-07-13 00:00:00+00:00,"Pátio de Cavalcanti, 46 Cardoso 93081-065 da Rocha / MT",10764469,clientes.csv
+169,Cauã,Azevedo,amonteiro@example.com,PF,2015-07-01 13:19:00+00:00,52369147873,1998-11-18 00:00:00+00:00,"Ladeira da Mata, 4 Colégio Batista 47750235 Barbosa / AC",29074591,clientes.csv
+174,Manuela,Azevedo,helena76@example.net,PF,2017-04-21 15:02:00+00:00,71365028968,1965-09-28 00:00:00+00:00,"Loteamento da Costa, 6 Braúnas 56159-268 Fernandes da Praia / CE",13715347,clientes.csv
+442,Alice,Azevedo,nicolefreitas@example.net,PF,2022-12-17 13:24:00+00:00,94207681396,1955-07-27 00:00:00+00:00,"Rua de da Conceição, 96 Juliana 48437-460 Ramos da Mata / PR",41703129,clientes.csv
+626,Luiz Fernando,Azevedo,ecavalcanti@example.com,PF,2022-07-25 10:12:00+00:00,48193257014,1988-08-17 00:00:00+00:00,Alameda Ryan Jesus Vila Santa Rosa 97040-741 da Rocha / RS,66800272,clientes.csv
+661,Otávio,Azevedo,marcos-vinicius93@example.com,PF,2013-09-11 13:40:00+00:00,51278439005,1960-02-18 00:00:00+00:00,"Rodovia Emanuella Souza, 4 Saudade 31563951 Silva / BA",26189090,clientes.csv
+930,Ana,Azevedo,mouravicente@example.org,PF,2018-04-03 11:06:00+00:00,37025961434,1976-01-15 00:00:00+00:00,"Favela de Fogaça, 9 Trevo 80538819 Pinto / SC",79261182,clientes.csv
+129,Sarah,Barbosa,martinsvitor-hugo@example.com,PF,2013-01-08 15:31:00+00:00,90342167804,1972-01-15 00:00:00+00:00,"Parque Leandro Campos, 356 Vila São Gabriel Jacui 87146-556 Oliveira Paulista / AC",75315066,clientes.csv
+184,Lavínia,Barbosa,laraalmeida@example.org,PF,2018-11-12 13:09:00+00:00,38695207447,1963-10-17 00:00:00+00:00,"Estação Teixeira, 97 Vera Cruz 69838548 Pires do Campo / RJ",61548005,clientes.csv
+300,Ana Vitória,Barbosa,liviateixeira@example.org,PF,2021-06-24 15:39:00+00:00,27508913612,1981-02-25 00:00:00+00:00,"Setor de Viana, 972 Padre Eustáquio 88598-612 Ribeiro de Goiás / PA",80902628,clientes.csv
+375,Erick,Barbosa,rodrigo94@example.org,PF,2019-06-22 15:56:00+00:00,20379548674,1967-12-15 00:00:00+00:00,"Vale de Vieira, 27 Ribeiro De Abreu 39530-310 Martins / RN",82725835,clientes.csv
+443,João Lucas,Barbosa,isabella02@example.net,PF,2022-01-03 11:42:00+00:00,73548916066,1948-01-11 00:00:00+00:00,"Fazenda Vicente Gonçalves, 46 Nossa Senhora Da Aparecida 46869-970 Farias / PE",52387994,clientes.csv
+590,Daniel,Barbosa,barbosaalexia@example.org,PF,2018-10-09 11:33:00+00:00,87051493205,1959-03-02 00:00:00+00:00,Favela Luiz Felipe Novaes Mala E Cuia 51525-067 Barbosa de Gonçalves / RN,03233139,clientes.csv
+686,Thiago,Barbosa,maria81@example.org,PF,2021-05-26 10:49:00+00:00,26439587137,1944-12-09 00:00:00+00:00,Alameda Lima Vila Minaslandia 47044993 Ferreira / BA,26574404,clientes.csv
+726,André,Barbosa,zcaldeira@example.org,PF,2019-11-06 15:14:00+00:00,95123487050,1996-12-09 00:00:00+00:00,"Estrada Maria Vitória Vieira, 16 Universo 77552-552 Souza do Sul / DF",98191742,clientes.csv
+851,Leandro,Barbosa,raquel68@example.org,PF,2022-05-02 10:45:00+00:00,15380792677,1983-03-20 00:00:00+00:00,"Distrito Sabrina Araújo, 33 Pindura Saia 95049-744 Moraes de Minas / MG",11027566,clientes.csv
+874,Murilo,Barbosa,jcaldeira@example.com,PF,2021-11-20 10:46:00+00:00,74912850667,1986-05-28 00:00:00+00:00,"Largo Cardoso, 4 Novo Santa Cecilia 21109235 Cardoso / RO",60767792,clientes.csv
+919,Raul,Barbosa,csouza@example.com,PF,2014-10-18 12:17:00+00:00,71694032507,2006-07-25 00:00:00+00:00,"Viaduto Olivia Barbosa, 10 Vila Boa Vista 09314-990 Fernandes da Mata / PE",10493845,clientes.csv
+988,Clara,Barbosa,alexiada-rosa@example.net,PF,2021-02-22 14:02:00+00:00,82137560453,1963-12-31 00:00:00+00:00,Passarela Luiz Otávio Nascimento Conjunto Jardim Filadélfia 42086678 Santos / MA,83565860,clientes.csv
+3,Breno,Cardoso,rsouza@example.net,PF,2013-01-05 13:13:00+00:00,36498201533,1975-05-30 00:00:00+00:00,"Feira Aragão, 41 Marmiteiros 56012309 Araújo / AM",99161510,clientes.csv
+21,Davi Luiz,Cardoso,eduardoda-costa@example.com,PF,2016-07-10 12:29:00+00:00,71643089501,1957-04-13 00:00:00+00:00,"Morro Pedro Miguel Pinto, 9 São Luiz 98347-897 Fogaça de Goiás / AC",91263340,clientes.csv
+43,Vitor Gabriel,Cardoso,lucas-gabriel73@example.com,PF,2016-09-03 15:08:00+00:00,60758431910,1971-07-15 00:00:00+00:00,"Recanto Gustavo Henrique Dias, 64 Vila Da Paz 92813-481 da Costa / MT",59276367,clientes.csv
+77,Mirella,Cardoso,maite60@example.net,PF,2019-02-01 13:17:00+00:00,32487019514,2001-08-15 00:00:00+00:00,"Vila Maria Fernanda Barbosa, 10 Virgínia 52639830 Ramos / PI",99555106,clientes.csv
+109,Maria Cecília,Cardoso,sofia85@example.net,PF,2022-03-16 13:53:00+00:00,09237851677,1978-12-28 00:00:00+00:00,Sítio de da Mota Engenho Nogueira 86201-053 Correia das Pedras / DF,11243236,clientes.csv
+210,Lucas,Cardoso,maria-alice27@example.net,PF,2018-11-15 14:36:00+00:00,18934265051,1953-03-26 00:00:00+00:00,"Vila Sales, 56 São Lucas 72371269 das Neves / PA",44811766,clientes.csv
+217,Vitor,Cardoso,rezendeisis@example.org,PF,2018-09-05 14:44:00+00:00,92715403879,1971-09-18 00:00:00+00:00,"Núcleo Peixoto, 29 Beija Flor 12707682 Cunha / RR",11883390,clientes.csv
+218,Enzo,Cardoso,martinsjoao-miguel@example.com,PF,2019-10-01 16:05:00+00:00,52914037805,2005-10-10 00:00:00+00:00,"Distrito Clarice da Luz, 35 Lourdes 24553496 Lopes do Sul / SC",42430747,clientes.csv
+241,Joaquim,Cardoso,cardosomaysa@example.net,PF,2021-02-26 12:19:00+00:00,13694208704,1979-03-07 00:00:00+00:00,"Trecho Yago Dias, 20 Jardim América 07951411 da Mota / ES",71337392,clientes.csv
+263,Breno,Cardoso,vsantos@example.org,PF,2017-12-27 13:22:00+00:00,18096475339,1942-09-02 00:00:00+00:00,"Condomínio Gabrielly Costela, 485 São Bento 04770068 Oliveira da Serra / AP",83728117,clientes.csv
+270,Natália,Cardoso,barrosclarice@example.com,PF,2019-09-05 16:38:00+00:00,30487261950,1994-07-04 00:00:00+00:00,"Praça de Ferreira, 5 Flamengo 27068-714 Azevedo do Amparo / MA",21373248,clientes.csv
+307,Augusto,Cardoso,fernanda99@example.org,PF,2017-02-10 16:42:00+00:00,79265104325,2005-08-15 00:00:00+00:00,"Distrito Erick Cavalcanti, 36 Mangabeiras 66325210 da Conceição / RN",38243006,clientes.csv
+336,Mirella,Cardoso,marcelo05@example.org,PF,2020-10-18 13:03:00+00:00,78215604307,1960-02-23 00:00:00+00:00,"Fazenda Souza, 413 Padre Eustáquio 22283686 Farias do Norte / PR",51618919,clientes.csv
+468,Kevin,Cardoso,vitor29@example.com,PF,2021-08-27 13:19:00+00:00,04571829620,1994-01-01 00:00:00+00:00,"Parque Costa, 322 Santa Sofia 25665-372 Alves / CE",82355894,clientes.csv
+481,Yago,Cardoso,vitorfogaca@example.net,PF,2020-04-14 16:19:00+00:00,36487210544,1964-10-11 00:00:00+00:00,"Estação Correia, 1 Santa Maria 51863961 Nascimento / PR",41812110,clientes.csv
+552,Júlia,Cardoso,ssilva@example.net,PF,2018-06-17 14:15:00+00:00,25760148362,1954-09-27 00:00:00+00:00,"Área João Felipe Ferreira, 824 Dom Cabral 21297581 Fernandes / TO",08094852,clientes.csv
+568,Maria Fernanda,Cardoso,yago53@example.org,PF,2020-08-22 15:21:00+00:00,86921534782,1960-08-13 00:00:00+00:00,"Vale Silveira, 3 Nova America 17600-099 da Conceição da Praia / PB",99471851,clientes.csv
+597,Lucas,Cardoso,julia00@example.net,PF,2019-06-19 12:21:00+00:00,97328160586,1980-04-29 00:00:00+00:00,"Campo Otávio Gomes, 11 Barão Homem De Melo 3ª Seção 48152-500 das Neves do Campo / MS",52389135,clientes.csv
+667,Ana,Cardoso,maria-juliasouza@example.com,PF,2022-03-06 15:06:00+00:00,31204798613,1988-01-23 00:00:00+00:00,"Trecho Luigi Cavalcanti, 59 Vila Pilar 16218326 Pinto / PR",90177078,clientes.csv
+669,Cauã,Cardoso,rebecada-rosa@example.net,PF,2016-04-15 14:26:00+00:00,37624851008,1942-11-24 00:00:00+00:00,"Setor Olivia Monteiro, 217 Santa Isabel 10045-601 Jesus / MS",99364926,clientes.csv
+685,Enzo,Cardoso,mirella43@example.com,PF,2021-02-27 15:29:00+00:00,85697032102,1984-07-24 00:00:00+00:00,"Passarela de Azevedo, 1 Santa Monica 92384-193 Caldeira Verde / MG",54474894,clientes.csv
+707,Caio,Cardoso,maria-julia07@example.com,PF,2016-10-22 14:14:00+00:00,83214675982,1945-09-22 00:00:00+00:00,Travessa de Costela Santa Lúcia 58697-782 Cavalcanti Alegre / PR,71436266,clientes.csv
+735,Rafael,Cardoso,idas-neves@example.org,PF,2012-12-03 13:05:00+00:00,18372954682,1998-04-07 00:00:00+00:00,"Esplanada Nunes, 46 Etelvina Carneiro 03683-959 Pires / BA",35352960,clientes.csv
+790,Clarice,Cardoso,emanuella58@example.net,PF,2014-07-03 16:49:00+00:00,35187460900,1998-10-03 00:00:00+00:00,"Rua de Moraes, 8 Vila Batik 22249-412 Cunha Paulista / PE",00506259,clientes.csv
+798,Calebe,Cardoso,juanmelo@example.org,PF,2015-11-21 10:49:00+00:00,06387254965,1982-12-22 00:00:00+00:00,"Praia de da Rosa, 89 Vila Santa Monica 1ª Seção 87063490 Gonçalves / MS",67600436,clientes.csv
+968,Fernando,Cardoso,isabella58@example.org,PF,2018-02-01 16:14:00+00:00,52389046738,1999-07-10 00:00:00+00:00,Morro Lopes Copacabana 32525-631 da Cruz dos Dourados / SP,86938977,clientes.csv
+74,Maria Alice,Correia,ugomes@example.com,PF,2016-07-26 10:37:00+00:00,60423879103,1957-04-06 00:00:00+00:00,"Sítio Juan Nascimento, 7 Apolonia 15044000 da Costa / RN",71920821,clientes.csv
+81,Laís,Correia,marcela49@example.com,PF,2021-04-03 13:18:00+00:00,07635194216,2006-07-10 00:00:00+00:00,"Residencial de Nascimento, 46 Vila Santo Antônio 34127-554 Mendes de Farias / CE",25372189,clientes.csv
+137,Cauã,Correia,da-pazemanuella@example.org,PF,2017-01-06 14:34:00+00:00,81907234640,1963-05-07 00:00:00+00:00,"Travessa de das Neves, 34 Nova Granada 25332-967 Caldeira Verde / CE",41060234,clientes.csv
+372,Brenda,Correia,qgoncalves@example.org,PF,2013-11-27 13:03:00+00:00,34592601734,1947-08-30 00:00:00+00:00,Feira de Moura Vila Antena 67354401 Caldeira do Amparo / MG,11580065,clientes.csv
+392,Isabella,Correia,joao-lucasfreitas@example.org,PF,2015-12-26 15:09:00+00:00,56021749820,2000-03-02 00:00:00+00:00,"Jardim Yago das Neves, 49 Vila São Rafael 31159338 Mendes / BA",18306600,clientes.csv
+408,João,Correia,carvalhoemilly@example.com,PF,2021-10-15 10:47:00+00:00,21365948773,1943-06-22 00:00:00+00:00,"Parque Barros, 87 Caetano Furquim 21534-413 Jesus / RN",75390263,clientes.csv
+428,Pedro Henrique,Correia,jlopes@example.net,PF,2019-11-27 14:29:00+00:00,16087235930,1965-03-10 00:00:00+00:00,"Núcleo Pinto, 562 Cidade Nova 40869328 Lopes do Sul / AC",69003972,clientes.csv
+536,Maysa,Correia,eduardo67@example.net,PF,2020-12-09 14:29:00+00:00,35804971620,1953-06-26 00:00:00+00:00,"Morro Sofia da Mata, 36 Casa Branca 86256077 Mendes / RJ",02785728,clientes.csv
+574,Vitória,Correia,jduarte@example.org,PF,2014-03-05 16:10:00+00:00,95124783664,1949-04-19 00:00:00+00:00,"Lago de da Mata, 489 São Vicente 89030914 Costa / RR",13347642,clientes.csv
+625,João,Correia,claralopes@example.org,PF,2021-01-09 11:36:00+00:00,40128793597,1987-08-08 00:00:00+00:00,"Fazenda Almeida, 32 Vila Batik 19866-033 Teixeira / MS",61410865,clientes.csv
+900,Levi,Correia,cfarias@example.org,PF,2021-08-06 12:29:00+00:00,80953746283,1961-08-02 00:00:00+00:00,"Jardim Rocha, 72 Novo Glória 79010-844 Novaes / RR",92278668,clientes.csv
+153,Luiz Gustavo,Costela,rafael61@example.net,PF,2014-09-12 16:45:00+00:00,04837265162,1945-12-22 00:00:00+00:00,"Conjunto de Costa, 4 Granja De Freitas 18338464 Rocha de Peixoto / DF",03524308,clientes.csv
+165,Ana Carolina,Costela,davi-lucas33@example.com,PF,2020-01-23 12:15:00+00:00,91364785200,1959-04-27 00:00:00+00:00,Residencial Clarice Caldeira São Luiz 36792-608 Santos / ES,02181326,clientes.csv
+252,Agatha,Costela,hcampos@example.org,PF,2019-07-18 12:56:00+00:00,54913268015,1972-04-07 00:00:00+00:00,"Vereda Moura, 6 Nossa Senhora Da Conceição 92168616 da Mata das Flores / AP",59625368,clientes.csv
+319,Cecília,Costela,nicolasjesus@example.com,PF,2021-08-18 15:41:00+00:00,39672108559,1990-01-05 00:00:00+00:00,"Praça de Duarte, 28 Vila São Rafael 62758847 Pereira do Sul / SC",57267113,clientes.csv
+486,Davi Lucca,Costela,araujogustavo-henrique@example.org,PF,2015-04-23 13:18:00+00:00,86934502710,2002-02-09 00:00:00+00:00,"Parque Gomes, 732 Nossa Senhora De Fátima 25354-774 da Mota do Amparo / SP",93250071,clientes.csv
+538,Sophie,Costela,nicolas99@example.com,PF,2022-11-25 11:24:00+00:00,81296453006,1969-06-10 00:00:00+00:00,"Chácara Ramos, 91 Vila Jardim Leblon 67405-337 Gomes do Sul / MA",72101372,clientes.csv
+642,Enzo Gabriel,Costela,da-cruzbryan@example.org,PF,2019-06-26 12:58:00+00:00,49382561773,1947-04-24 00:00:00+00:00,"Campo Sales, 66 Santa Tereza 16101-633 Sales / TO",17468663,clientes.csv
+728,Gabrielly,Costela,maite10@example.org,PF,2020-11-23 12:34:00+00:00,87450926130,2004-03-30 00:00:00+00:00,"Conjunto de Martins, 96 Vila Paquetá 28412794 Ribeiro / RS",47587350,clientes.csv
+745,Marcela,Costela,klima@example.org,PF,2017-04-23 15:36:00+00:00,20495381624,1971-03-13 00:00:00+00:00,"Viaduto Arthur Nascimento, 45 João Alfredo 55135-284 Araújo da Praia / PB",44587274,clientes.csv
+795,Bernardo,Costela,correiamaria-julia@example.net,PF,2022-02-25 15:08:00+00:00,84105273914,1977-12-09 00:00:00+00:00,"Rodovia de Barros, 48 Esplanada 39552867 da Cunha Verde / RS",86841476,clientes.csv
+958,Daniel,Costela,mdias@example.org,PF,2018-10-09 15:05:00+00:00,21856904776,1977-02-17 00:00:00+00:00,"Parque da Mota, 27 Beija Flor 84721055 Ramos da Serra / MS",57105880,clientes.csv
+26,Augusto,Fogaça,fernandesmaria-julia@example.net,PF,2012-08-12 16:34:00+00:00,43582107914,1997-01-27 00:00:00+00:00,"Setor de Moraes, 62 Gutierrez 90925544 Sales das Flores / RN",20290725,clientes.csv
+455,Luna,Fogaça,maria-julia65@example.org,PF,2017-08-24 10:26:00+00:00,39615042706,1970-07-31 00:00:00+00:00,"Aeroporto Luiz Miguel Nascimento, 936 Bom Jesus 73993124 Correia / MA",69265010,clientes.csv
+512,Vitória,Fogaça,teixeiraluiz-gustavo@example.net,PF,2020-05-12 12:40:00+00:00,26014537880,2005-06-05 00:00:00+00:00,"Via Noah Fernandes, 78 Tres Marias 69283-118 Mendes das Flores / RR",86720928,clientes.csv
+689,Gabriel,Fogaça,marinasilva@example.org,PF,2014-04-15 11:08:00+00:00,58034216771,1971-01-31 00:00:00+00:00,Largo Alves Solimoes 35556-607 Vieira de Moraes / PE,20921329,clientes.csv
+718,Stella,Fogaça,carvalhocamila@example.net,PF,2018-03-09 14:52:00+00:00,24190587397,1990-11-21 00:00:00+00:00,"Rua de da Conceição, 43 Marieta 1ª Seção 91451-022 Ribeiro da Prata / AP",91322358,clientes.csv
+766,Ana Vitória,Fogaça,salesisabella@example.com,PF,2014-09-07 13:15:00+00:00,94317052814,1974-05-01 00:00:00+00:00,"Área de da Rosa, 58 Estrela Do Oriente 08916-900 Fernandes do Campo / AM",66310967,clientes.csv
+775,Kevin,Fogaça,mmelo@example.com,PF,2011-03-19 14:55:00+00:00,92173806440,1993-05-07 00:00:00+00:00,"Conjunto da Cruz, 17 Gameleira 27867-967 Costa / MG",15510174,clientes.csv
+86,Rebeca,Freitas,da-rosamaysa@example.com,PF,2016-03-05 13:55:00+00:00,46857193010,2007-01-11 00:00:00+00:00,"Campo Fogaça, 382 Vila Ecológica 17362-108 Carvalho / SE",92293551,clientes.csv
+173,Marcela,Freitas,clarada-mota@example.com,PF,2021-05-12 14:45:00+00:00,37904265125,1987-06-27 00:00:00+00:00,"Setor Rezende, 485 Nossa Senhora Da Aparecida 95882713 Moreira de Ribeiro / SC",42074019,clientes.csv
+215,Lívia,Freitas,ydias@example.org,PF,2020-04-10 14:14:00+00:00,19470326822,1969-11-29 00:00:00+00:00,"Trevo Isis Costa, 565 Madre Gertrudes 92733172 da Mata / MS",43218579,clientes.csv
+275,Julia,Freitas,da-cruzisabella@example.com,PF,2020-05-02 12:18:00+00:00,02675413925,1970-09-01 00:00:00+00:00,"Condomínio de Pires, 98 Suzana 20099-665 Pires da Praia / RJ",56335095,clientes.csv
+348,João Gabriel,Freitas,pintothales@example.net,PF,2018-03-03 11:58:00+00:00,68132479050,1991-02-25 00:00:00+00:00,"Loteamento de da Luz, 89 Caiçaras 58869-612 Farias / AM",31770420,clientes.csv
+385,João Felipe,Freitas,pedro-lucassouza@example.com,PF,2018-08-06 12:05:00+00:00,13472985097,1944-11-04 00:00:00+00:00,"Passarela Nicole da Mota, 1 Vila Pinho 18178711 Costela da Mata / PI",04123732,clientes.csv
+435,Davi,Freitas,juliacastro@example.org,PF,2011-02-02 11:14:00+00:00,64927038122,1970-09-02 00:00:00+00:00,"Passarela de Almeida, 88 Conjunto Celso Machado 52242-507 Nascimento / RR",17882080,clientes.csv
+474,Otávio,Freitas,joao-pedro86@example.net,PF,2020-01-12 10:03:00+00:00,16490378566,1976-09-25 00:00:00+00:00,"Quadra Araújo, 301 Buraco Quente 28418-860 Lopes / RJ",62436426,clientes.csv
+477,Otávio,Freitas,xmoura@example.net,PF,2022-08-20 14:19:00+00:00,97820531479,1967-10-13 00:00:00+00:00,"Vereda Marcelo Souza, 1 Alto Das Antenas 12225-558 Melo Verde / ES",19130426,clientes.csv
+607,Heloísa,Freitas,cramos@example.net,PF,2015-12-04 11:48:00+00:00,02634895151,1983-04-15 00:00:00+00:00,Condomínio Sophia da Mata Antonio Ribeiro De Abreu 1ª Seção 29820-081 da Mota / PA,76013101,clientes.csv
+687,Gustavo Henrique,Freitas,santospietra@example.net,PF,2021-12-14 10:04:00+00:00,30492178631,1952-04-02 00:00:00+00:00,"Colônia de Pires, 733 Alto Caiçaras 31721120 Pereira de Farias / RN",88959636,clientes.csv
+807,Lorena,Freitas,da-costagabriela@example.com,PF,2022-07-28 16:18:00+00:00,37284160535,1980-01-30 00:00:00+00:00,"Rodovia Monteiro, 80 Vila Piratininga 08695890 Nunes / RR",60173281,clientes.csv
+869,Eduarda,Freitas,gcardoso@example.org,PF,2021-04-09 13:01:00+00:00,71264350880,1979-05-03 00:00:00+00:00,"Morro Novaes, 7 Estrela 33844133 Azevedo / MG",68219707,clientes.csv
+878,Guilherme,Freitas,murilomoreira@example.com,PF,2012-05-16 14:13:00+00:00,56103487900,2001-02-08 00:00:00+00:00,Lagoa Moreira Bandeirantes 52917-532 Dias do Oeste / AP,10183184,clientes.csv
+891,Gustavo Henrique,Freitas,oliveirahenrique@example.net,PF,2012-02-20 13:42:00+00:00,12609437803,1982-02-05 00:00:00+00:00,"Parque de da Paz, 8 Vila Dos Anjos 71773-667 das Neves do Galho / DF",45295653,clientes.csv
+923,Lucas,Freitas,isaac81@example.com,PF,2021-05-05 13:11:00+00:00,29461350805,2001-08-15 00:00:00+00:00,"Jardim de Ramos, 220 Alto Barroca 55584857 Barbosa / TO",62512714,clientes.csv
+997,Raquel,Freitas,yfreitas@example.com,PF,2020-11-20 13:29:00+00:00,48509172676,1979-06-08 00:00:00+00:00,"Trecho de Araújo, 816 Cruzeiro 74452-919 Silva da Praia / AP",00427644,clientes.csv
+2,Luigi,Martins,da-motaisabel@example.org,PF,2020-03-27 13:05:00+00:00,28706935168,1979-10-27 00:00:00+00:00,"Sítio Melo, 939 Túnel De Ibirité 71965-934 da Mota / TO",09471122,clientes.csv
+65,Daniela,Martins,maria-julia15@example.org,PF,2018-08-26 12:33:00+00:00,48657390256,1972-04-23 00:00:00+00:00,"Viaduto de da Costa, 839 Marçola 92964312 Pires / PI",20479151,clientes.csv
+145,Carolina,Martins,paulosantos@example.org,PF,2011-03-03 13:41:00+00:00,39541260799,1955-07-05 00:00:00+00:00,"Jardim Nathan Nogueira, 11 Aarão Reis 38082994 da Cruz / RJ",07948351,clientes.csv
+176,Alexia,Martins,isadorasilveira@example.net,PF,2019-04-20 14:06:00+00:00,81673249582,1968-07-31 00:00:00+00:00,Residencial Rocha Paquetá 32152982 das Neves de das Neves / PI,72098448,clientes.csv
+200,Amanda,Martins,andreda-rosa@example.org,PF,2015-05-17 10:24:00+00:00,62798401585,1955-02-28 00:00:00+00:00,"Estação Enzo Duarte, 66 Lagoinha 39361698 Jesus / AC",94558596,clientes.csv
+209,Benjamin,Martins,pintomaria-julia@example.net,PF,2021-02-07 12:38:00+00:00,71824396546,1955-04-13 00:00:00+00:00,"Estação de Pinto, 135 Vila Fumec 67616404 da Conceição / MG",53805660,clientes.csv
+216,Davi Lucca,Martins,barbosapedro@example.org,PF,2019-12-06 11:03:00+00:00,67942503143,1955-08-10 00:00:00+00:00,"Rua de Sales, 9 Álvaro Camargos 12577816 Vieira / SE",25721707,clientes.csv
+220,Otávio,Martins,ncardoso@example.net,PF,2017-08-17 11:51:00+00:00,01689273577,1991-11-25 00:00:00+00:00,"Campo Stella Alves, 94 Alto Das Antenas 89423334 Cardoso / ES",10725665,clientes.csv
+245,Marcos Vinicius,Martins,aragaoyasmin@example.com,PF,2018-06-15 11:38:00+00:00,69375420116,1994-02-19 00:00:00+00:00,"Campo Vinicius da Cruz, 6 Varzea Da Palma 60132623 Rodrigues / RR",36206809,clientes.csv
+272,Isadora,Martins,karagao@example.com,PF,2021-08-25 10:48:00+00:00,10764325906,1943-09-06 00:00:00+00:00,Rua de Novaes Maria Tereza 97518804 Rodrigues / AC,35780004,clientes.csv
+337,Lorena,Martins,elisadias@example.net,PF,2017-08-03 14:16:00+00:00,09432876500,1999-03-16 00:00:00+00:00,"Rua Kamilly Moura, 21 Vista Alegre 44980682 Lima / RR",13920715,clientes.csv
+355,Clara,Martins,davi92@example.org,PF,2022-10-22 14:50:00+00:00,45237061907,1993-12-01 00:00:00+00:00,"Residencial Novaes, 62 Vila União 94123-530 Silveira / AM",05790922,clientes.csv
+579,Catarina,Martins,pintobeatriz@example.net,PF,2018-10-03 16:00:00+00:00,31946250805,1981-10-03 00:00:00+00:00,"Conjunto de Rodrigues, 1 Vila Independencia 1ª Seção 37495-506 Ferreira de Minas / AM",08026207,clientes.csv
+711,Ian,Martins,pintostephany@example.com,PF,2022-12-08 14:47:00+00:00,27408635190,1951-01-25 00:00:00+00:00,"Pátio Luiz Henrique Lopes, 97 Marmiteiros 88332668 Silva da Prata / GO",01697859,clientes.csv
+723,Diego,Martins,mirellabarros@example.com,PF,2013-12-02 14:38:00+00:00,85923476029,1982-12-01 00:00:00+00:00,"Sítio de da Luz, 12 Casa Branca 78998124 Pereira / DF",93720793,clientes.csv
+858,Enzo Gabriel,Martins,rafaela90@example.net,PF,2018-11-28 11:24:00+00:00,31462758053,1956-10-19 00:00:00+00:00,"Viela Nunes, 38 Pousada Santo Antonio 79028676 Jesus de Rodrigues / AL",63811868,clientes.csv
+892,Daniela,Martins,gustavo-henrique28@example.org,PF,2015-08-05 12:19:00+00:00,18297360512,1991-03-20 00:00:00+00:00,"Travessa Lima, 30 Novo São Lucas 61722185 Ferreira / DF",03412726,clientes.csv
+910,Renan,Martins,vgoncalves@example.org,PF,2011-11-03 16:42:00+00:00,62874935000,1985-03-07 00:00:00+00:00,"Viela Rezende, 72 Acaba Mundo 81250-567 Cardoso da Praia / MS",28143660,clientes.csv
+950,Rafaela,Martins,ocosta@example.com,PF,2020-10-23 14:33:00+00:00,30185967221,1952-01-25 00:00:00+00:00,"Esplanada de Lima, 792 Universitário 17334-458 Fernandes Paulista / PB",00167046,clientes.csv
+961,Yago,Martins,ferreiradavi@example.com,PF,2020-05-13 11:41:00+00:00,06147283987,1994-08-02 00:00:00+00:00,"Estrada Rezende, 10 Parque São Pedro 88844755 Pereira Verde / GO",07616295,clientes.csv
+53,Maria Alice,Moreira,anthony00@example.net,PF,2011-05-24 15:30:00+00:00,43678290140,1995-07-12 00:00:00+00:00,"Estação Alves, 684 Vila Pilar 63522729 Dias do Sul / AL",90281645,clientes.csv
+58,Bruno,Moreira,rodrigofogaca@example.com,PF,2017-11-02 12:54:00+00:00,60359724892,2005-01-18 00:00:00+00:00,"Recanto de Souza, 56 Vila Jardim Leblon 30799-297 Martins das Pedras / RJ",86635643,clientes.csv
+94,Sarah,Moreira,bryansilva@example.org,PF,2011-09-09 15:00:00+00:00,74690125830,1987-08-22 00:00:00+00:00,"Residencial Vinicius Gonçalves, 5 Vila Maloca 54353333 Costa da Prata / GO",56080861,clientes.csv
+178,Maria Clara,Moreira,limagustavo@example.com,PF,2020-07-17 16:24:00+00:00,67825410335,2003-03-27 00:00:00+00:00,"Travessa Oliveira, 65 Bandeirantes 27146-308 das Neves de Lima / AC",49009385,clientes.csv
+214,Gustavo,Moreira,ana-clara05@example.net,PF,2017-04-04 14:29:00+00:00,95813074600,1968-01-25 00:00:00+00:00,"Viela Manuela Rodrigues, 66 Alto Dos Pinheiros 62945-313 Oliveira / AL",54571005,clientes.csv
+255,Julia,Moreira,silveiramelissa@example.net,PF,2022-10-10 10:25:00+00:00,39627015830,1946-10-07 00:00:00+00:00,"Estação Alexia Lopes, 5 Vila Da Amizade 51850-984 Rezende de Castro / PB",00262103,clientes.csv
+277,Luiz Miguel,Moreira,martinsdiego@example.net,PF,2013-06-09 12:38:00+00:00,08693512498,1987-12-09 00:00:00+00:00,"Passarela de Santos, 98 Vila Barragem Santa Lúcia 30304-486 Melo de Oliveira / MG",67473094,clientes.csv
+438,Yasmin,Moreira,davi67@example.net,PF,2017-06-10 14:28:00+00:00,06478529347,1981-06-22 00:00:00+00:00,"Condomínio Correia, 742 São Salvador 32786903 Souza / SC",08955021,clientes.csv
+492,Davi Luiz,Moreira,oliviamelo@example.net,PF,2016-06-17 11:48:00+00:00,74320851617,2002-12-14 00:00:00+00:00,"Trecho Maysa Sales, 50 Vila Sesc 37960-340 Rezende / AL",87354941,clientes.csv
+513,Rafaela,Moreira,ada-paz@example.com,PF,2021-07-01 11:43:00+00:00,59203684115,1968-08-31 00:00:00+00:00,"Ladeira Pietra Carvalho, 8 Ouro Minas 44226-183 Araújo / PI",75408722,clientes.csv
+566,Cauã,Moreira,ana-clara57@example.org,PF,2013-11-11 12:53:00+00:00,02513894642,1988-11-28 00:00:00+00:00,Viela Ana Cardoso Dona Clara 02078921 Vieira / AC,41520936,clientes.csv
+583,Esther,Moreira,ibarbosa@example.net,PF,2020-06-25 14:02:00+00:00,79340168240,1956-12-12 00:00:00+00:00,"Trecho Kamilly Vieira, 25 Conjunto Floramar 63627215 Aragão / RO",99572275,clientes.csv
+677,Julia,Moreira,rezendethomas@example.net,PF,2018-01-15 11:14:00+00:00,82531694005,1945-05-24 00:00:00+00:00,"Pátio de Sales, 12 Juliana 79832367 Azevedo / RS",46015684,clientes.csv
+813,Ana,Moreira,tlima@example.org,PF,2020-08-28 11:27:00+00:00,95230617802,1954-11-01 00:00:00+00:00,"Via Miguel Pereira, 56 Boa Vista 90441-069 Alves do Norte / RS",16347789,clientes.csv
+903,João Guilherme,Moreira,ypeixoto@example.com,PF,2020-08-16 11:05:00+00:00,72108645985,1951-07-14 00:00:00+00:00,"Trevo Novaes, 83 Vila Independencia 3ª Seção 63084022 da Conceição / PA",80883467,clientes.csv
+927,Catarina,Moreira,usales@example.com,PF,2011-08-15 14:48:00+00:00,35684197264,1957-05-26 00:00:00+00:00,"Vereda Nogueira, 258 Alta Tensão 1ª Seção 70468-406 Moura do Norte / AM",29576719,clientes.csv
+1,Vitor,Peixoto,ferreiradaniela@example.com,PF,2014-07-08 16:25:00+00:00,47591683039,1993-09-27 00:00:00+00:00,"Setor Mariane da Conceição, 21 São Luiz 78156-593 Pires de Silveira / GO",80160975,clientes.csv
+11,Esther,Peixoto,mnogueira@example.net,PF,2010-11-12 16:37:00+00:00,09274561849,1975-11-22 00:00:00+00:00,"Pátio Vitor Nogueira, 3 Vila Copacabana 34500762 Cardoso de da Costa / SE",60976701,clientes.csv
+15,Francisco,Peixoto,gabriela62@example.net,PF,2022-09-11 15:51:00+00:00,45173206934,1942-11-18 00:00:00+00:00,"Praia Juan Moura, 27 Copacabana 41892762 Pinto da Serra / ES",58257173,clientes.csv
+238,Leonardo,Peixoto,catarinaaraujo@example.net,PF,2019-03-08 16:08:00+00:00,23168045780,1963-01-29 00:00:00+00:00,"Recanto de Costa, 400 Ventosa 02897-918 Lopes do Galho / RR",54957836,clientes.csv
+293,Milena,Peixoto,elisada-cunha@example.com,PF,2018-10-14 12:48:00+00:00,03798614539,2007-02-12 00:00:00+00:00,"Morro da Costa, 35 Miramar 55627-627 da Mata do Norte / SP",74310977,clientes.csv
+309,Pedro Lucas,Peixoto,pnascimento@example.org,PF,2015-07-15 11:21:00+00:00,28104967304,1966-09-14 00:00:00+00:00,"Avenida da Rocha, 3 Betânia 96725-893 Pires / PB",00803602,clientes.csv
+314,Luana,Peixoto,luiz-miguel20@example.com,PF,2017-02-11 12:07:00+00:00,15839076457,2006-09-08 00:00:00+00:00,"Campo Amanda Silveira, 306 Santo Antônio 73540760 Nascimento / RN",34847413,clientes.csv
+390,Amanda,Peixoto,leticiacostela@example.com,PF,2018-08-17 15:11:00+00:00,13206984769,1992-10-27 00:00:00+00:00,"Recanto Melissa das Neves, 1 Leonina 26637-569 Souza / AL",69658168,clientes.csv
+637,Amanda,Peixoto,acunha@example.net,PF,2017-03-05 16:46:00+00:00,29801467576,1986-11-22 00:00:00+00:00,"Distrito Peixoto, 7 Senhor Dos Passos 56541895 Souza Paulista / SC",09777905,clientes.csv
+662,Cecília,Peixoto,da-cunhagabriela@example.net,PF,2022-12-15 12:50:00+00:00,53986412042,1963-02-19 00:00:00+00:00,"Estação Alves, 2 Estrela 93885-883 Ferreira / MA",58063933,clientes.csv
+748,Emilly,Peixoto,moreiraenzo@example.net,PF,2019-06-19 11:57:00+00:00,21076594867,1991-07-25 00:00:00+00:00,"Colônia Araújo, 967 Ápia 47383-578 Carvalho / ES",85405606,clientes.csv
+784,Luiz Gustavo,Peixoto,peixotostella@example.com,PF,2020-07-27 12:34:00+00:00,48203671535,1982-09-28 00:00:00+00:00,"Condomínio de Silveira, 31 Prado 21560258 Novaes das Flores / AM",45895886,clientes.csv
+797,Clarice,Peixoto,ylima@example.com,PF,2018-10-21 14:14:00+00:00,84250961702,1989-07-06 00:00:00+00:00,"Setor de Peixoto, 3 Camponesa 2ª Seção 37361701 Campos do Oeste / PR",32349572,clientes.csv
+799,Giovanna,Peixoto,moraesjuliana@example.com,PF,2021-05-24 11:29:00+00:00,46320781580,1964-10-04 00:00:00+00:00,"Aeroporto Gonçalves, 15 Silveira 97640668 Rodrigues de Silva / AL",34250783,clientes.csv
+934,André,Peixoto,ramosisabelly@example.org,PF,2017-08-25 16:02:00+00:00,90485712350,1957-12-13 00:00:00+00:00,Jardim Bruno da Mata Palmares 47723-078 Silva / RN,95211861,clientes.csv
+959,João Felipe,Peixoto,brendaoliveira@example.com,PF,2022-06-07 12:06:00+00:00,05328469151,1943-01-10 00:00:00+00:00,"Trecho Almeida, 13 Colégio Batista 24122732 da Paz / SC",87123267,clientes.csv
+969,Pietra,Peixoto,erickmoreira@example.net,PF,2020-10-18 10:41:00+00:00,39840271504,1954-08-09 00:00:00+00:00,"Vila de Lopes, 76 João Alfredo 45515876 Carvalho de Minas / RN",62717655,clientes.csv
+108,Maria Sophia,Pereira,limamarcelo@example.org,PF,2017-04-13 12:21:00+00:00,34217680562,1950-12-01 00:00:00+00:00,"Lago João Lucas Caldeira, 69 Campo Alegre 45988-418 Araújo / MT",97593166,clientes.csv
+130,Juan,Pereira,maitepeixoto@example.com,PF,2019-11-15 10:31:00+00:00,03491268796,1958-04-30 00:00:00+00:00,"Lago Ian Duarte, 370 Santa Amelia 04743882 Lima Grande / CE",64577629,clientes.csv
+164,Thiago,Pereira,ngoncalves@example.com,PF,2014-09-08 12:52:00+00:00,96357042161,1978-02-17 00:00:00+00:00,"Largo Camila Gomes, 181 Padre Eustáquio 42431193 Jesus / PA",18900231,clientes.csv
+175,Joaquim,Pereira,gabriellysilveira@example.net,PF,2015-12-17 14:44:00+00:00,27936485074,1956-08-11 00:00:00+00:00,Largo de Nascimento Santa Isabel 98609-522 da Cruz Verde / CE,19599389,clientes.csv
+247,Stephany,Pereira,brenoda-cruz@example.com,PF,2019-07-25 14:05:00+00:00,95748210649,1997-11-22 00:00:00+00:00,"Aeroporto Lopes, 97 Alto Barroca 93134-328 Ferreira / AM",69958930,clientes.csv
+302,Cauê,Pereira,ana-vitoria06@example.com,PF,2017-01-10 13:05:00+00:00,23706194813,1972-08-25 00:00:00+00:00,Fazenda de Viana Minas Brasil 54626-764 Lima / SC,02056823,clientes.csv
+399,Ian,Pereira,nicoleda-rosa@example.com,PF,2018-09-23 16:32:00+00:00,15832974050,1947-12-18 00:00:00+00:00,"Condomínio Ana Lívia Aragão, 679 Betânia 46284612 Lopes / CE",77481121,clientes.csv
+415,Thomas,Pereira,fariasbernardo@example.org,PF,2015-06-09 14:03:00+00:00,02819467369,1994-08-11 00:00:00+00:00,"Vereda de Campos, 31 Vila Sumaré 70152449 Vieira do Campo / SE",15155764,clientes.csv
+420,Maria Cecília,Pereira,eduarda82@example.org,PF,2013-01-24 10:10:00+00:00,43175289088,1999-07-19 00:00:00+00:00,"Esplanada de Fernandes, 754 Vila Aeroporto 55518601 Ribeiro da Prata / AL",69843363,clientes.csv
+459,Calebe,Pereira,isabelly36@example.org,PF,2019-11-05 10:33:00+00:00,37645820900,1955-02-17 00:00:00+00:00,Travessa Gabriel Fogaça São Cristóvão 29295-525 Freitas de Moura / MA,88159092,clientes.csv
+570,Vinicius,Pereira,gomesgabriel@example.org,PF,2021-12-14 10:13:00+00:00,30486719278,1991-04-06 00:00:00+00:00,"Campo Maria Cecília Cunha, 30 Vista Do Sol 20399598 da Mota de Minas / AM",21811673,clientes.csv
+690,Murilo,Pereira,enovaes@example.org,PF,2022-02-27 14:01:00+00:00,24896357000,1986-03-11 00:00:00+00:00,"Viaduto de Moreira, 77 Vila Nova Gameleira 3ª Seção 36353-876 Silva / AC",58926121,clientes.csv
+747,Sabrina,Pereira,iaraujo@example.org,PF,2022-11-18 14:04:00+00:00,58973421050,1968-06-12 00:00:00+00:00,"Colônia da Mota, 97 Vila Satélite 99485026 Pereira Alegre / BA",52359242,clientes.csv
+806,Larissa,Pereira,gfernandes@example.com,PF,2018-05-02 13:32:00+00:00,72108349669,1987-05-31 00:00:00+00:00,"Estação Mariana da Luz, 415 Conjunto Jatoba 02240602 Teixeira / AM",88852254,clientes.csv
+820,Clara,Pereira,isadoramartins@example.com,PF,2017-05-04 12:48:00+00:00,01396782478,1979-02-22 00:00:00+00:00,"Rua Mendes, 275 Inconfidência 75773-173 Moraes / MS",42454829,clientes.csv
+905,Benício,Pereira,diegomartins@example.org,PF,2013-03-04 12:38:00+00:00,71395068410,2005-09-03 00:00:00+00:00,"Campo Sabrina Fernandes, 51 Aparecida 7ª Seção 82997893 da Rocha do Campo / AL",29896369,clientes.csv
+947,Mariana,Pereira,mfogaca@example.org,PF,2022-09-02 15:11:00+00:00,94387051205,1980-11-19 00:00:00+00:00,"Viaduto de Costa, 30 Das Industrias I 66789-389 Nogueira Alegre / PB",62135759,clientes.csv
+111,Calebe,Rezende,jvieira@example.org,PF,2021-11-02 11:34:00+00:00,39127605434,1956-01-17 00:00:00+00:00,"Estrada Ana Sophia da Cruz, 739 Marçola 46229-871 Monteiro / RO",04736349,clientes.csv
+182,Vitor Gabriel,Rezende,fernandesbianca@example.com,PF,2020-11-04 12:06:00+00:00,46890372131,1959-03-21 00:00:00+00:00,"Trevo Ana Lívia Rocha, 65 Varzea Da Palma 54972834 Ramos / BA",12587908,clientes.csv
+187,Maysa,Rezende,yfogaca@example.org,PF,2022-03-08 15:48:00+00:00,72961053480,1964-05-16 00:00:00+00:00,"Viela Novaes, 96 Vila Pilar 42684-816 Monteiro / RS",87469775,clientes.csv
+221,Sophie,Rezende,lauraalmeida@example.org,PF,2016-08-16 13:42:00+00:00,31470628996,1990-05-28 00:00:00+00:00,"Colônia Oliveira, 2 Outro 54229-031 Azevedo de Goiás / CE",96517916,clientes.csv
+243,Danilo,Rezende,cgoncalves@example.com,PF,2017-04-01 14:23:00+00:00,04315968757,1996-07-19 00:00:00+00:00,Trevo Nascimento Jardinópolis 99876-792 Ribeiro / AL,95216172,clientes.csv
+404,Ian,Rezende,heloisabarros@example.net,PF,2022-06-05 15:57:00+00:00,10892653795,1971-05-04 00:00:00+00:00,"Estrada de Lima, 19 Rio Branco 39661184 Aragão / TO",20897575,clientes.csv
+482,Anthony,Rezende,jfernandes@example.net,PF,2019-08-23 11:22:00+00:00,74093561206,1951-11-29 00:00:00+00:00,"Trecho de Jesus, 5 Independência 70732-606 das Neves do Norte / DF",72954765,clientes.csv
+529,Francisco,Rezende,clarice83@example.com,PF,2020-03-23 15:22:00+00:00,43589260106,2002-02-16 00:00:00+00:00,"Rua de Campos, 94 Salgado Filho 52999-749 Araújo / TO",46837336,clientes.csv
+885,Sabrina,Rezende,juannogueira@example.org,PF,2018-03-01 15:45:00+00:00,26043897547,1951-12-02 00:00:00+00:00,"Viaduto das Neves, 379 Coração Eucarístico 96128-916 da Paz Alegre / DF",72048406,clientes.csv
+41,Diego,Ribeiro,yuri36@example.org,PF,2020-02-28 12:44:00+00:00,06127859476,1996-07-22 00:00:00+00:00,Área Alves Mineirão 21993173 Silveira / RN,18233667,clientes.csv
+144,Lavínia,Ribeiro,maria-ceciliaviana@example.org,PF,2022-04-06 14:46:00+00:00,07314695857,1968-07-31 00:00:00+00:00,"Distrito Julia Nogueira, 72 Conjunto Capitão Eduardo 05771549 Jesus / AL",84431718,clientes.csv
+159,Isaac,Ribeiro,xfarias@example.com,PF,2022-06-24 13:01:00+00:00,52410836771,1973-12-11 00:00:00+00:00,"Sítio Farias, 47 Tirol 40205-749 Melo da Serra / RO",94207716,clientes.csv
+160,Maria Clara,Ribeiro,azevedobianca@example.net,PF,2019-11-02 16:31:00+00:00,63417850975,1989-10-26 00:00:00+00:00,"Lagoa de Sales, 67 Solar Do Barreiro 11113-671 Aragão de Viana / CE",68525237,clientes.csv
+203,Otávio,Ribeiro,piresmaria-vitoria@example.com,PF,2016-08-03 16:13:00+00:00,61432895060,1980-12-21 00:00:00+00:00,"Esplanada Silveira, 4 Fernão Dias 54477890 Freitas da Mata / PA",90460313,clientes.csv
+222,Luna,Ribeiro,cavalcantijoaquim@example.com,PF,2014-05-11 10:03:00+00:00,64357210844,1973-04-16 00:00:00+00:00,"Esplanada de Costela, 42 Vila Mangueiras 62327599 Aragão / SP",06445888,clientes.csv
+268,Heloísa,Ribeiro,vitor-gabriel19@example.net,PF,2016-07-06 16:25:00+00:00,50286749300,1949-02-13 00:00:00+00:00,"Residencial Lucas Gabriel Almeida, 634 Vista Alegre 56132889 Campos das Pedras / PB",20281879,clientes.csv
+282,Alice,Ribeiro,da-pazluiz-gustavo@example.net,PF,2017-10-03 12:41:00+00:00,31645892042,1981-10-18 00:00:00+00:00,Lagoa de Oliveira Mirante 40346-315 Cunha / PB,08810467,clientes.csv
+284,Isabelly,Ribeiro,davi12@example.org,PF,2020-02-18 13:51:00+00:00,52364870992,1992-06-10 00:00:00+00:00,"Área de Souza, 32 Vila Jardim Leblon 33602-241 Vieira / GO",00023304,clientes.csv
+296,Caio,Ribeiro,paulo52@example.com,PF,2016-07-03 11:32:00+00:00,68213409515,2001-11-24 00:00:00+00:00,"Viaduto de Jesus, 23 Nossa Senhora Aparecida 16434898 da Mata do Sul / PR",17288266,clientes.csv
+329,Mariana,Ribeiro,maria-fernanda87@example.org,PF,2019-06-25 15:18:00+00:00,14968203551,1975-10-07 00:00:00+00:00,"Feira Joaquim Duarte, 126 Serrano 37659718 Cavalcanti do Oeste / PB",07027312,clientes.csv
+405,Fernando,Ribeiro,falves@example.org,PF,2021-11-17 15:03:00+00:00,85241309624,1972-07-11 00:00:00+00:00,"Quadra João Vitor Nogueira, 132 Manacas 24012073 Nunes do Amparo / MA",61506780,clientes.csv
+430,Mariane,Ribeiro,marinaporto@example.org,PF,2013-08-16 11:02:00+00:00,62584719355,1957-10-15 00:00:00+00:00,"Rodovia de Alves, 200 Minaslandia 51402-995 da Cruz de Minas / MG",44708672,clientes.csv
+466,Yago,Ribeiro,nogueiraana-luiza@example.net,PF,2022-10-26 14:13:00+00:00,30689524765,1975-11-18 00:00:00+00:00,"Trevo Moreira, 283 Vila Madre Gertrudes 4ª Seção 51556-674 Correia / PI",98105954,clientes.csv
+697,Joana,Ribeiro,juan52@example.net,PF,2013-01-24 12:46:00+00:00,65294378000,1946-02-12 00:00:00+00:00,"Vale Lima, 362 Fazendinha 56574753 Alves / MS",53155194,clientes.csv
+803,Daniel,Ribeiro,joao80@example.net,PF,2021-11-17 12:01:00+00:00,40869753193,2002-07-29 00:00:00+00:00,"Esplanada Viana, 5 Caiçaras 45457828 da Cruz / SC",47382055,clientes.csv
+861,Beatriz,Ribeiro,xjesus@example.org,PF,2018-07-15 11:31:00+00:00,25094618342,2003-10-17 00:00:00+00:00,"Trevo Ana Laura Rezende, 126 Caetano Furquim 81745943 Moreira / PE",06168064,clientes.csv
+115,Kamilly,da Cruz,peixotoana-carolina@example.com,PF,2013-01-16 15:15:00+00:00,60435789210,1952-07-31 00:00:00+00:00,"Loteamento de Pereira, 58 João Pinheiro 31429-332 Araújo / PB",48067920,clientes.csv
+123,Ana Laura,da Cruz,luccadas-neves@example.net,PF,2021-10-16 15:35:00+00:00,09732186577,2003-05-09 00:00:00+00:00,"Passarela Ferreira, 8 Guaratã 82155838 Silva / MA",22511466,clientes.csv
+344,Matheus,da Cruz,viniciusnogueira@example.org,PF,2022-05-25 13:35:00+00:00,53764829010,1949-06-10 00:00:00+00:00,"Lagoa Jesus, 867 Delta 68958-813 Pereira de Peixoto / PE",48430435,clientes.csv
+351,Calebe,da Cruz,isabelda-cruz@example.com,PF,2020-08-19 16:52:00+00:00,34098126796,1991-04-13 00:00:00+00:00,"Estrada de Ramos, 663 Juliana 96893-650 da Luz / SP",67309619,clientes.csv
+440,Bruna,da Cruz,maria-juliaalmeida@example.org,PF,2022-03-02 11:10:00+00:00,21307569803,1948-04-21 00:00:00+00:00,"Quadra de da Paz, 57 São Tomaz 90868897 Nunes / MA",49195976,clientes.csv
+488,Juliana,da Cruz,lmoura@example.com,PF,2022-07-16 10:16:00+00:00,21537690868,1966-04-16 00:00:00+00:00,"Via Viana, 79 Vila Bandeirantes 39510-213 Peixoto de da Cunha / PE",09373098,clientes.csv
+531,João Guilherme,da Cruz,maria-alice81@example.com,PF,2020-04-17 13:12:00+00:00,27036598140,1997-02-25 00:00:00+00:00,"Estrada Isabel Gonçalves, 87 Vila Maria 70492743 da Luz do Norte / AC",62782097,clientes.csv
+542,Sabrina,da Cruz,matheus57@example.com,PF,2022-06-02 11:54:00+00:00,24053876974,1992-10-23 00:00:00+00:00,"Vale João Pedro Caldeira, 64 Minas Brasil 73891-995 Alves / RJ",32727103,clientes.csv
+547,Gabrielly,da Cruz,mcardoso@example.net,PF,2013-04-04 15:11:00+00:00,67148902304,1955-08-22 00:00:00+00:00,"Núcleo de Costela, 58 João Alfredo 14810-102 Souza do Amparo / PI",69264380,clientes.csv
+652,Fernanda,da Cruz,vda-rocha@example.net,PF,2020-10-23 15:23:00+00:00,03641927803,1991-07-24 00:00:00+00:00,"Largo Cecília Castro, 14 Alto Caiçaras 47705-021 Rocha / AL",69878651,clientes.csv
+679,Sabrina,da Cruz,tramos@example.com,PF,2019-01-08 15:11:00+00:00,68192453006,1949-10-09 00:00:00+00:00,Praça Leandro Pereira Satelite 36646-753 Gomes / PA,80537881,clientes.csv
+725,Elisa,da Cruz,barbaraalmeida@example.com,PF,2020-01-11 14:13:00+00:00,84162350744,1976-03-12 00:00:00+00:00,"Vila Maria Luiza Rezende, 18 Vila Jardim Alvorada 38369-203 da Paz / PI",60556393,clientes.csv
+793,Rebeca,da Cruz,msouza@example.com,PF,2020-05-03 15:46:00+00:00,53819764291,2002-06-19 00:00:00+00:00,Aeroporto de da Cunha Nova Cachoeirinha 33721-367 da Luz Alegre / RS,41051300,clientes.csv
+78,Thomas,da Mata,udias@example.net,PF,2019-12-27 12:52:00+00:00,60345791800,1952-10-11 00:00:00+00:00,"Via Rafaela da Rosa, 31 Castelo 42124264 Martins da Prata / SC",77149544,clientes.csv
+136,Sarah,da Mata,maria-alice25@example.com,PF,2021-03-24 13:43:00+00:00,65029437134,1970-08-23 00:00:00+00:00,"Recanto João Miguel da Cruz, 40 Araguaia 02128-311 da Mota do Galho / AC",62165837,clientes.csv
+167,Sarah,da Mata,nsouza@example.org,PF,2021-08-21 14:10:00+00:00,09618735400,1942-07-26 00:00:00+00:00,"Condomínio de Ferreira, 60 Salgado Filho 72295750 da Paz / RJ",16431535,clientes.csv
+183,Júlia,da Mata,rda-paz@example.org,PF,2019-12-19 14:01:00+00:00,95086247365,1948-06-04 00:00:00+00:00,Travessa Murilo Farias Castanheira 58338626 Freitas / GO,07445060,clientes.csv
+240,Henrique,da Mata,joao-lucas39@example.net,PF,2021-03-16 14:29:00+00:00,02583416707,1977-06-29 00:00:00+00:00,"Viaduto Ana Vitória Costa, 34 Vila Piratininga 74307-604 Santos / RS",93532415,clientes.csv
+310,Bernardo,da Mata,milena53@example.org,PF,2020-11-04 13:05:00+00:00,57349261837,1952-02-08 00:00:00+00:00,Avenida Rafael Costa Nova Suíça 22991815 Cunha Verde / GO,05675228,clientes.csv
+326,Lorenzo,da Mata,nascimentoigor@example.org,PF,2018-01-27 14:50:00+00:00,56123097830,1964-05-01 00:00:00+00:00,"Núcleo Theo Pinto, 91 Senhor Dos Passos 98613141 Freitas do Oeste / PB",40974811,clientes.csv
+340,Alexia,da Mata,isabel63@example.com,PF,2022-02-15 12:44:00+00:00,50714283932,1993-11-29 00:00:00+00:00,Rua Amanda Novaes Vila São João Batista 88009706 da Rosa / SP,19736544,clientes.csv
+393,Alexia,da Mata,nunesluiz-felipe@example.net,PF,2022-10-27 16:27:00+00:00,56729438029,1971-06-16 00:00:00+00:00,"Fazenda de Araújo, 40 Nova Granada 80500197 Fogaça / CE",68814494,clientes.csv
+485,Vinicius,da Mata,melotheo@example.com,PF,2017-09-23 11:16:00+00:00,54170362934,1944-11-27 00:00:00+00:00,"Praça de Costa, 65 Vila Ipiranga 85905-432 Almeida / RO",86898227,clientes.csv
+525,Amanda,da Mata,oliveiraolivia@example.com,PF,2012-05-03 13:10:00+00:00,60789123487,2005-08-22 00:00:00+00:00,Esplanada de da Cruz Pilar 11944-945 Pereira / MA,45539156,clientes.csv
+546,Augusto,da Mata,kmoraes@example.org,PF,2019-12-14 16:56:00+00:00,40936158298,2006-05-17 00:00:00+00:00,"Setor Pires, 39 Minas Brasil 64587409 Pires do Amparo / AC",83642191,clientes.csv
+585,Luiz Fernando,da Mata,heloisa95@example.com,PF,2022-10-20 11:04:00+00:00,37190652868,1991-09-22 00:00:00+00:00,"Favela Manuela Pires, 80 Vila Minaslandia 95128146 Teixeira Paulista / AL",98547972,clientes.csv
+618,Davi Lucas,da Mata,erick64@example.org,PF,2018-12-14 11:23:00+00:00,72103649869,1958-10-11 00:00:00+00:00,"Trevo Gustavo da Conceição, 54 Jardim Guanabara 62295901 Monteiro do Galho / DF",88416256,clientes.csv
+742,Ana Sophia,da Mata,npinto@example.org,PF,2019-05-17 15:36:00+00:00,29354180698,1976-08-13 00:00:00+00:00,"Loteamento de da Rocha, 96 Santa Isabel 19282-292 Castro de Gomes / PI",63638761,clientes.csv
+760,Lucca,da Mata,freitasmurilo@example.org,PF,2013-04-27 10:08:00+00:00,83642910769,1983-09-21 00:00:00+00:00,"Feira Alves, 65 Vila Petropolis 62254661 da Mota de Minas / MS",56414647,clientes.csv
+812,Heitor,da Mata,joao-pedrocunha@example.net,PF,2018-10-24 12:26:00+00:00,01267593407,1978-06-23 00:00:00+00:00,"Parque Ramos, 60 Olaria 10760399 Gomes de Barbosa / SP",70976910,clientes.csv
+998,Alexandre,da Mata,ccunha@example.org,PF,2013-11-07 13:05:00+00:00,91384560289,1945-10-26 00:00:00+00:00,"Rodovia Alícia Silveira, 86 Pompéia 71107-614 Silva do Amparo / RS",16889847,clientes.csv
+47,Vinicius,da Mota,mendeseduarda@example.net,PF,2021-12-07 11:46:00+00:00,27059613803,1984-01-20 00:00:00+00:00,"Jardim Cavalcanti, 319 Santa Amelia 83518323 da Paz dos Dourados / MS",45833752,clientes.csv
+54,Luana,da Mota,mendesguilherme@example.com,PF,2017-09-08 12:55:00+00:00,47892501304,2003-06-02 00:00:00+00:00,"Sítio Maysa Nunes, 376 Ventosa 21912-741 Ferreira Paulista / SE",58810090,clientes.csv
+85,Pedro Henrique,da Mota,barrossabrina@example.org,PF,2010-10-04 13:19:00+00:00,25684791085,1968-12-28 00:00:00+00:00,"Fazenda de Almeida, 70 Conjunto Califórnia I 19254475 Rodrigues Alegre / SE",84785656,clientes.csv
+138,Davi Lucas,da Mota,portovitor-gabriel@example.com,PF,2018-04-06 10:08:00+00:00,73456021844,1964-11-08 00:00:00+00:00,"Condomínio Ribeiro, 83 Santa Rita 43035840 Moreira do Oeste / ES",50910135,clientes.csv
+163,Luiz Gustavo,da Mota,julialopes@example.org,PF,2020-07-26 14:45:00+00:00,09385674110,1955-09-06 00:00:00+00:00,"Praça de da Cruz, 98 Tirol 76308996 da Costa de Oliveira / RN",29259296,clientes.csv
+198,Vitor,da Mota,castroerick@example.com,PF,2016-09-09 11:33:00+00:00,34072815608,1968-11-16 00:00:00+00:00,"Conjunto Cardoso, 45 Vila Bandeirantes 41654598 Duarte / DF",62913346,clientes.csv
+389,Isabelly,da Mota,emillyalmeida@example.net,PF,2021-12-13 13:02:00+00:00,27538609474,1961-03-27 00:00:00+00:00,Distrito Barbosa Maria Tereza 98433-264 Azevedo do Galho / PE,09722268,clientes.csv
+394,Joana,da Mota,silvadanilo@example.com,PF,2016-12-21 13:31:00+00:00,87240561380,1969-07-09 00:00:00+00:00,"Aeroporto de Nogueira, 90 Vila Piratininga Venda Nova 74845178 Rocha de Fogaça / GO",40557484,clientes.csv
+464,João Felipe,da Mota,rdas-neves@example.com,PF,2021-04-20 10:09:00+00:00,15672908330,1991-12-02 00:00:00+00:00,"Conjunto de Costela, 452 Jardim Alvorada 25570466 Silveira de Pereira / SC",46903963,clientes.csv
+518,Maria Sophia,da Mota,gabrielly74@example.net,PF,2015-10-03 14:31:00+00:00,45602937838,1950-09-16 00:00:00+00:00,"Largo de Correia, 42 Palmares 35281954 Mendes do Norte / CE",70049512,clientes.csv
+684,Beatriz,da Mota,vgoncalves@example.com,PF,2020-03-14 11:55:00+00:00,69243507800,1987-07-12 00:00:00+00:00,"Parque Teixeira, 91 Lourdes 39343662 das Neves do Galho / SP",90910527,clientes.csv
+702,André,da Mota,juannogueira@example.com,PF,2017-05-25 15:10:00+00:00,87610495301,1960-01-19 00:00:00+00:00,Esplanada Mariane Fogaça Boa União 2ª Seção 51644-388 Viana / CE,09413343,clientes.csv
+755,Giovanna,da Mota,pereiraraquel@example.net,PF,2019-05-27 13:47:00+00:00,87245601976,1995-06-21 00:00:00+00:00,"Feira da Paz, 25 Dona Clara 51727-260 Cunha da Serra / DF",55887339,clientes.csv
+777,Pietro,da Mota,maysa47@example.org,PF,2022-01-07 13:03:00+00:00,93806752400,1948-03-06 00:00:00+00:00,"Lagoa de Nunes, 343 Madri 72186-807 Rocha / MT",28353018,clientes.csv
+816,Luna,da Mota,alexiaviana@example.net,PF,2017-04-18 15:01:00+00:00,37169048566,1956-08-14 00:00:00+00:00,"Viaduto de Ribeiro, 7 Ápia 14405-099 Ferreira / ES",38080346,clientes.csv
+848,Maysa,da Mota,maria-julia26@example.org,PF,2022-10-14 14:02:00+00:00,06831742904,1984-01-05 00:00:00+00:00,"Estrada de Cardoso, 89 Novo Tupi 28144003 Novaes / MG",65236138,clientes.csv
+876,Enzo Gabriel,da Mota,ucastro@example.net,PF,2019-04-17 11:01:00+00:00,05138672444,1984-05-11 00:00:00+00:00,"Praça Araújo, 3 Campo Alegre 29924502 Gonçalves do Galho / BA",87757995,clientes.csv
+913,Ana Clara,da Mota,cardosogabriela@example.net,PF,2021-10-08 14:19:00+00:00,06174259811,1961-11-13 00:00:00+00:00,Fazenda Ana Júlia da Luz Mariano De Abreu 32644-259 Castro / PE,94039952,clientes.csv
+83,Eduardo,da Rosa,alexia28@example.com,PF,2021-10-07 13:04:00+00:00,45283710904,1956-09-10 00:00:00+00:00,"Quadra de Carvalho, 78 Vila Vista Alegre 70252-733 Costela / SP",61531523,clientes.csv
+242,Pietra,da Rosa,joao-pedroda-luz@example.org,PF,2010-05-06 14:03:00+00:00,32705481923,2001-03-21 00:00:00+00:00,"Esplanada Fernandes, 59 São Marcos 32200-727 Costa / MT",63143287,clientes.csv
+362,Stella,da Rosa,jpires@example.net,PF,2019-11-09 10:52:00+00:00,08419376566,2001-03-09 00:00:00+00:00,"Campo da Paz, 142 Vila Aeroporto 27339-168 Melo / AC",53746671,clientes.csv
+424,Rodrigo,da Rosa,fribeiro@example.org,PF,2022-02-10 12:31:00+00:00,51864039701,1950-02-17 00:00:00+00:00,"Via Yago da Rocha, 460 Conjunto São Francisco De Assis 52195152 Gonçalves do Galho / RR",74607057,clientes.csv
+463,Lucas,da Rosa,da-cunhafernando@example.org,PF,2017-04-02 13:32:00+00:00,48951062767,1958-05-28 00:00:00+00:00,"Lagoa Maria Vitória Mendes, 579 São José 03752876 da Mata da Serra / AL",18035493,clientes.csv
+560,Leandro,da Rosa,joao-pedrooliveira@example.org,PF,2020-07-14 13:09:00+00:00,87421503960,1967-12-21 00:00:00+00:00,"Loteamento Matheus da Rocha, 3 Leticia 62507206 Monteiro / RS",59981945,clientes.csv
+628,Guilherme,da Rosa,vianalucas-gabriel@example.org,PF,2020-07-08 10:33:00+00:00,60738412562,1955-02-08 00:00:00+00:00,"Residencial Ferreira, 90 Vila São Dimas 05888019 Martins / AC",65356037,clientes.csv
+665,Amanda,da Rosa,stellacorreia@example.com,PF,2019-12-11 14:35:00+00:00,25739061407,1995-01-01 00:00:00+00:00,"Loteamento Lima, 1 Dom Bosco 24558786 Pereira de da Paz / SC",68868878,clientes.csv
+703,Luiz Otávio,da Rosa,viniciusrodrigues@example.com,PF,2015-03-04 13:12:00+00:00,83029461769,1972-01-07 00:00:00+00:00,"Trecho de Lopes, 22 Estrela 39419543 Ribeiro Grande / RS",20114460,clientes.csv
+746,Emanuella,da Rosa,cpeixoto@example.net,PF,2021-08-27 15:36:00+00:00,34867251909,1948-10-11 00:00:00+00:00,"Praia Santos, 57 Marieta 3ª Seção 73009-630 Oliveira do Galho / RJ",60869553,clientes.csv
+770,João Pedro,da Rosa,das-neveskamilly@example.net,PF,2022-04-04 12:34:00+00:00,26504739161,2006-06-06 00:00:00+00:00,"Favela Azevedo, 11 Conjunto Taquaril 40563793 Viana / SE",21981021,clientes.csv
+895,Joana,da Rosa,valentinamartins@example.net,PF,2022-08-15 11:35:00+00:00,27451689085,1963-07-21 00:00:00+00:00,"Residencial Guilherme da Luz, 9 Mangueiras 64912-680 Ramos / AP",11658609,clientes.csv
+907,Miguel,da Rosa,ggomes@example.org,PF,2022-08-01 12:44:00+00:00,31564928098,1962-07-02 00:00:00+00:00,"Viaduto de Novaes, 61 Vila Maloca 51271851 Farias / PR",77289010,clientes.csv
+31,Sophia,Caldeira,silveirarodrigo@example.org,PF,2016-09-25 14:39:00+00:00,19642738546,1977-03-05 00:00:00+00:00,"Condomínio de Cunha, 30 Vila Paquetá 05930604 Barros da Serra / MS",60759944,clientes.csv
+49,Juliana,Caldeira,rpeixoto@example.net,PF,2021-05-05 12:58:00+00:00,45738061993,1977-09-28 00:00:00+00:00,"Recanto de Nogueira, 4 Boa Vista 12270-586 Souza / ES",44667028,clientes.csv
+88,Maysa,Caldeira,rafael21@example.net,PF,2020-10-07 14:15:00+00:00,70261493507,1999-10-14 00:00:00+00:00,"Ladeira Bianca Gomes, 7 Ipiranga 71245492 Pires de Almeida / RN",26042921,clientes.csv
+132,Leonardo,Caldeira,eduarda83@example.net,PF,2022-08-18 11:53:00+00:00,31604728922,1945-10-12 00:00:00+00:00,"Distrito de Silva, 709 Granja De Freitas 49834-233 Farias de Farias / SP",53952163,clientes.csv
+207,Francisco,Caldeira,gabriellyfreitas@example.com,PF,2022-06-24 16:07:00+00:00,94651728391,1954-05-18 00:00:00+00:00,"Distrito Rebeca Fogaça, 78 Savassi 67766103 Almeida de Goiás / RJ",26236980,clientes.csv
+249,Marcela,Caldeira,mariane80@example.com,PF,2019-01-10 14:25:00+00:00,14068729387,1956-07-10 00:00:00+00:00,"Sítio Vitor Hugo Castro, 7 Vista Do Sol 32863094 Cunha / MA",20163136,clientes.csv
+608,Isabelly,Caldeira,voliveira@example.net,PF,2014-09-20 11:49:00+00:00,34709218579,1978-03-26 00:00:00+00:00,"Feira de Alves, 51 Marieta 1ª Seção 26624-408 Barros do Galho / SE",53011234,clientes.csv
+701,Milena,Caldeira,diogo43@example.net,PF,2013-02-24 10:46:00+00:00,96504172811,1966-08-24 00:00:00+00:00,"Feira Dias, 3 São Paulo 25699-190 Lima / MA",19025885,clientes.csv
+817,Kamilly,Caldeira,pmonteiro@example.com,PF,2021-11-25 15:41:00+00:00,50421783680,1947-05-25 00:00:00+00:00,"Favela Porto, 58 Vila Satélite 55942548 Monteiro / TO",14508865,clientes.csv
+823,Levi,Caldeira,yagoramos@example.com,PF,2022-01-18 12:45:00+00:00,09254867101,1968-12-17 00:00:00+00:00,"Praia Maria Cecília Cardoso, 883 Vila Havaí 80650052 Carvalho / RR",54165313,clientes.csv
+863,Emanuel,Caldeira,pedro54@example.net,PF,2015-11-26 12:41:00+00:00,17658402958,1977-10-19 00:00:00+00:00,"Rua Maria Clara Barbosa, 30 Petropolis 87686393 da Paz de Ramos / BA",30690903,clientes.csv
+881,Luiz Gustavo,Caldeira,hviana@example.org,PF,2019-12-23 15:28:00+00:00,85976213030,1957-03-07 00:00:00+00:00,"Aeroporto Oliveira, 888 Dom Cabral 50785807 Rodrigues / TO",58956583,clientes.csv
+926,Luiz Miguel,Caldeira,lopeshelena@example.net,PF,2018-05-03 15:18:00+00:00,27481653909,1950-07-22 00:00:00+00:00,"Ladeira de Silveira, 85 Vila Jardim Montanhes 92682195 Pinto da Prata / AL",42798399,clientes.csv
+976,Vicente,Caldeira,da-mataluiza@example.net,PF,2015-09-16 15:49:00+00:00,76138205995,1963-06-05 00:00:00+00:00,"Vereda Almeida, 1 Vila Santo Antônio Barroquinha 47821-847 Rocha / CE",25244388,clientes.csv
+287,Letícia,Carvalho,lunasales@example.org,PF,2020-07-20 13:04:00+00:00,93852601703,1944-04-03 00:00:00+00:00,"Vereda Silva, 55 Andiroba 83971874 Fernandes Verde / RN",07567278,clientes.csv
+324,Diego,Carvalho,rochamaria-clara@example.org,PF,2022-01-11 15:19:00+00:00,41789523079,1989-02-11 00:00:00+00:00,"Campo de Barbosa, 5 Itatiaia 37893-563 Silva Grande / AP",64342245,clientes.csv
+376,Henrique,Carvalho,valentina99@example.com,PF,2012-04-07 15:08:00+00:00,84352710997,2001-11-22 00:00:00+00:00,Trevo Peixoto Coqueiros 30372098 Moura do Norte / PI,84075350,clientes.csv
+423,Heloísa,Carvalho,enzogoncalves@example.net,PF,2017-11-26 16:12:00+00:00,51274863937,1992-10-10 00:00:00+00:00,"Distrito Jesus, 3 Santa Maria 49567-381 da Rosa / RN",99953812,clientes.csv
+448,Lucas Gabriel,Carvalho,maria-sophia95@example.org,PF,2019-12-18 13:11:00+00:00,71302896512,1996-03-27 00:00:00+00:00,"Avenida Nicolas Farias, 138 Tupi A 73590-026 Rezende / SC",19905255,clientes.csv
+503,Emanuel,Carvalho,liviaviana@example.com,PF,2020-11-25 13:30:00+00:00,23415978079,1969-01-27 00:00:00+00:00,Conjunto Ramos São Sebastião 39944-896 Sales da Prata / PE,11832547,clientes.csv
+617,Melissa,Carvalho,almeidacatarina@example.com,PF,2016-02-17 11:37:00+00:00,32754860983,1973-04-03 00:00:00+00:00,"Recanto Caldeira, 2 Boa Viagem 86510311 Gomes Paulista / CE",26853361,clientes.csv
+646,Caroline,Carvalho,thalesrodrigues@example.net,PF,2018-08-15 15:30:00+00:00,28617594373,1962-04-21 00:00:00+00:00,"Pátio Thomas Novaes, 21 Vila Aeroporto Jaraguá 86235684 Rezende / AC",64172961,clientes.csv
+724,Bryan,Carvalho,rporto@example.com,PF,2019-08-07 13:31:00+00:00,84739512637,1984-06-12 00:00:00+00:00,"Área Elisa Mendes, 60 Jaqueline 78185518 Almeida do Sul / RJ",76440267,clientes.csv
+831,Catarina,Carvalho,dcarvalho@example.org,PF,2016-01-22 11:28:00+00:00,40179652885,1974-04-25 00:00:00+00:00,"Colônia de Castro, 30 Belvedere 62950-196 Rodrigues / PB",63295939,clientes.csv
+872,Breno,Carvalho,bfernandes@example.org,PF,2021-01-16 10:38:00+00:00,12089765321,1967-05-26 00:00:00+00:00,Rua Marina Gomes Esperança 60145-320 Vieira / ES,94339803,clientes.csv
+64,Agatha,Ferreira,waraujo@example.com,PF,2016-04-18 15:57:00+00:00,30971458260,1958-05-29 00:00:00+00:00,"Trevo Freitas, 66 Vila Petropolis 19175-991 Cunha / PA",07428521,clientes.csv
+248,Clarice,Ferreira,enrico46@example.org,PF,2019-06-13 11:34:00+00:00,61289573409,1958-01-31 00:00:00+00:00,"Largo Thales Farias, 64 Conjunto Jardim Filadélfia 16733591 Moreira / CE",93633706,clientes.csv
+447,Emanuel,Ferreira,laisnascimento@example.com,PF,2022-03-08 15:28:00+00:00,20716839431,1972-09-27 00:00:00+00:00,"Vale de Duarte, 682 Lourdes 03846-664 Rezende do Galho / RO",97675667,clientes.csv
+599,André,Ferreira,ana-sophiada-costa@example.org,PF,2020-01-11 14:52:00+00:00,08729465338,2004-04-13 00:00:00+00:00,"Fazenda Gustavo Ferreira, 6 Alto Caiçaras 40375687 Nascimento de Monteiro / GO",97685445,clientes.csv
+644,Luigi,Ferreira,dda-conceicao@example.com,PF,2022-11-06 12:02:00+00:00,96783514048,1992-03-08 00:00:00+00:00,"Rodovia de Freitas, 44 Europa 23099-905 Carvalho Alegre / TO",12155532,clientes.csv
+699,Pedro Miguel,Ferreira,ksilva@example.org,PF,2011-03-22 14:49:00+00:00,94172085601,1989-10-13 00:00:00+00:00,"Estrada Dias, 170 Alta Tensão 1ª Seção 63660-116 Ramos Alegre / CE",89280864,clientes.csv
+791,Gustavo,Ferreira,ida-costa@example.net,PF,2015-10-21 13:49:00+00:00,46075128344,1945-11-18 00:00:00+00:00,"Praça Aragão, 47 Novo Das Industrias 92998996 Mendes / ES",68092313,clientes.csv
+828,Sophia,Ferreira,caldeirabryan@example.org,PF,2021-12-25 12:52:00+00:00,85612407335,1981-12-03 00:00:00+00:00,"Travessa de Ferreira, 6 Aarão Reis 77221-591 da Paz da Praia / RO",40467614,clientes.csv
+984,Gustavo Henrique,Ferreira,sophiearaujo@example.net,PF,2016-12-15 12:04:00+00:00,13260497803,1946-11-01 00:00:00+00:00,"Vale Lorena Teixeira, 80 Cidade Jardim Taquaril 43753518 Cardoso do Galho / RR",81193115,clientes.csv
+996,Vicente,Ferreira,maria-vitorianunes@example.org,PF,2017-02-20 14:29:00+00:00,23509761812,1997-04-19 00:00:00+00:00,Trecho Sales Granja Werneck 29929103 Silveira do Galho / SE,86453320,clientes.csv
+179,Thiago,Monteiro,silvasophia@example.net,PF,2019-01-15 11:29:00+00:00,02967485101,1952-02-28 00:00:00+00:00,"Trecho de Farias, 906 Manacas 66718-074 Moraes / AP",58661890,clientes.csv
+338,Erick,Monteiro,carlos-eduardo61@example.com,PF,2016-03-07 14:26:00+00:00,64908521360,1967-01-03 00:00:00+00:00,"Viela de da Rosa, 86 Santa Amelia 78590-222 Vieira / RR",59633454,clientes.csv
+357,Evelyn,Monteiro,nicolearaujo@example.com,PF,2021-07-12 15:17:00+00:00,64839570256,1951-10-29 00:00:00+00:00,"Rua Correia, 7 Marilandia 57967380 Porto do Oeste / MA",87506304,clientes.csv
+386,Nina,Monteiro,meloana-sophia@example.net,PF,2018-11-03 12:58:00+00:00,73914608269,1987-10-04 00:00:00+00:00,Quadra Gomes Vila Piratininga Venda Nova 39354-670 Silva / SC,60999280,clientes.csv
+409,Juliana,Monteiro,ryanrezende@example.net,PF,2015-11-08 14:10:00+00:00,03591682489,1999-03-03 00:00:00+00:00,"Largo de Farias, 8 Santa Sofia 78450-908 Fogaça / RR",55913053,clientes.csv
+562,Mirella,Monteiro,isabelsouza@example.net,PF,2021-07-16 16:50:00+00:00,34297186004,1959-03-18 00:00:00+00:00,"Distrito de Cavalcanti, 14 Horto Florestal 55285195 Moraes / ES",90139977,clientes.csv
+565,Enzo,Monteiro,uduarte@example.net,PF,2016-06-28 12:31:00+00:00,50784923132,1948-09-28 00:00:00+00:00,"Passarela de Monteiro, 25 Vila Antena 50344904 Almeida / TO",12160847,clientes.csv
+630,Thiago,Monteiro,yago29@example.com,PF,2014-07-02 12:56:00+00:00,14329567016,1945-07-25 00:00:00+00:00,"Passarela de Almeida, 279 Etelvina Carneiro 80838683 Costela das Flores / DF",87901288,clientes.csv
+660,Fernando,Monteiro,natalia51@example.net,PF,2022-10-28 14:34:00+00:00,29813764546,1965-10-27 00:00:00+00:00,"Conjunto Moraes, 6 Vila Petropolis 93440257 Costela / SC",78398688,clientes.csv
+734,Luna,Monteiro,stella79@example.org,PF,2020-08-17 15:00:00+00:00,78615209359,2001-10-22 00:00:00+00:00,"Área Clara Castro, 91 Serra 90010378 Duarte Grande / MG",89964963,clientes.csv
+865,Danilo,Monteiro,leticia65@example.org,PF,2019-05-06 10:03:00+00:00,81346970548,1981-07-27 00:00:00+00:00,"Área Bruna Pinto, 9 Tres Marias 69314-474 Costela / PI",95694426,clientes.csv
+962,Marina,Monteiro,joao-lucasoliveira@example.org,PF,2022-07-19 15:11:00+00:00,71243506970,1984-01-16 00:00:00+00:00,Feira da Conceição Vila Do Pombal 25982975 Ramos / BA,01613203,clientes.csv
+23,Sabrina,Nogueira,lara92@example.net,PF,2012-12-06 10:38:00+00:00,10536287490,1987-04-12 00:00:00+00:00,"Recanto de Viana, 51 Cinquentenário 35460-305 Mendes / PB",45240598,clientes.csv
+156,Matheus,Nogueira,leticiacostela@example.org,PF,2018-09-03 15:21:00+00:00,20564931870,1969-08-08 00:00:00+00:00,"Rodovia de Nogueira, 79 Solimoes 99124-289 Fernandes Grande / RS",46469073,clientes.csv
+470,Heloísa,Nogueira,juanteixeira@example.com,PF,2016-10-03 14:01:00+00:00,29041573879,1955-02-24 00:00:00+00:00,"Largo Enrico Moreira, 82 Nossa Senhora Do Rosário 07570669 da Mata / RS",27276817,clientes.csv
+508,Catarina,Nogueira,brendaalmeida@example.net,PF,2019-05-18 14:07:00+00:00,26903184740,1962-02-17 00:00:00+00:00,"Setor de Rezende, 1 Maria Tereza 91022434 Gonçalves / SC",37113152,clientes.csv
+509,Matheus,Nogueira,camposmaria-clara@example.org,PF,2012-01-20 11:56:00+00:00,50768942101,1962-11-15 00:00:00+00:00,"Campo Nunes, 35 Calafate 93091-401 Moura Grande / RS",29657764,clientes.csv
+533,Alana,Nogueira,mcastro@example.com,PF,2021-08-09 12:39:00+00:00,42351897005,1977-08-22 00:00:00+00:00,"Trevo Benjamin Dias, 33 Vila Independencia 1ª Seção 46747249 Barbosa Alegre / RN",21601596,clientes.csv
+634,Paulo,Nogueira,pedro-lucas85@example.com,PF,2021-07-02 13:31:00+00:00,75834901204,2002-07-16 00:00:00+00:00,"Vila Cardoso, 77 Leticia 51050-423 Mendes da Praia / BA",80483580,clientes.csv
+668,Maria Julia,Nogueira,gramos@example.net,PF,2015-03-03 12:16:00+00:00,30518746208,1957-02-10 00:00:00+00:00,"Lagoa Carvalho, 4 Jardim Felicidade 92014053 Ramos Verde / PB",29165027,clientes.csv
+757,Julia,Nogueira,luigi30@example.com,PF,2016-12-10 15:46:00+00:00,47169035839,1986-08-06 00:00:00+00:00,"Vereda de Correia, 1 Marieta 3ª Seção 91998-530 Monteiro / RR",79522419,clientes.csv
+774,Valentina,Nogueira,eduardo99@example.net,PF,2018-07-11 14:52:00+00:00,72643591070,1978-12-18 00:00:00+00:00,"Passarela de da Rosa, 17 Cardoso 56527391 Rezende do Galho / PI",59960080,clientes.csv
+839,Clarice,Nogueira,pintocaio@example.org,PF,2017-01-02 12:37:00+00:00,18290546351,1970-05-13 00:00:00+00:00,"Colônia de da Mata, 7 Xangri-Lá 52109327 Campos das Flores / MG",34927035,clientes.csv
+889,Bianca,Nogueira,moraesnicolas@example.org,PF,2022-11-20 14:49:00+00:00,16950287402,2002-01-03 00:00:00+00:00,"Viaduto Lorena da Rocha, 31 Vila Calafate 57952-050 Peixoto de Campos / MA",69613287,clientes.csv
+995,Vitor Hugo,Nogueira,castrovitoria@example.org,PF,2021-02-06 13:22:00+00:00,41370296878,1987-01-11 00:00:00+00:00,"Vila Maria Cecília da Luz, 90 Santa Isabel 65394776 da Conceição / SP",05860602,clientes.csv
+69,Ana Júlia,Oliveira,isis11@example.net,PF,2019-10-26 14:52:00+00:00,21064357890,1985-08-29 00:00:00+00:00,"Viela Gonçalves, 524 São Gabriel 85020155 da Paz de Farias / MS",48276010,clientes.csv
+96,Bryan,Oliveira,rezendejulia@example.org,PF,2022-08-15 13:30:00+00:00,16325078977,1979-02-19 00:00:00+00:00,"Passarela Oliveira, 453 Conjunto Jardim Filadélfia 18924578 Pinto / SP",99252052,clientes.csv
+125,Cauê,Oliveira,thiago40@example.org,PF,2019-04-08 12:41:00+00:00,53807269410,1985-09-05 00:00:00+00:00,"Chácara de Gomes, 660 Ernesto Nascimento 99378-173 Lopes Alegre / RR",61566532,clientes.csv
+154,Ana Júlia,Oliveira,kevin24@example.org,PF,2013-10-14 11:46:00+00:00,05918743260,1950-05-30 00:00:00+00:00,"Lagoa de Araújo, 41 Venda Nova 32097449 Silva / RN",51218272,clientes.csv
+180,João Gabriel,Oliveira,cmonteiro@example.org,PF,2022-07-21 12:36:00+00:00,92513874609,1995-03-16 00:00:00+00:00,"Núcleo da Luz, 80 Vila Sumaré 45305-398 da Rocha / SE",42069597,clientes.csv
+181,João Gabriel,Oliveira,joao-pedro84@example.com,PF,2021-06-08 15:03:00+00:00,95647832083,1968-01-02 00:00:00+00:00,Favela de Rodrigues Vila Do Pombal 83837-731 da Costa / SC,52099862,clientes.csv
+196,Vitória,Oliveira,moraescaio@example.org,PF,2014-06-05 12:16:00+00:00,19637824022,1978-07-11 00:00:00+00:00,"Viela Joana Duarte, 96 Tupi B 41685-145 Pinto / RO",10703141,clientes.csv
+199,Murilo,Oliveira,caldeirayuri@example.com,PF,2019-01-10 12:24:00+00:00,06198457320,1943-08-12 00:00:00+00:00,"Sítio de da Conceição, 21 Suzana 63330113 Pires / MS",59066697,clientes.csv
+256,Agatha,Oliveira,monteirosofia@example.net,PF,2020-04-28 16:46:00+00:00,89613072586,1982-01-26 00:00:00+00:00,"Recanto Bernardo Rezende, 11 São Damião 25575-266 Caldeira / SP",50987872,clientes.csv
+271,Larissa,Oliveira,da-luzmarcos-vinicius@example.com,PF,2020-12-02 12:41:00+00:00,76409213840,2000-02-04 00:00:00+00:00,"Praia de Mendes, 99 São Paulo 59552-991 Novaes / AC",93866463,clientes.csv
+273,Vitor Gabriel,Oliveira,osilveira@example.net,PF,2020-04-27 11:42:00+00:00,40317259814,1969-07-08 00:00:00+00:00,Avenida Caldeira Vila Oeste 31522-748 Alves do Campo / ES,67970617,clientes.csv
+301,Stephany,Oliveira,maria-sophianunes@example.org,PF,2015-10-20 13:23:00+00:00,32957168030,1945-01-22 00:00:00+00:00,"Ladeira Barbosa, 905 Delta 83154-332 Oliveira / MS",44209089,clientes.csv
+315,Lívia,Oliveira,ramospietra@example.net,PF,2022-12-19 14:37:00+00:00,52780634910,1980-06-30 00:00:00+00:00,"Estrada de Carvalho, 10 Jardinópolis 16471842 Caldeira do Campo / AC",39563033,clientes.csv
+519,Bryan,Oliveira,kda-luz@example.org,PF,2021-09-14 11:54:00+00:00,07321869431,1952-06-11 00:00:00+00:00,"Aeroporto Jesus, 59 Vila Madre Gertrudes 2ª Seção 55659-448 Martins das Flores / AL",10142341,clientes.csv
+581,Enrico,Oliveira,castroheitor@example.net,PF,2017-07-06 11:09:00+00:00,27890641567,1967-07-20 00:00:00+00:00,"Alameda Renan da Cruz, 76 Vila Nova Cachoeirinha 3ª Seção 83487207 da Costa da Serra / SP",15723507,clientes.csv
+688,Alexandre,Oliveira,vicenteda-conceicao@example.net,PF,2017-12-05 11:03:00+00:00,56094138260,1987-05-22 00:00:00+00:00,"Morro Otávio Costela, 18 Vila Suzana Primeira Seção 79865617 Nunes Verde / RS",32672164,clientes.csv
+715,Bruno,Oliveira,calebe23@example.net,PF,2018-12-20 16:17:00+00:00,91268573400,1973-09-07 00:00:00+00:00,"Parque de Duarte, 58 Vila Esplanada 21284-209 Dias / AP",39393555,clientes.csv
+451,Stella,Silveira,esther63@example.org,PF,2011-08-25 11:33:00+00:00,58326097195,2000-01-03 00:00:00+00:00,"Viela Sophia Peixoto, 95 Andiroba 01362-364 Rocha / MT",44492634,clientes.csv
+472,Matheus,Silveira,da-cunhaluiz-miguel@example.org,PF,2022-08-07 12:08:00+00:00,60857342126,1981-03-12 00:00:00+00:00,"Rua Maria Julia da Costa, 3 Penha 14678-858 Pinto do Amparo / BA",96254453,clientes.csv
+511,Murilo,Silveira,da-costabarbara@example.org,PF,2018-11-07 11:57:00+00:00,31740682904,1964-12-27 00:00:00+00:00,"Vale Vinicius da Cunha, 6 Vila Santo Antônio Barroquinha 48223-320 Gonçalves / ES",71158691,clientes.csv
+526,Rafaela,Silveira,joao-miguel21@example.net,PF,2018-09-16 15:21:00+00:00,17893625040,1982-03-03 00:00:00+00:00,"Avenida Yuri Santos, 56 Boa União 1ª Seção 28672289 da Cunha / SC",71513521,clientes.csv
+539,Benjamin,Silveira,lda-mata@example.com,PF,2011-04-21 10:58:00+00:00,98341627078,1960-06-05 00:00:00+00:00,"Chácara Campos, 85 Boa União 1ª Seção 87856223 Rocha do Campo / BA",02025883,clientes.csv
+549,Mirella,Silveira,joanasouza@example.com,PF,2019-06-22 15:37:00+00:00,29016784594,1990-08-01 00:00:00+00:00,"Praia Gomes, 99 Buritis 00506278 Fogaça do Oeste / MS",25765264,clientes.csv
+666,Lucca,Silveira,barbara78@example.com,PF,2015-07-27 15:03:00+00:00,19584203797,1947-11-08 00:00:00+00:00,"Feira Silva, 1 Monsenhor Messias 47727-688 Barbosa / RR",23978780,clientes.csv
+751,Maria Sophia,Silveira,mda-luz@example.com,PF,2012-01-13 12:29:00+00:00,18964720520,1989-05-25 00:00:00+00:00,Núcleo Nina Castro Universo 61010121 Ribeiro / RS,62560172,clientes.csv
+782,Erick,Silveira,rebeca66@example.com,PF,2019-01-10 11:19:00+00:00,69183752455,1952-05-23 00:00:00+00:00,"Praia Pedro Lucas Porto, 92 Maria Goretti 68997814 Caldeira / MT",52820470,clientes.csv
+925,Noah,Silveira,ana-beatriz52@example.com,PF,2014-07-10 14:52:00+00:00,27841093560,2001-09-29 00:00:00+00:00,"Pátio de Melo, 929 Padre Eustáquio 71368151 Moura / AM",90467127,clientes.csv
+949,Samuel,Silveira,catarinaporto@example.com,PF,2016-07-07 10:30:00+00:00,47382019640,1986-10-20 00:00:00+00:00,"Esplanada Moraes, 202 Vila Nova Gameleira 3ª Seção 90602-498 Monteiro da Mata / TO",34143462,clientes.csv
+954,Augusto,Silveira,ana-clara17@example.net,PF,2012-04-15 10:23:00+00:00,45976208347,1983-01-25 00:00:00+00:00,"Recanto Souza, 43 São Luiz 36309550 Aragão / ES",86541029,clientes.csv
+956,Mariane,Silveira,vieiralevi@example.net,PF,2017-07-11 15:45:00+00:00,64752801949,1988-03-12 00:00:00+00:00,"Quadra de Araújo, 10 São Francisco Das Chagas 39063132 Barbosa de Minas / RS",32056771,clientes.csv
+975,Levi,Silveira,aalves@example.com,PF,2021-03-18 14:58:00+00:00,56082417380,1974-10-04 00:00:00+00:00,Ladeira de Viana Vila Santa Monica 2ª Seção 59516234 Costela / MG,17928914,clientes.csv
+22,Olivia,Teixeira,hbarros@example.com,PF,2020-11-14 11:11:00+00:00,41587920379,1946-09-19 00:00:00+00:00,"Fazenda Vinicius Rocha, 39 Cinquentenário 88559026 da Luz / PE",23793323,clientes.csv
+98,Letícia,Teixeira,alana90@example.net,PF,2018-02-19 11:29:00+00:00,50618792449,1955-09-18 00:00:00+00:00,"Chácara de das Neves, 55 Alto Caiçaras 74632702 da Cunha / RJ",15033744,clientes.csv
+202,Luigi,Teixeira,goncalveskevin@example.com,PF,2016-04-22 11:19:00+00:00,67520413853,1963-01-01 00:00:00+00:00,"Largo da Costa, 811 Madri 34204001 Ferreira Alegre / PA",29819675,clientes.csv
+260,Alana,Teixeira,cavalcantimarcos-vinicius@example.com,PF,2013-10-22 14:33:00+00:00,43215076853,1992-07-09 00:00:00+00:00,"Aeroporto Lopes, 1 Vila Jardim Leblon 32361498 Oliveira / SP",83270255,clientes.csv
+278,Alexia,Teixeira,lunapereira@example.org,PF,2020-04-17 15:47:00+00:00,67039182521,1978-10-18 00:00:00+00:00,"Residencial Gonçalves, 273 Das Industrias I 53878542 Jesus / PI",46177965,clientes.csv
+305,Raul,Teixeira,catarinacunha@example.com,PF,2021-07-13 13:43:00+00:00,13689724031,1944-04-10 00:00:00+00:00,"Vale Martins, 83 Jardim Dos Comerciarios 86343-612 Nogueira / MT",00264638,clientes.csv
+308,Enrico,Teixeira,juan30@example.net,PF,2018-06-26 14:23:00+00:00,41592083633,1959-07-12 00:00:00+00:00,"Quadra Anthony Viana, 65 Vista Do Sol 06902497 Lima / PI",13700963,clientes.csv
+349,Catarina,Teixeira,da-costaalana@example.com,PF,2019-01-07 15:47:00+00:00,37549208638,1966-12-16 00:00:00+00:00,"Viaduto de Fogaça, 5 Andiroba 60168-433 Correia de Minas / MS",80534607,clientes.csv
+401,Murilo,Teixeira,eloah85@example.org,PF,2020-12-18 11:53:00+00:00,32960851498,1965-02-22 00:00:00+00:00,"Estação de Martins, 42 Dom Joaquim 32620783 Vieira / MG",38783875,clientes.csv
+444,Bernardo,Teixeira,da-pazcamila@example.org,PF,2022-11-20 16:56:00+00:00,03682795456,1954-10-12 00:00:00+00:00,"Área Cunha, 26 Marmiteiros 63250034 Nunes Verde / AM",40294301,clientes.csv
+460,Matheus,Teixeira,freitasagatha@example.org,PF,2014-03-04 10:43:00+00:00,20167984322,1991-08-03 00:00:00+00:00,"Passarela Laura Lima, 662 Colégio Batista 92477-191 Nunes / RO",21837993,clientes.csv
+561,Felipe,Teixeira,oliveirafernanda@example.net,PF,2019-01-20 12:19:00+00:00,72864903113,1977-05-30 00:00:00+00:00,"Sítio da Luz, 56 Vila Independencia 1ª Seção 51453-241 Caldeira da Mata / MG",83855198,clientes.csv
+603,Francisco,Teixeira,fogacahenrique@example.net,PF,2018-04-20 10:44:00+00:00,98370241603,1966-04-29 00:00:00+00:00,"Fazenda Rafael Ramos, 79 Guarani 21276-120 Nascimento / DF",80604493,clientes.csv
+613,Isabelly,Teixeira,thalesviana@example.com,PF,2017-10-24 13:13:00+00:00,84675139264,1952-03-21 00:00:00+00:00,"Largo da Luz, 740 Conjunto Jardim Filadélfia 63173687 Azevedo dos Dourados / SC",69346548,clientes.csv
+632,Isadora,Teixeira,mcunha@example.org,PF,2017-07-25 16:41:00+00:00,95178620402,1986-02-26 00:00:00+00:00,"Alameda Moura, 33 Bonsucesso 32984-617 Farias / CE",51467373,clientes.csv
+761,Murilo,Teixeira,stephanyda-costa@example.net,PF,2016-06-07 15:04:00+00:00,87412590332,1992-01-15 00:00:00+00:00,"Viela Felipe Rodrigues, 85 Nazare 16000115 Silva / PB",06896584,clientes.csv
+764,Camila,Teixeira,ana46@example.org,PF,2022-09-08 11:06:00+00:00,30486792510,1961-10-30 00:00:00+00:00,"Fazenda de Dias, 1 Marajó 72368-137 da Conceição / CE",92971218,clientes.csv
+951,Matheus,Teixeira,helenaalmeida@example.org,PF,2018-11-19 11:53:00+00:00,06518472901,1955-07-21 00:00:00+00:00,"Trecho Viana, 7 Corumbiara 51229-101 da Costa / MG",20530830,clientes.csv
+12,Brenda,da Costa,azevedojulia@example.net,PF,2016-01-13 12:28:00+00:00,51983704601,1984-02-11 00:00:00+00:00,"Viela Gonçalves, 56 Silveira 83067537 Cardoso do Norte / AL",40899331,clientes.csv
+24,Carlos Eduardo,da Costa,augusto70@example.org,PF,2018-06-10 11:18:00+00:00,09352841689,1951-07-21 00:00:00+00:00,"Distrito Theo Lima, 75 Mineirão 64887091 Nogueira da Serra / AC",98215323,clientes.csv
+34,Gustavo,da Costa,aaraujo@example.com,PF,2022-08-02 15:03:00+00:00,53274180653,1970-01-20 00:00:00+00:00,Praça Luigi Ribeiro Mineirão 63769144 Viana do Sul / RN,34095618,clientes.csv
+46,Vicente,da Costa,hferreira@example.net,PF,2011-06-04 11:10:00+00:00,43685920189,2005-12-22 00:00:00+00:00,Largo Rodrigues Bela Vitoria 65601-692 Araújo / AM,30446154,clientes.csv
+80,Ana Laura,da Costa,ffernandes@example.com,PF,2015-04-23 15:08:00+00:00,83024695729,1963-03-07 00:00:00+00:00,"Distrito Campos, 13 Alto Vera Cruz 71980-279 Ferreira / AP",52750511,clientes.csv
+121,Igor,da Costa,souzaana-vitoria@example.org,PF,2021-02-08 11:22:00+00:00,52146839015,1990-11-03 00:00:00+00:00,"Avenida Ian Fernandes, 58 Bandeirantes 90717-478 Rocha de Minas / RS",36757275,clientes.csv
+257,Emanuel,da Costa,zcorreia@example.com,PF,2021-05-20 14:11:00+00:00,30586429115,1945-05-14 00:00:00+00:00,"Trevo Ana Julia Castro, 3 Alto Barroca 95616-181 da Cunha do Galho / TO",26342184,clientes.csv
+458,Catarina,da Costa,cardosodavi-lucca@example.net,PF,2017-07-02 14:47:00+00:00,59370148205,2001-03-08 00:00:00+00:00,"Residencial Matheus Melo, 546 Braúnas 87347690 Pires de Peixoto / SE",57749312,clientes.csv
+572,Fernando,da Costa,eloah44@example.com,PF,2021-09-21 16:34:00+00:00,85971240676,1961-12-22 00:00:00+00:00,"Travessa Elisa Lopes, 37 Vila Nova Gameleira 1ª Seção 80920585 da Paz / MT",57985897,clientes.csv
+578,Pedro Miguel,da Costa,matheus28@example.com,PF,2021-02-03 14:52:00+00:00,36791084510,1957-12-12 00:00:00+00:00,Praia Peixoto Lagoa 75181268 Costa / RR,38041732,clientes.csv
+673,Davi Lucca,da Costa,rnovaes@example.org,PF,2016-09-09 14:30:00+00:00,58096173286,1946-07-20 00:00:00+00:00,"Rua Pires, 88 Betânia 01728829 Correia do Galho / DF",87335481,clientes.csv
+682,João Lucas,da Costa,da-rosacarlos-eduardo@example.org,PF,2020-10-14 16:53:00+00:00,42975630883,1950-06-17 00:00:00+00:00,"Aeroporto Lorena Souza, 5 Santa Isabel 27905-727 Viana Paulista / PR",12373200,clientes.csv
+713,Felipe,da Costa,clariceda-cruz@example.com,PF,2019-10-10 10:50:00+00:00,79438560238,1953-02-03 00:00:00+00:00,"Fazenda de Caldeira, 46 Outro 76868-632 Vieira de Minas / SP",98383701,clientes.csv
+739,Bárbara,da Costa,vianaheloisa@example.org,PF,2014-02-26 12:20:00+00:00,06518943793,1959-09-04 00:00:00+00:00,Lago Nathan da Mota São Damião 56497734 Teixeira / CE,11452459,clientes.csv
+768,Anthony,da Costa,wcarvalho@example.net,PF,2019-04-22 14:34:00+00:00,30569284783,1981-09-30 00:00:00+00:00,"Sítio da Mata, 75 Vila Boa Vista 66793306 da Rosa / ES",49032305,clientes.csv
+826,Breno,da Costa,luna46@example.net,PF,2017-07-16 10:31:00+00:00,49836705210,1943-03-23 00:00:00+00:00,"Avenida de Pires, 62 Vila De Sá 86955148 Silveira da Serra / BA",84921499,clientes.csv
+841,Ana Beatriz,da Costa,otavioalves@example.com,PF,2020-04-16 16:11:00+00:00,56270943116,2006-03-30 00:00:00+00:00,"Passarela Vieira, 71 Caiçaras 67045387 Campos / AC",14362606,clientes.csv
+904,Diogo,da Costa,beniciosilva@example.net,PF,2020-12-16 14:36:00+00:00,48621735008,1986-01-19 00:00:00+00:00,"Trecho de Monteiro, 46 Garças 77378059 Azevedo de Cardoso / AC",09304471,clientes.csv
+967,Guilherme,da Costa,barrosmelissa@example.net,PF,2016-02-21 14:33:00+00:00,02753194661,1973-05-31 00:00:00+00:00,"Conjunto Calebe Dias, 30 Vila Boa Vista 29952-706 Alves da Serra / MS",33421319,clientes.csv
+25,Augusto,da Cunha,melissacardoso@example.com,PF,2022-09-04 10:40:00+00:00,17246089322,1944-02-29 00:00:00+00:00,"Morro Gonçalves, 47 Santa Sofia 26547-604 Vieira do Amparo / AL",07616570,clientes.csv
+44,João Pedro,da Cunha,ybarros@example.com,PF,2020-09-07 14:32:00+00:00,83514790639,2003-06-23 00:00:00+00:00,"Área Luigi Rodrigues, 458 Aarão Reis 02379318 Gomes Alegre / PR",25857675,clientes.csv
+91,João Miguel,da Cunha,hda-paz@example.com,PF,2020-02-17 10:45:00+00:00,91274063850,2003-03-03 00:00:00+00:00,"Aeroporto Isabella Oliveira, 61 Jaqueline 14925-009 Alves das Pedras / ES",97402978,clientes.csv
+104,Heloísa,da Cunha,barbosayasmin@example.net,PF,2018-01-04 12:09:00+00:00,92176453891,1943-08-01 00:00:00+00:00,"Travessa Sarah Aragão, 19 Marilandia 51955-163 Fernandes Grande / DF",92815998,clientes.csv
+161,Yuri,da Cunha,moreiraian@example.com,PF,2015-08-17 15:19:00+00:00,25068791377,2004-10-08 00:00:00+00:00,"Favela de Novaes, 18 Inconfidência 91458-864 Cardoso dos Dourados / RR",47030105,clientes.csv
+304,Diogo,da Cunha,nfogaca@example.net,PF,2019-07-04 11:12:00+00:00,91607342561,1970-12-12 00:00:00+00:00,"Lago de Aragão, 95 Vila São Dimas 49739-793 Cardoso de Cardoso / GO",75319572,clientes.csv
+333,Kaique,da Cunha,isaac30@example.com,PF,2019-12-03 13:34:00+00:00,97542301888,1996-09-17 00:00:00+00:00,"Quadra de Nunes, 726 Antonio Ribeiro De Abreu 1ª Seção 40430-944 Mendes do Oeste / ES",49961162,clientes.csv
+365,Nicole,da Cunha,meloana@example.com,PF,2020-03-11 13:52:00+00:00,42018759620,1955-01-07 00:00:00+00:00,"Largo de da Cruz, 327 Heliopolis 49762-696 Carvalho / AP",06435720,clientes.csv
+367,Vitor Hugo,da Cunha,carvalholuana@example.org,PF,2015-08-21 11:07:00+00:00,83407159684,2003-09-13 00:00:00+00:00,"Condomínio Cavalcanti, 18 Vila São Gabriel Jacui 74955699 da Conceição Verde / PE",20597412,clientes.csv
+411,Vitor Hugo,da Cunha,luizafogaca@example.net,PF,2022-03-10 10:33:00+00:00,14920386796,1980-09-21 00:00:00+00:00,"Estação Cauã Dias, 563 Bairro Das Indústrias Ii 55294234 Ramos Alegre / RO",64285091,clientes.csv
+569,Pedro Miguel,da Cunha,francisconunes@example.net,PF,2016-11-25 12:47:00+00:00,41568732007,2000-12-21 00:00:00+00:00,"Avenida da Rosa, 43 São Vicente 01035037 da Costa de Nogueira / MS",49502391,clientes.csv
+736,Marcela,da Cunha,rteixeira@example.com,PF,2021-11-06 15:31:00+00:00,68579324092,1990-04-24 00:00:00+00:00,"Loteamento de Carvalho, 15 Jardim Felicidade 63256949 Pires / PI",81600217,clientes.csv
+801,Heloísa,da Cunha,peixotosophie@example.net,PF,2019-09-27 15:29:00+00:00,09741258658,1947-02-24 00:00:00+00:00,Chácara de Porto Aparecida 7ª Seção 52508317 Farias das Pedras / AM,63541173,clientes.csv
+854,Davi Luiz,da Cunha,carolinarocha@example.net,PF,2017-04-13 12:22:00+00:00,39054186224,1984-12-29 00:00:00+00:00,"Praça Marcelo Cardoso, 801 Vila Havaí 59749622 Gonçalves de Moraes / TO",09608657,clientes.csv
+979,Elisa,da Cunha,bianca80@example.org,PF,2018-03-09 16:27:00+00:00,05269738465,1964-05-21 00:00:00+00:00,"Largo Cauê Costela, 57 Santa Terezinha 32928-221 Alves / ES",13852001,clientes.csv
+127,Maria Cecília,da Rocha,goncalvesthiago@example.net,PF,2014-04-15 10:06:00+00:00,17308564207,1956-03-29 00:00:00+00:00,"Estrada de Moraes, 50 Vila Madre Gertrudes 4ª Seção 05905-261 Vieira Grande / RO",78505017,clientes.csv
+131,Ana Vitória,da Rocha,sarah66@example.com,PF,2022-03-07 10:12:00+00:00,57980231414,2003-10-07 00:00:00+00:00,Setor de Gomes Vila Da Ária 96571-576 Novaes / PI,05097896,clientes.csv
+133,Sabrina,da Rocha,vitor-hugoda-cruz@example.com,PF,2022-12-22 10:05:00+00:00,41865270911,1966-01-27 00:00:00+00:00,"Lagoa Catarina Nascimento, 93 Marmiteiros 56518297 Souza da Praia / SE",82212140,clientes.csv
+166,Vinicius,da Rocha,oliveirajoao-vitor@example.net,PF,2014-11-21 15:42:00+00:00,23748960131,1962-07-08 00:00:00+00:00,"Feira da Paz, 72 Jaraguá 20559043 Cunha de Barbosa / RR",83576382,clientes.csv
+223,Davi,da Rocha,nina15@example.org,PF,2022-12-17 16:43:00+00:00,86145092785,1944-10-16 00:00:00+00:00,Rodovia de Novaes Nova Cachoeirinha 53720138 Fogaça / RJ,32671446,clientes.csv
+299,Luiza,da Rocha,beatrizfarias@example.com,PF,2022-05-02 12:39:00+00:00,09376125886,1964-09-01 00:00:00+00:00,"Parque Pedro Henrique da Costa, 9 Vila São Rafael 06481-189 da Cruz / MT",99906712,clientes.csv
+318,Renan,da Rocha,isabellabarbosa@example.org,PF,2017-03-06 12:50:00+00:00,89541637000,1952-11-06 00:00:00+00:00,"Praça de Almeida, 16 Vila São Gabriel 35718982 Rocha do Amparo / MT",65297551,clientes.csv
+321,Enzo Gabriel,da Rocha,novaesbenicio@example.org,PF,2020-04-24 10:58:00+00:00,43072198560,1984-09-10 00:00:00+00:00,"Setor de das Neves, 91 Vila Sesc 49975573 Mendes das Flores / SP",26757418,clientes.csv
+342,Levi,da Rocha,cardosomariana@example.com,PF,2018-05-18 15:37:00+00:00,81943572097,1955-07-26 00:00:00+00:00,"Aeroporto Ramos, 66 Caiçaras 13805-115 Fernandes da Serra / AP",09963625,clientes.csv
+402,Maria Eduarda,da Rocha,isaacfarias@example.org,PF,2021-07-15 12:44:00+00:00,57982043674,1948-06-10 00:00:00+00:00,"Trevo de Ribeiro, 45 Ouro Preto 65293730 Viana / DF",93842428,clientes.csv
+449,Valentina,da Rocha,bernardo59@example.net,PF,2017-11-10 12:04:00+00:00,54391678209,1996-05-28 00:00:00+00:00,"Fazenda Thiago Viana, 98 Marieta 3ª Seção 24022-676 Fogaça da Prata / PI",36323611,clientes.csv
+479,Fernando,da Rocha,ana69@example.com,PF,2022-09-27 11:03:00+00:00,48725913050,1944-01-03 00:00:00+00:00,Avenida Silveira Santa Cecilia 42240-995 Fernandes da Prata / CE,21886579,clientes.csv
+555,Maria Julia,da Rocha,joao-lucas62@example.com,PF,2012-08-24 12:57:00+00:00,70318426544,1955-06-14 00:00:00+00:00,"Alameda de Silva, 5 Tirol 97876009 Duarte / TO",58836369,clientes.csv
+557,Caio,da Rocha,da-motakaique@example.org,PF,2017-12-09 12:29:00+00:00,90458726176,1970-02-21 00:00:00+00:00,"Distrito Davi Lucas Peixoto, 50 Buritis 22871-810 Martins da Mata / AM",08567273,clientes.csv
+622,Sofia,da Rocha,pietra86@example.org,PF,2018-01-24 14:45:00+00:00,71204389640,2000-07-15 00:00:00+00:00,"Aeroporto Emilly Monteiro, 2 Saudade 02759639 Pereira Paulista / AL",55775046,clientes.csv
+695,Stephany,da Rocha,heitor45@example.org,PF,2021-04-18 15:39:00+00:00,91728630568,2005-05-20 00:00:00+00:00,"Condomínio Cardoso, 86 Camponesa 2ª Seção 58777212 Cardoso / AM",58492135,clientes.csv
+700,Maitê,da Rocha,znogueira@example.com,PF,2017-12-06 16:13:00+00:00,37621895012,2003-05-19 00:00:00+00:00,"Trecho de Cunha, 69 Jaqueline 18973252 Silva Paulista / RO",13306021,clientes.csv
+727,Helena,da Rocha,da-cruzemanuelly@example.com,PF,2020-08-10 12:55:00+00:00,59637104216,1969-06-07 00:00:00+00:00,"Largo de Viana, 5 Maria Goretti 10929-994 Freitas / TO",95852485,clientes.csv
+808,Esther,da Rocha,jlima@example.com,PF,2013-08-08 14:43:00+00:00,47583610290,1946-06-09 00:00:00+00:00,Chácara da Mota Vila Mangueiras 58786767 Moreira da Mata / DF,15651001,clientes.csv
+835,Ana Vitória,da Rocha,wpinto@example.net,PF,2019-12-09 11:43:00+00:00,52139687086,2004-10-03 00:00:00+00:00,Pátio de Teixeira São Salvador 81363-722 Costa / AM,48804710,clientes.csv
+840,Rebeca,da Rocha,yagoda-paz@example.org,PF,2013-02-05 11:08:00+00:00,35627198419,1983-11-02 00:00:00+00:00,"Praça Cunha, 6 Novo São Lucas 97233-609 Costa / RR",84203810,clientes.csv
+850,Yago,da Rocha,rezendemaria-alice@example.net,PF,2013-07-22 14:42:00+00:00,12376589428,1991-08-29 00:00:00+00:00,"Favela Rodrigues, 62 Providencia 94259-772 Nogueira / CE",47657827,clientes.csv
+937,Antônio,da Rocha,levi75@example.net,PF,2022-06-16 11:01:00+00:00,68743901557,1952-07-15 00:00:00+00:00,"Viela da Cunha, 862 Canadá 07585-026 Souza / RS",77420111,clientes.csv
+960,Yasmin,da Rocha,peixotolevi@example.net,PF,2014-07-05 13:14:00+00:00,43510627890,1978-09-07 00:00:00+00:00,Distrito de Fernandes Conjunto Novo Dom Bosco 58539-369 Fogaça / MA,90446968,clientes.csv
+980,Agatha,da Rocha,kevinsilveira@example.net,PF,2022-07-27 11:26:00+00:00,36917250406,1981-11-29 00:00:00+00:00,"Vila de Novaes, 31 São José 33867284 Porto da Praia / MG",06282416,clientes.csv
+59,Kevin,Fernandes,esthermoura@example.com,PF,2017-03-10 12:19:00+00:00,95271863077,1978-10-26 00:00:00+00:00,"Favela Maria Vitória da Mata, 459 Vila Nova Cachoeirinha 1ª Seção 87346483 Oliveira Alegre / SC",03392871,clientes.csv
+76,Gustavo Henrique,Fernandes,manuelacunha@example.org,PF,2015-11-06 15:36:00+00:00,79286103450,1997-08-24 00:00:00+00:00,"Colônia de Santos, 52 Lajedo 19356146 Azevedo Alegre / ES",06842404,clientes.csv
+122,Cauê,Fernandes,joanacunha@example.net,PF,2016-10-02 11:23:00+00:00,41250937841,1961-03-19 00:00:00+00:00,Praça de Moraes Jardim Vitoria 00036-106 da Rocha de Correia / GO,27901042,clientes.csv
+124,Daniela,Fernandes,enzo-gabrielmoura@example.com,PF,2021-03-27 14:20:00+00:00,20648793150,1958-05-13 00:00:00+00:00,Alameda Dias Vila Trinta E Um De Março 11447-016 Ferreira / GO,28155450,clientes.csv
+147,Antônio,Fernandes,danielazevedo@example.com,PF,2014-08-14 14:32:00+00:00,04693527874,1953-06-25 00:00:00+00:00,"Largo Ana Sophia Teixeira, 29 Vila Paraíso 79124-838 Oliveira Verde / MT",57012244,clientes.csv
+189,Gustavo,Fernandes,gabrielapeixoto@example.org,PF,2021-09-16 11:47:00+00:00,08267459111,2004-08-03 00:00:00+00:00,"Alameda de Souza, 517 São Jorge 3ª Seção 05667856 Freitas da Prata / MA",94005165,clientes.csv
+197,Heloísa,Fernandes,qbarros@example.org,PF,2020-09-26 12:01:00+00:00,96342187096,1979-01-18 00:00:00+00:00,"Rodovia da Mata, 417 Conjunto Providencia 29046-603 Sales / CE",77061439,clientes.csv
+206,Elisa,Fernandes,alveskaique@example.org,PF,2018-01-05 16:28:00+00:00,96013542805,1995-12-24 00:00:00+00:00,"Viaduto de Pires, 51 Belmonte 31151-666 Mendes / SE",05824490,clientes.csv
+416,João Felipe,Fernandes,rezendeclarice@example.org,PF,2022-12-18 13:37:00+00:00,19764235891,1969-05-18 00:00:00+00:00,"Parque Júlia Gomes, 352 Minaslandia 02943662 Melo / CE",83554241,clientes.csv
+419,Amanda,Fernandes,aragaonicolas@example.net,PF,2013-05-01 15:18:00+00:00,74256981020,1997-01-06 00:00:00+00:00,"Vereda Fogaça, 13 Vila Da Luz 75689427 Silva / AM",82890534,clientes.csv
+432,Gabrielly,Fernandes,isadoracastro@example.com,PF,2011-04-27 12:38:00+00:00,65084913260,1979-08-14 00:00:00+00:00,"Trecho de Jesus, 38 Floresta 36618215 Barbosa de Melo / AM",69614039,clientes.csv
+434,Daniel,Fernandes,carvalhogustavo-henrique@example.com,PF,2021-08-02 15:38:00+00:00,92856304729,1981-05-26 00:00:00+00:00,"Largo Oliveira, 500 Barão Homem De Melo 3ª Seção 02940978 Gonçalves / SP",01623853,clientes.csv
+517,Pedro Lucas,Fernandes,sarahrocha@example.net,PF,2020-12-11 15:57:00+00:00,12830497678,1999-11-16 00:00:00+00:00,"Conjunto de Ribeiro, 83 Ventosa 23608423 Fernandes / ES",12242958,clientes.csv
+559,Clara,Fernandes,augustonascimento@example.org,PF,2011-02-05 14:40:00+00:00,48762390104,1965-01-07 00:00:00+00:00,"Setor Davi Lucas Barbosa, 82 Santa Rita De Cássia 03726-574 Melo / CE",91130743,clientes.csv
+577,Brenda,Fernandes,juliateixeira@example.com,PF,2016-03-15 16:07:00+00:00,03946187501,1989-12-29 00:00:00+00:00,"Estação Freitas, 981 Trevo 83536-825 Barros de Cunha / RS",67308317,clientes.csv
+620,Juan,Fernandes,dsilveira@example.net,PF,2010-06-21 16:42:00+00:00,61352709821,1988-02-16 00:00:00+00:00,"Passarela Fogaça, 2 São Lucas 49846755 Pires / DF",19210293,clientes.csv
+789,Maitê,Fernandes,bsales@example.net,PF,2021-09-04 14:30:00+00:00,86197430584,1996-07-20 00:00:00+00:00,Esplanada de Sales Apolonia 85934554 Aragão de Nascimento / AM,00215118,clientes.csv
+9,Ana Lívia,Rodrigues,ana-carolinacardoso@example.com,PF,2022-12-08 11:21:00+00:00,42618095324,2003-10-04 00:00:00+00:00,"Estrada de Costa, 56 Dona Clara 39213765 Cavalcanti / RN",29668757,clientes.csv
+72,Daniel,Rodrigues,marcelacarvalho@example.net,PF,2019-04-07 15:08:00+00:00,86410352905,1991-02-17 00:00:00+00:00,"Estrada Gonçalves, 97 Vila Maria 10156-663 Rodrigues das Flores / PI",64726669,clientes.csv
+285,Clara,Rodrigues,paragao@example.net,PF,2017-08-06 13:36:00+00:00,15394607893,2005-10-20 00:00:00+00:00,Via Ian Pereira Vila Petropolis 33784870 Souza de Nogueira / PI,63949164,clientes.csv
+317,Benício,Rodrigues,ana-julia87@example.com,PF,2020-08-17 14:35:00+00:00,68327945092,1999-09-30 00:00:00+00:00,"Condomínio Araújo, 62 São Jorge 1ª Seção 67770-816 Teixeira / MS",56004247,clientes.csv
+332,Alexia,Rodrigues,alexandrenovaes@example.org,PF,2020-09-10 11:54:00+00:00,95871204341,1964-01-22 00:00:00+00:00,Jardim Campos Vila Vista Alegre 72946-280 Freitas / RR,60379109,clientes.csv
+454,Lorena,Rodrigues,maria-alicecostela@example.net,PF,2022-09-12 13:27:00+00:00,54782631928,1949-05-19 00:00:00+00:00,"Vereda Melo, 6 Lindéia 47435530 Cunha da Prata / PR",17495865,clientes.csv
+471,Ana Sophia,Rodrigues,lara41@example.com,PF,2022-10-20 16:02:00+00:00,82640593170,1979-02-27 00:00:00+00:00,"Vereda da Mata, 299 Outro 28267-434 Porto / MA",10973112,clientes.csv
+494,Raquel,Rodrigues,ppires@example.net,PF,2019-09-05 11:39:00+00:00,60924518324,1949-01-23 00:00:00+00:00,"Via Lima, 4 Nova Pampulha 87659083 da Mata dos Dourados / PR",34903374,clientes.csv
+527,Yasmin,Rodrigues,tbarros@example.net,PF,2015-08-10 12:14:00+00:00,29640731552,1966-02-15 00:00:00+00:00,"Residencial Pedro Henrique da Luz, 71 Vila Nossa Senhora Do Rosário Ápia 64249265 Monteiro / SE",48563639,clientes.csv
+681,Rafael,Rodrigues,pedro11@example.com,PF,2018-07-23 13:19:00+00:00,39145026734,1943-11-30 00:00:00+00:00,"Passarela de Martins, 8 Universo 59745073 Farias do Amparo / SP",43914408,clientes.csv
+740,Ana Júlia,Rodrigues,peixotomirella@example.com,PF,2019-11-12 12:14:00+00:00,67182594382,1957-09-26 00:00:00+00:00,"Viela da Luz, 80 Monte São José 87192675 da Rosa / PB",42264376,clientes.csv
+955,Daniel,Rodrigues,cardosovalentina@example.net,PF,2020-03-28 14:02:00+00:00,74291503652,1966-06-23 00:00:00+00:00,"Conjunto de Costa, 90 Nova Floresta 93852559 da Rocha / PB",99955777,clientes.csv
+963,Pietra,Rodrigues,enzo-gabrielgoncalves@example.com,PF,2022-06-13 15:07:00+00:00,91680534289,1966-02-20 00:00:00+00:00,"Praça João Gabriel Cunha, 88 Conjunto Minas Caixa 23113-653 Barros da Serra / PB",22647853,clientes.csv
+107,André,das Neves,qcunha@example.net,PF,2020-04-19 12:09:00+00:00,98361745246,1984-01-03 00:00:00+00:00,Trevo de Novaes Vila Do Pombal 54247-469 Rezende / SE,27706384,clientes.csv
+134,Maria Vitória,das Neves,natalia68@example.com,PF,2013-06-11 11:41:00+00:00,18709436510,1987-07-27 00:00:00+00:00,"Sítio de Farias, 2 Belvedere 68437-729 Silveira da Prata / PR",10557284,clientes.csv
+146,Kaique,das Neves,henriquefreitas@example.net,PF,2010-06-27 10:33:00+00:00,47912683500,1995-10-26 00:00:00+00:00,"Praça Nogueira, 63 Vila Da Ária 72667-639 Fernandes / RJ",79069920,clientes.csv
+186,Maria Fernanda,das Neves,fariasdavi@example.net,PF,2022-02-21 15:05:00+00:00,67395208102,1996-04-27 00:00:00+00:00,Vila Barros Vila Suzana Primeira Seção 23620-328 da Rocha / AP,80368790,clientes.csv
+280,Marcelo,das Neves,ymartins@example.com,PF,2017-04-20 14:07:00+00:00,52079816411,1994-12-06 00:00:00+00:00,"Esplanada Rodrigues, 5 Custodinha 25382-390 Nascimento / AL",97755778,clientes.csv
+346,Ian,das Neves,giovanna21@example.net,PF,2019-03-02 11:07:00+00:00,89536471000,1948-05-11 00:00:00+00:00,"Via Marcos Vinicius da Paz, 979 Santa Amelia 83619-937 das Neves / AM",54965372,clientes.csv
+368,Agatha,das Neves,marina82@example.net,PF,2016-03-03 13:31:00+00:00,28509431779,1995-08-19 00:00:00+00:00,"Quadra de Martins, 43 Solimoes 18053489 Freitas / AL",22657163,clientes.csv
+373,Matheus,das Neves,ribeirovitoria@example.com,PF,2013-07-19 15:18:00+00:00,50138472904,1972-07-18 00:00:00+00:00,"Vila de Cardoso, 69 Cidade Jardim 68975-875 Vieira de Azevedo / MS",71829681,clientes.csv
+384,Levi,das Neves,otavio49@example.net,PF,2022-03-10 13:20:00+00:00,86059723438,1968-02-19 00:00:00+00:00,"Ladeira Nina da Cunha, 44 Mangabeiras 98491-703 da Costa de da Cruz / MS",20679948,clientes.csv
+398,Anthony,das Neves,lorenzomoraes@example.com,PF,2022-02-16 14:30:00+00:00,06924318703,1988-11-06 00:00:00+00:00,"Alameda Eduardo Silva, 218 Diamante 19328663 Melo / MA",97811552,clientes.csv
+582,Enzo,das Neves,lucascorreia@example.net,PF,2013-02-21 11:58:00+00:00,39024516889,1969-07-16 00:00:00+00:00,"Residencial de Ribeiro, 10 Vila Da Luz 07602-791 Costela da Serra / BA",55858197,clientes.csv
+656,Isabel,das Neves,wpeixoto@example.net,PF,2019-02-20 12:24:00+00:00,91586043242,1963-01-13 00:00:00+00:00,"Condomínio Luna Castro, 57 Vila Formosa 96423-311 Rezende de Minas / SP",59101561,clientes.csv
+694,Sophie,das Neves,agathada-rocha@example.org,PF,2022-04-07 14:35:00+00:00,12504368771,1999-04-29 00:00:00+00:00,"Loteamento Campos, 929 Vila Nova Gameleira 3ª Seção 66001725 Correia / PE",26812022,clientes.csv
+781,Luiz Henrique,das Neves,alvesbruna@example.net,PF,2014-09-23 11:27:00+00:00,45987132673,1975-11-28 00:00:00+00:00,"Área da Luz, 68 Vila Pilar 86948582 Mendes / RS",50116459,clientes.csv
+862,Kaique,das Neves,leandroporto@example.net,PF,2017-11-07 11:35:00+00:00,29703581404,1949-02-11 00:00:00+00:00,Via Jesus Vila Piratininga 32138-209 Fernandes / GO,26806550,clientes.csv
+914,Enzo,das Neves,helena00@example.org,PF,2017-11-11 11:08:00+00:00,13982067502,2006-04-28 00:00:00+00:00,"Praça da Costa, 42 Olhos D'água 81626230 Novaes / AM",60188798,clientes.csv
+944,Lorenzo,das Neves,fnovaes@example.org,PF,2020-05-09 11:42:00+00:00,07682915420,1985-04-27 00:00:00+00:00,"Vila Ana Laura Carvalho, 4 Belmonte 19320100 Melo / BA",55765821,clientes.csv
+139,Júlia,Cavalcanti,ofogaca@example.org,PF,2016-09-23 14:05:00+00:00,79814062502,1997-03-21 00:00:00+00:00,"Estação de Cardoso, 56 Dom Silverio 13344012 Ferreira de Cunha / AP",39833273,clientes.csv
+158,Leonardo,Cavalcanti,luiz-otavioporto@example.net,PF,2018-10-22 15:47:00+00:00,42906187585,2006-11-25 00:00:00+00:00,"Ladeira da Costa, 43 Lorena 14774659 Carvalho / SP",26418948,clientes.csv
+172,Camila,Cavalcanti,yagodias@example.com,PF,2020-06-20 15:24:00+00:00,05462978111,1958-08-30 00:00:00+00:00,"Recanto de Gonçalves, 16 Esperança 61141526 Correia / DF",23385183,clientes.csv
+231,Stella,Cavalcanti,novaesmirella@example.org,PF,2012-06-25 11:43:00+00:00,20741536943,1982-12-15 00:00:00+00:00,"Chácara Guilherme Gomes, 2 Paulo Vi 47958-342 Alves de Pinto / AM",30778558,clientes.csv
+306,Ana Lívia,Cavalcanti,teixeiraigor@example.org,PF,2012-05-23 12:11:00+00:00,34517098648,1973-05-13 00:00:00+00:00,"Jardim de Cardoso, 394 Cenaculo 60649165 Gomes / CE",80854977,clientes.csv
+400,Maria Sophia,Cavalcanti,nunesenrico@example.org,PF,2018-04-21 15:16:00+00:00,84369251737,1955-04-02 00:00:00+00:00,"Ladeira de Teixeira, 19 Savassi 82558-456 Almeida / RS",88267114,clientes.csv
+478,Theo,Cavalcanti,novaesian@example.net,PF,2022-06-03 10:52:00+00:00,02681794331,1944-10-03 00:00:00+00:00,Passarela Pires Vila Batik 77077-693 Novaes das Flores / GO,49158046,clientes.csv
+514,Carolina,Cavalcanti,souzanoah@example.net,PF,2021-01-20 11:35:00+00:00,64305817217,1943-06-27 00:00:00+00:00,"Rodovia Rodrigues, 47 Vila Da Luz 94063221 Barbosa / MS",41606515,clientes.csv
+551,Kamilly,Cavalcanti,xcosta@example.com,PF,2018-03-13 11:48:00+00:00,80176549285,1945-08-25 00:00:00+00:00,"Fazenda de da Luz, 32 Vila De Sá 46662088 Barros / PB",11817226,clientes.csv
+721,Ryan,Cavalcanti,stella50@example.com,PF,2022-07-17 14:30:00+00:00,39614705299,1990-12-24 00:00:00+00:00,"Jardim Vinicius da Rosa, 42 Venda Nova 40605-848 Barros / TO",87324761,clientes.csv
+759,Caio,Cavalcanti,mendesbrenda@example.com,PF,2022-01-02 14:41:00+00:00,71348096500,1991-02-07 00:00:00+00:00,"Lago Vitor da Rosa, 61 Santa Terezinha 62952423 da Paz / MA",72563332,clientes.csv
+909,Rafael,Cavalcanti,sabrinapeixoto@example.org,PF,2019-01-04 13:26:00+00:00,26143850933,1972-05-31 00:00:00+00:00,"Sítio de Campos, 34 Pongelupe 95037288 Ramos da Serra / RR",12331285,clientes.csv
+929,Lucas,Cavalcanti,enzoporto@example.com,PF,2019-02-27 13:07:00+00:00,67918305221,1966-10-19 00:00:00+00:00,"Viela Stephany Rezende, 44 Conjunto São Francisco De Assis 64551909 Moraes da Praia / SE",37186965,clientes.csv
+939,Eduardo,Cavalcanti,nicolas66@example.org,PF,2022-12-13 13:16:00+00:00,94837615066,1959-03-25 00:00:00+00:00,"Setor Oliveira, 46 Coqueiros 58476112 Gomes de Peixoto / RR",42099413,clientes.csv
+942,Heitor,Cavalcanti,rgoncalves@example.com,PF,2015-10-24 15:54:00+00:00,67038259121,1949-11-15 00:00:00+00:00,"Vila Lima, 47 Vitoria Da Conquista 58876-621 Silveira / RS",46154666,clientes.csv
+977,Bryan,Cavalcanti,maria-cecilia77@example.com,PF,2018-12-15 13:03:00+00:00,26409153716,1975-09-12 00:00:00+00:00,"Recanto Ana Sophia Campos, 34 Vera Cruz 07806-780 Freitas / MS",27938464,clientes.csv
+999,Vicente,Cavalcanti,das-neveslucca@example.com,PF,2017-08-25 15:13:00+00:00,79306548184,1972-03-02 00:00:00+00:00,"Quadra Novaes, 72 Caiçara - Adelaide 53166402 Gonçalves / SE",90205329,clientes.csv
+61,Matheus,Gonçalves,joao-lucasdas-neves@example.org,PF,2015-11-19 15:34:00+00:00,34762150916,1951-08-03 00:00:00+00:00,"Trecho Aragão, 88 Vila Inestan 41949302 Almeida / PA",27808532,clientes.csv
+141,Ana Lívia,Gonçalves,nathan09@example.com,PF,2012-05-10 13:49:00+00:00,10837956439,1963-06-22 00:00:00+00:00,Fazenda Azevedo Vila Sumaré 59970-897 Gonçalves do Sul / ES,55263600,clientes.csv
+313,Helena,Gonçalves,anunes@example.org,PF,2022-08-22 13:17:00+00:00,93768451020,1981-12-30 00:00:00+00:00,"Parque Gustavo Henrique Mendes, 4 Boa União 2ª Seção 56221170 Cardoso do Amparo / AP",81315884,clientes.csv
+437,Erick,Gonçalves,catarinacardoso@example.net,PF,2022-10-27 11:52:00+00:00,50827493150,1985-11-16 00:00:00+00:00,"Vereda de Lima, 55 Vila Suzana Primeira Seção 15460446 Fernandes / PA",05964403,clientes.csv
+469,Maria Sophia,Gonçalves,heitorsouza@example.net,PF,2018-09-27 11:50:00+00:00,13809625442,1974-05-18 00:00:00+00:00,"Praça Levi Peixoto, 291 São Pedro 94053525 Jesus / PI",79618894,clientes.csv
+540,Stella,Gonçalves,vitor-gabrielcunha@example.net,PF,2018-12-07 16:22:00+00:00,20793685168,1993-08-16 00:00:00+00:00,"Esplanada Rodrigues, 96 Tres Marias 13147506 Fogaça do Amparo / PA",25815457,clientes.csv
+563,Lívia,Gonçalves,rcarvalho@example.org,PF,2021-07-10 11:51:00+00:00,31096524716,1963-10-07 00:00:00+00:00,"Área Pires, 49 Barão Homem De Melo 3ª Seção 77234-918 Lopes de da Rosa / AL",58701124,clientes.csv
+589,Anthony,Gonçalves,vcunha@example.org,PF,2018-09-13 13:09:00+00:00,80426791304,1978-04-11 00:00:00+00:00,"Residencial de Cardoso, 60 Coqueiros 39605768 Moraes Paulista / MG",15001358,clientes.csv
+631,Vitor Hugo,Gonçalves,nicolesouza@example.com,PF,2010-12-10 15:06:00+00:00,46527038992,1955-07-24 00:00:00+00:00,"Viaduto de Novaes, 12 Novo Glória 04915531 da Rosa / SC",57442026,clientes.csv
+659,Vicente,Gonçalves,isiscunha@example.org,PF,2011-09-22 14:33:00+00:00,32590416806,1955-12-14 00:00:00+00:00,"Favela Ana Laura Oliveira, 5 Santo Antônio 04274-687 Nogueira / SE",65755758,clientes.csv
+827,Thales,Gonçalves,oaraujo@example.org,PF,2022-10-24 14:44:00+00:00,12430795680,1958-09-22 00:00:00+00:00,"Setor das Neves, 72 Santa Branca 71259-487 Novaes / ES",50201054,clientes.csv
+897,Gustavo,Gonçalves,clariceduarte@example.net,PF,2016-12-07 11:46:00+00:00,34652980124,1952-04-14 00:00:00+00:00,"Praça de Mendes, 4 Goiania 40515-711 Moreira de Ribeiro / AM",92732966,clientes.csv
+87,Diogo,Nascimento,vcostela@example.net,PF,2020-07-08 14:09:00+00:00,39742018669,1993-04-13 00:00:00+00:00,"Estação Fogaça, 35 Parque São José 81160-035 Farias Alegre / PA",51797436,clientes.csv
+126,Vinicius,Nascimento,tgomes@example.net,PF,2017-07-25 12:04:00+00:00,39168740204,1965-03-30 00:00:00+00:00,"Colônia Vieira, 305 Conjunto Jatoba 76544-562 Cunha de Rezende / BA",85510255,clientes.csv
+170,Letícia,Nascimento,pedro65@example.com,PF,2022-12-15 16:01:00+00:00,53496810289,1961-04-08 00:00:00+00:00,"Vale Ribeiro, 46 Bandeirantes 28426494 Monteiro / AM",58593834,clientes.csv
+235,João Vitor,Nascimento,ramosdiego@example.com,PF,2018-06-01 13:05:00+00:00,80531942732,1951-03-09 00:00:00+00:00,"Quadra Nicole Fogaça, 609 Nossa Senhora De Fátima 35586-737 Nunes das Flores / DF",63334006,clientes.csv
+267,Milena,Nascimento,fogacagustavo@example.net,PF,2022-09-12 11:33:00+00:00,63894072547,1983-10-20 00:00:00+00:00,"Via de Cardoso, 769 Palmares 58160221 Nascimento / PR",85923196,clientes.csv
+283,Vitória,Nascimento,hda-costa@example.org,PF,2018-10-13 12:41:00+00:00,96514273882,1981-01-05 00:00:00+00:00,"Estação de Barros, 44 Laranjeiras 75970597 Fernandes da Mata / PB",88118294,clientes.csv
+370,Camila,Nascimento,araujocaue@example.org,PF,2022-07-08 13:14:00+00:00,02746539829,1954-12-25 00:00:00+00:00,"Largo Francisco Campos, 121 Barro Preto 43462444 da Rosa do Norte / RJ",10958170,clientes.csv
+535,Anthony,Nascimento,mda-rosa@example.org,PF,2014-09-06 13:52:00+00:00,36947821096,1982-06-05 00:00:00+00:00,"Sítio de Costa, 8 Tiradentes 20333-454 Barbosa / RR",72930493,clientes.csv
+558,Valentina,Nascimento,lorenzoda-mota@example.com,PF,2021-08-23 12:15:00+00:00,53097821414,1988-11-08 00:00:00+00:00,"Trecho da Mota, 23 Grotinha 62716625 Gonçalves Alegre / RR",87493182,clientes.csv
+596,Marina,Nascimento,catarina49@example.net,PF,2022-08-06 13:27:00+00:00,73516094893,1960-01-28 00:00:00+00:00,"Praça Barros, 4 Unidas 18759785 Cardoso de Goiás / PR",89659956,clientes.csv
+752,Isaac,Nascimento,pintoandre@example.com,PF,2017-10-28 15:26:00+00:00,85032641707,1962-01-03 00:00:00+00:00,"Largo Novaes, 62 Alípio De Melo 10978-312 Castro / RO",03366293,clientes.csv
+35,Caio,da Conceição,xaraujo@example.com,PF,2015-09-11 12:06:00+00:00,69153480260,1965-06-24 00:00:00+00:00,"Trecho Gomes, 615 Concórdia 78034-295 Nascimento do Norte / MA",06463522,clientes.csv
+93,Yasmin,da Conceição,isabellypeixoto@example.com,PF,2021-10-27 11:09:00+00:00,61783954000,1980-06-03 00:00:00+00:00,"Núcleo de Barbosa, 483 Santo André 73918-122 Araújo Alegre / AM",98928640,clientes.csv
+118,Letícia,da Conceição,ada-mata@example.net,PF,2022-04-14 12:33:00+00:00,56421038905,2004-07-01 00:00:00+00:00,"Viaduto de Barbosa, 97 Nova America 88034834 Silva / MS",62039437,clientes.csv
+162,Ana Carolina,da Conceição,bruno11@example.com,PF,2012-11-15 11:37:00+00:00,42687531928,1981-08-06 00:00:00+00:00,"Vereda da Luz, 34 Cachoeirinha 24441510 Campos / RJ",80497612,clientes.csv
+311,Clara,da Conceição,pda-paz@example.org,PF,2021-10-13 12:56:00+00:00,92745803638,1952-08-25 00:00:00+00:00,"Estação Moura, 903 Olhos D'água 09013-005 Barros / RR",08342543,clientes.csv
+325,Enrico,da Conceição,maria-julia86@example.org,PF,2014-04-14 15:34:00+00:00,35617924052,1945-03-31 00:00:00+00:00,"Alameda de Ferreira, 35 Vila Nova Gameleira 1ª Seção 10307956 Campos de Carvalho / AM",13633730,clientes.csv
+339,Luana,da Conceição,ssantos@example.com,PF,2019-10-13 15:10:00+00:00,14907258658,1944-04-13 00:00:00+00:00,"Vila Cavalcanti, 8 Milionario 04460296 Cardoso Verde / GO",72374771,clientes.csv
+453,Joaquim,da Conceição,kaique18@example.org,PF,2022-01-14 13:16:00+00:00,52976148309,1988-11-28 00:00:00+00:00,"Viaduto Bruno Dias, 68 Mariquinhas 02965-100 Rezende / GO",82998298,clientes.csv
+541,Mirella,da Conceição,samuelmoura@example.net,PF,2019-04-25 13:04:00+00:00,47906831500,1992-05-29 00:00:00+00:00,"Lagoa Lucca da Luz, 81 Laranjeiras 49327056 Farias de Minas / TO",73849470,clientes.csv
+594,Alexandre,da Conceição,oliveirathomas@example.com,PF,2019-11-26 14:01:00+00:00,69238415773,1998-07-07 00:00:00+00:00,"Sítio Teixeira, 17 Vila Engenho Nogueira 44233382 Duarte de Barros / MA",91422196,clientes.csv
+629,Samuel,da Conceição,ana-laura75@example.com,PF,2018-06-15 13:15:00+00:00,59718342079,1943-02-09 00:00:00+00:00,"Conjunto Sales, 85 Santo Agostinho 25555778 Alves / AC",61134341,clientes.csv
+643,Júlia,da Conceição,larissa33@example.com,PF,2022-03-26 10:46:00+00:00,57391640280,1961-04-26 00:00:00+00:00,Ladeira de Ferreira Nova Pampulha 71101341 Azevedo do Oeste / AP,88015872,clientes.csv
+671,Carlos Eduardo,da Conceição,alexandre92@example.net,PF,2021-08-09 16:15:00+00:00,41907623850,1969-12-19 00:00:00+00:00,"Viela Araújo, 98 Xodo-Marize 64207859 Teixeira / GO",75614912,clientes.csv
+730,Bárbara,da Conceição,enzo-gabrielcardoso@example.com,PF,2019-05-02 11:22:00+00:00,01938526759,1966-03-06 00:00:00+00:00,"Chácara de Martins, 85 Mantiqueira 26805-573 Azevedo do Norte / SC",08264521,clientes.csv
+772,Daniel,da Conceição,raquel97@example.com,PF,2017-06-08 11:13:00+00:00,24058139633,1971-07-20 00:00:00+00:00,"Pátio de Souza, 8 Vila Puc 47056676 Duarte / MS",55045265,clientes.csv
+837,Theo,da Conceição,ninacastro@example.org,PF,2014-03-18 10:30:00+00:00,05873412979,1944-06-03 00:00:00+00:00,"Loteamento Pires, 4 Jardim Felicidade 69804-761 Nunes de da Cruz / RR",88159361,clientes.csv
+845,Pedro Lucas,da Conceição,silveirabruno@example.com,PF,2020-12-16 15:14:00+00:00,34702859188,1943-12-12 00:00:00+00:00,"Travessa Eloah Moura, 97 Alta Tensão 2ª Seção 77898054 Moreira / PE",36211005,clientes.csv
+853,Milena,da Conceição,ribeirodanilo@example.net,PF,2020-11-21 11:32:00+00:00,87053491250,1999-04-22 00:00:00+00:00,"Feira de Vieira, 1 Planalto 31794137 Rodrigues / RO",15386938,clientes.csv
