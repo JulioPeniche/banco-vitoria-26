@@ -12,7 +12,7 @@ SILVER_DIR.mkdir(parents=True, exist_ok=True)
 
 def normalize_text(df):
     """Remove espaços desnecessários dos campos textuais."""
-    for col in df.select_dtypes(include=["object", "str"]).columns:
+    for col in df.select_dtypes(include=["object"]).columns: 
         df[col] = df[col].str.strip()
     return df
 

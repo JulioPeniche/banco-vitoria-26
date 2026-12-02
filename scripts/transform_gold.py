@@ -1,8 +1,9 @@
 import pandas as pd
 from pathlib import Path
 
-SILVER_DIR = Path("data/silver")
-GOLD_DIR = Path("data/gold")
+BASE_DIR = Path(__file__).resolve().parents[1]
+SILVER_DIR = BASE_DIR / "data" / "silver"
+GOLD_DIR = BASE_DIR / "data" / "gold"
 
 GOLD_DIR.mkdir(parents=True, exist_ok=True)
 
