@@ -33,4 +33,13 @@ with DAG(
         bash_command="python /opt/airflow/scripts/transform_gold.py",
     )
 
-    check_raw_files >> transform_silver >> transform_gold
+    load_postgres = BashOperator(
+        task_id="load_postgres",
+        bash_command="python /opt/airflow/scripts/load_postgres.py",
+    )
+
+
+
+
+    check_raw_files >> transform_silver >> transform_gold >> load_postgres
+    
