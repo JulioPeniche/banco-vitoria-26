@@ -102,6 +102,8 @@ banco-vitoria-26/
 └── README.md
 ```
 
+
+
 ## Execução e validação
 
 O pipeline foi executado e validado no ambiente Docker, com as quatro tarefas da DAG concluídas com sucesso.
@@ -128,6 +130,85 @@ O projeto demonstra conhecimentos práticos em:
 - Infraestrutura como código com Terraform.
 - Versionamento e documentação com Git e GitHub.
 
+## Como acessar o projeto
+
+O código-fonte e a documentação do Banco Vitória/26 estão disponíveis publicamente no GitHub.
+
+**Repositório:** https://github.com/JulioPeniche/banco-vitoria-26
+
+Para obter uma cópia do projeto, execute:
+
+```bash
+git clone https://github.com/JulioPeniche/banco-vitoria-26.git
+cd banco-vitoria-26
+```
+
+## Como executar e testar o pipeline
+
+### Pré-requisitos
+
+- Git
+- Docker Desktop com Docker Compose
+- Python 3.12 ou superior
+- WSL2 com Ubuntu (ambiente utilizado no desenvolvimento)
+
+### 1. Configurar o ambiente
+
+Crie o arquivo `docker/.env` com as variáveis de ambiente necessárias para o PostgreSQL e o Airflow.
+
+As credenciais devem ser definidas localmente pelo usuário, não sendo disponibilizadas no repositório.
+
+### 2. Iniciar os serviços
+
+Na raiz do projeto, execute:
+
+```bash
+docker compose -f docker/docker-compose.yml up -d
+```
+
+### 3. Configurar o acesso ao Airflow
+
+Acesse a interface web:
+
+http://localhost:8080
+
+Crie um usuário local para autenticação, utilizando as ferramentas de linha de comando do Airflow e as configurações da versão utilizada no projeto.
+
+### 4. Executar o pipeline
+
+Na interface do Airflow:
+
+1. Localize a DAG `banco_vitoria_pipeline`.
+2. Ative a DAG, caso esteja desativada.
+3. Dispare uma execução manual.
+4. Acompanhe o andamento das tarefas pela interface.
+
+### 5. Etapas do pipeline
+
+O pipeline executa as seguintes atividades:
+
+1. Verificação dos arquivos de origem na camada RAW (Bronze).
+2. Transformação e tratamento dos dados para a camada Silver.
+3. Construção das dimensões e tabelas fato na camada Gold.
+4. Carga das tabelas Gold no PostgreSQL.
+
+### 6. Validar os resultados
+
+Após a execução, verifique se todas as tarefas foram concluídas com sucesso na interface do Airflow.
+
+Também é possível consultar o PostgreSQL para validar a existência e a quantidade de registros nas seis tabelas da camada Gold.
+
+### Encerrar os serviços
+
+Para interromper os containers, execute:
+
+```bash
+docker compose -f docker/docker-compose.yml down
+```
+
+**Observação:** O projeto foi desenvolvido e validado em ambiente local. Para reproduzir a execução, é necessário configurar as variáveis de ambiente e os serviços conforme as instruções acima.
+
+  
 ## Repositório
 
 [GitHub — Banco Vitória/26](https://github.com/JulioPeniche/banco-vitoria-26)
